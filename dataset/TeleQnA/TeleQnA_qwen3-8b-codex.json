@@ -1,0 +1,902 @@
+{
+  "question 646": {
+    "question": "In the device-free ISAC (integrated sensing and communication) over memoryless multiple-access channels with mono-static sensing, what are the constraints for the inner bound of the capacity-distortion tradeoff region?",
+    "option 1": "Orthogonality and power constraints",
+    "answer": {
+      "option 1": 0,
+      "option 2": 1
+    },
+    "option 2": "Inner bound constraints involve power allocation and distortion constraints."
+  },
+  "question 1116": {
+    "question": "Which power saving scheme achieves power consumption reduction by potentially skipping PDCCH monitoring at subsequent slots of PDSCH/PUSCH transmission? [3GPP Release 16]",
+    "option 1": "Release 16 introduced inactive mode for NR.",
+    "answer": {
+      "option 1": 0,
+      "option 2": 0
+    },
+    "option 2": "Enhanced Discontinuous Reception (eDRX)"
+  },
+  "question 77": {
+    "question": "When the user profile is changed in the UDM/UDR and affects the user profile in the AMF, how does the UDM notify the affected AMF? [3GPP Release 18]",
+    "option 1": "UDM sends N4 session modification request to AMF.",
+    "answer": {
+      "option 1": 0,
+      "option 2": 0
+    },
+    "option 2": "The UDM notifies the AMF via the N26 interface."
+  },
+  "question 838": {
+    "question": "In what scenarios may the network operator reduce network traffic further without reducing the Quality of Service (QoS)? [3GPP Release 17]",
+    "option 1": "Network slicing and dynamic resource allocation.",
+    "answer": {
+      "option 1": 0,
+      "option 2": 0
+    },
+    "option 2": "Using network slicing for optimized resource allocation."
+  },
+  "question 638": {
+    "question": "What is the purpose of the NR Coverage and Capacity Optimization (CCO) function? [3GPP Release 17]",
+    "option 1": "Improves network performance through coverage and capacity enhancements.",
+    "answer": {
+      "option 1": 1,
+      "option 2": 1
+    },
+    "option 2": "Optimizes network performance by balancing coverage and capacity."
+  },
+  "question 64": {
+    "question": "What are the four service types defined for network slicing in the 3GPP Release 16 specifications?",
+    "option 1": "eMBB, URLLC, mMTC, and NPB",
+    "answer": {
+      "option 1": 1,
+      "option 2": 0
+    },
+    "option 2": "E2E service, B2B service, IaaS service, and NaaS service."
+  },
+  "question 971": {
+    "question": "What conclusion was reached regarding the possibility of adverse health effects from chronic low-level exposure? [IEEE C95.1]",
+    "option 1": "No adverse health effects were found.",
+    "answer": {
+      "option 1": 1,
+      "option 2": 1
+    },
+    "option 2": "No adverse health effects were found from chronic low-level exposure."
+  },
+  "question 214": {
+    "question": "What does the UE do if it receives an RRC message on DCCH or CCCH that does not include a mandatory field? [3GPP Release 17]",
+    "option 1": "The UE shall discard the message.",
+    "answer": {
+      "option 1": 1,
+      "option 2": 1
+    },
+    "option 2": "The UE shall discard the message and assume it is corrupted."
+  },
+  "question 974": {
+    "question": "What does the SN-CU-UP send to the SN-CU-CP after receiving the BEARER CONTEXT MODIFICATION REQUEST message? [3GPP Release 17]",
+    "option 1": "Bearer Context Modification Response",
+    "answer": {
+      "option 1": 1,
+      "option 2": 1
+    },
+    "option 2": "Bearer Context Modification Response message."
+  },
+  "question 1009": {
+    "question": "Which technology can be used for the connection between the Evolved ProSe Remote UE and the Evolved ProSe UE-to-Network Relay? [3GPP Release 17]",
+    "option 1": "Narrowband Internet of Things (NB-IoT)",
+    "answer": {
+      "option 1": 0,
+      "option 2": 0
+    },
+    "option 2": "Narrowband Internet of Things (NB-IoT)"
+  },
+  "question 1344": {
+    "question": "What conditions must be met for voice call continuity during emergency calls? [3GPP Release 18]",
+    "option 1": "UE supports EPS fallback and NR coverage for voice call continuity during",
+    "answer": {
+      "option 1": 0,
+      "option 2": 0
+    },
+    "option 2": "Voice call continuity requires core network and radio interface support for"
+  },
+  "question 1331": {
+    "question": "What is the duality between transmit beamforming with precoding in the downlink and receive beamforming with SIC (Successive interference cancellation) in the uplink?",
+    "option 1": "Uplink SIC mirrors downlink precoding via channel reciprocity.",
+    "answer": {
+      "option 1": 1,
+      "option 2": 1
+    },
+    "option 2": "The uplink SIC mirrors downlink precoding through reciprocal channel properties."
+  },
+  "question 885": {
+    "question": "How are subsequent UL transmissions handled in the SDT procedure? [3GPP Release 18]",
+    "option 1": "Subsequent UL transmissions are allowed in the SDT procedure.",
+    "answer": {
+      "option 1": 1,
+      "option 2": 1
+    },
+    "option 2": "Subsequent UL transmissions are scheduled based on grant information from the"
+  },
+  "question 1506": {
+    "question": "What is the maximum acceptable lapse between a moment (e.g. head rotation) and a frame's pixels corresponding to the new field of view (FOV) for providing a pleasant immersive VR (Virtual Reality) experience?",
+    "option 1": "100 milliseconds or less.",
+    "answer": {
+      "option 1": 0,
+      "option 2": 1
+    },
+    "option 2": "Less than 20 milliseconds for a seamless VR experience."
+  },
+  "question 1669": {
+    "question": "What information is provided by the SMF to the UPF during the N4 Session Establishment procedure? [3GPP Release 18]",
+    "option 1": "Bearer context and QoS rules.",
+    "answer": {
+      "option 1": 1,
+      "option 2": 1
+    },
+    "option 2": "SMF provides UPF with session parameters and flow rules."
+  },
+  "question 1022": {
+    "question": "Which feature in Rel-16 allows transmission of uplink data payload without performing random access procedures? [3GPP Release 16]",
+    "option 1": "Non-Contention Based Uplink Transmission",
+    "answer": {
+      "option 1": 0,
+      "option 2": 0
+    },
+    "option 2": "Uplink data transmission without random access in Rel-16 is called"
+  },
+  "question 369": {
+    "question": "What is the responsibility of the NG-RAN regarding the maximum UP integrity protection data rate? [3GPP Release 18]",
+    "option 1": "The NG-RAN ensures the maximum UP integrity protection data rate is not exceeded",
+    "answer": {
+      "option 1": 1,
+      "option 2": 1
+    },
+    "option 2": "The NG-RAN ensures the maximum UP integrity protection data rate is not exceeded"
+  },
+  "question 1550": {
+    "question": "What does the SN-DU send to the SN-CU after receiving the UE CONTEXT SETUP REQUEST message? [3GPP Release 17]",
+    "option 1": "UE Context Setup Response",
+    "answer": {
+      "option 1": 1,
+      "option 2": 1
+    },
+    "option 2": "UE CONTEXT SETUP RESPONSE message."
+  },
+  "question 1217": {
+    "question": "What happens to the capacity of the MIMO channel with receiver CSI (Channel State Information) when the transmit power constraint and the bandwidth are doubled?",
+    "option 1": "Capacity increases by a factor of four.",
+    "answer": {
+      "option 1": 0,
+      "option 2": 0
+    },
+    "option 2": "Capacity increases by a factor of four."
+  },
+  "question 726": {
+    "question": "What did the study item on enhanced LTE support for aerial vehicles in Release 15 identify as a potential solution for interference detection and mitigation?",
+    "option 1": "Intercell interference coordination",
+    "answer": {
+      "option 1": 1,
+      "option 2": 1
+    },
+    "option 2": "Use of enhanced inter-cell interference coordination techniques."
+  },
+  "question 533": {
+    "question": "What is the purpose of the enhancements in the feature VoIMS via Trusted and Untrusted WLAN access? [3GPP Release 15]",
+    "option 1": "Enable secure VoIMS services over both trusted and untrusted WLANs.",
+    "answer": {
+      "option 1": 1,
+      "option 2": 1
+    },
+    "option 2": "Enable secure VoIMS service over both trusted and untrusted WLAN networks."
+  },
+  "question 1256": {
+    "question": "What is the optimal transmit beamformer for the special case of $N_T=2, N_R=2, N_E=1$ in a MIMO wiretap channel?",
+    "option 1": "ZF beamformer with secrecy rate maximization",
+    "answer": {
+      "option 1": 0,
+      "option 2": 0
+    },
+    "option 2": "ZFBF with artificial noise injection."
+  },
+  "question 672": {
+    "question": "Which 3GPP standard describes seamless and non-seamless handover solutions between 3GPP and non-3GPP access networks?",
+    "option 1": "36.413",
+    "answer": {
+      "option 1": 0,
+      "option 2": 0
+    },
+    "option 2": "36.409 defines handover between 3GPP and non-3GPP networks."
+  },
+  "question 277": {
+    "question": "Why do AV production applications call for uncompressed or slightly compressed data? [3GPP Release 17]",
+    "option 1": "Minimize latency and ensure real-time processing.",
+    "answer": {
+      "option 1": 1,
+      "option 2": 1
+    },
+    "option 2": "Uncompressed or slightly compressed data ensures high-quality audio and video"
+  },
+  "question 649": {
+    "question": "Which statement about channel estimation in Intelligent reflecting surface assisted unmanned aerial vehicle communication is true?",
+    "option 1": "Channel estimation accuracy is critical for beamforming in IRS-enabled UAV",
+    "answer": {
+      "option 1": 1,
+      "option 2": 1
+    },
+    "option 2": "Channel estimation accuracy is critical for optimizing beamforming in"
+  },
+  "question 976": {
+    "question": "What are the advantages of media modulation based MC compared to a conventional molecular communication system using non-switchable signaling molecules?",
+    "option 1": "Higher data rates and reduced interference",
+    "answer": {
+      "option 1": 1,
+      "option 2": 1
+    },
+    "option 2": "Higher data rates and improved signal integrity through modulation techniques."
+  },
+  "question 903": {
+    "question": "Which layer of the OSI model is responsible for maintaining an error detection- and correction mechanism to handle transmission errors? [IEEE 802.3]",
+    "option 1": "Data Link Layer",
+    "answer": {
+      "option 1": 1,
+      "option 2": 1
+    },
+    "option 2": "Data Link Layer"
+  },
+  "question 1582": {
+    "question": "What is the purpose of the Media Handling Extensions of IMS-based Telepresence work item? [3GPP Release 14]",
+    "option 1": "Enable media handling in IMS-based telepresence systems.",
+    "answer": {
+      "option 1": 1,
+      "option 2": 1
+    },
+    "option 2": "To enable media handling in IMS-based telepresence systems."
+  },
+  "question 1235": {
+    "question": "Which solutions in LTE support configurable reliability and latency combinations? [3GPP Release 18]",
+    "option 1": "URLLC with enhanced capabilities",
+    "answer": {
+      "option 1": 0,
+      "option 2": 0
+    },
+    "option 2": "URLLC and eMBB in Release 18 provide configurable reliability and latency."
+  },
+  "question 1496": {
+    "question": "What is the purpose of S-NSSAI based congestion control? [3GPP Release 18]",
+    "option 1": "Optimize network resource allocation during congestion.",
+    "answer": {
+      "option 1": 0,
+      "option 2": 1
+    },
+    "option 2": "To manage network congestion by limiting traffic based on S-NSSAI."
+  },
+  "question 1486": {
+    "question": "What is the purpose of the 'Connect-streaming' communication paradigm in management service interactions? [3GPP Release 17]",
+    "option 1": "Enables efficient real-time service management interactions.",
+    "answer": {
+      "option 1": 0,
+      "option 2": 1
+    },
+    "option 2": "Enables efficient, continuous data transfer for real-time services."
+  },
+  "question 266": {
+    "question": "Which RIS-aided multiple access technology allows multiple users to transmit their information via RISs (reconfigurable intelligent surfaces) in non-overlapping domain frequency channels?",
+    "option 1": "RIS-aided NOMA",
+    "answer": {
+      "option 1": 0,
+      "option 2": 0
+    },
+    "option 2": "RIS-aided NOMA."
+  },
+  "question 1559": {
+    "question": "Which protocol does IEEE 802.1x use to exchange information with a device/user requesting access to a port? [IEEE 802.3]",
+    "option 1": "EAP over LAN",
+    "answer": {
+      "option 1": 1,
+      "option 2": 1
+    },
+    "option 2": "EAP over LANs"
+  },
+  "question 817": {
+    "question": "When a GLK AP uses a combination of methods to transmit the MSDU, how many times is each peer STA addressed? [IEEE 802.11]",
+    "option 1": "Once per MSDU transmission.",
+    "answer": {
+      "option 1": 1,
+      "option 2": 1
+    },
+    "option 2": "Once per MSDU transmission."
+  },
+  "question 431": {
+    "question": "What are the types of analytics that the NF can request in the Nnwdaf_AnalyticsSubscription_Subscribe Request? [3GPP Release 18]",
+    "option 1": "Analytics types requested by the NF include usage, performance",
+    "answer": {
+      "option 1": 0,
+      "option 2": 1
+    },
+    "option 2": "Real-time, historical, and predictive analytics."
+  },
+  "question 1333": {
+    "question": "What is the distinction between the transmitter and the source in 802.11 frames? [IEEE 802.11]",
+    "option 1": "The source is the device generating data",
+    "answer": {
+      "option 1": 1,
+      "option 2": 1
+    },
+    "option 2": "The source is the device initiating the frame"
+  },
+  "question 1253": {
+    "question": "What is the purpose of the N2 interface in 5G-AN and 5G Core? [3GPP Release 18]",
+    "option 1": "Connects 5G-AN to 5G Core for user plane data transfer.",
+    "answer": {
+      "option 1": 0,
+      "option 2": 1
+    },
+    "option 2": "Facilitates control plane communication between 5G-AN and 5G Core."
+  },
+  "question 1063": {
+    "question": "How does energy penetration depth into the skin change with increasing frequency at frequencies between 6 GHz and 300 GHz? [IEEE C95.1]",
+    "option 1": "Energy penetration depth decreases with increasing frequency.",
+    "answer": {
+      "option 1": 1,
+      "option 2": 1
+    },
+    "option 2": "Energy penetration depth decreases with increasing frequency."
+  },
+  "question 538": {
+    "question": "What is the purpose of the Spanning Tree Protocol (STP)? [IEEE 802.3]",
+    "option 1": "Prevents network loops by blocking redundant paths.",
+    "answer": {
+      "option 1": 1,
+      "option 2": 1
+    },
+    "option 2": "Prevents network loops by blocking redundant paths in Ethernet networks."
+  },
+  "question 761": {
+    "question": "What is the assumed adverse reaction threshold for magnetic stimulation in 50% of human subjects at frequencies below 1 Hz? [IEEE C95.1]",
+    "option 1": "50% threshold at 1 Hz is 10 mA.",
+    "answer": {
+      "option 1": 0,
+      "option 2": 0
+    },
+    "option 2": "50% threshold at 1 Hz is 12 mA for magnetic stimulation."
+  },
+  "question 1497": {
+    "question": "What is the operating altitude range of HAPS (high altitude platform station) systems according to the ITU (International Telecommunications Union)?",
+    "option 1": "15 to 50 kilometers",
+    "answer": {
+      "option 1": 0,
+      "option 2": 0
+    },
+    "option 2": "HAPS systems operate between 18 and 32 kilometers altitude."
+  },
+  "question 1696": {
+    "question": "What is the maximum number of eigenmodes that the MIMO channel can support? (nt is the number of transmit antennas, nr is the number of receive antennas)",
+    "option 1": "The maximum number of eigenmodes is the minimum of nt and nr.",
+    "answer": {
+      "option 1": 1,
+      "option 2": 1
+    },
+    "option 2": "The maximum number of eigenmodes is the minimum of nt and nr."
+  },
+  "question 380": {
+    "question": "Which spread-spectrum technique encodes a portion of the signal across each subchannel in parallel? [IEEE 802.11]",
+    "option 1": "FHSS",
+    "answer": {
+      "option 1": 0,
+      "option 2": 1
+    },
+    "option 2": "Orthogonal Frequency Division Multiplexing"
+  },
+  "question 660": {
+    "question": "Which 3GPP specification provides details for the protocols between BM-SC and MBMS-GW? [3GPP Release 14]",
+    "option 1": "3GPP TS 29.259",
+    "answer": {
+      "option 1": 0,
+      "option 2": 0
+    },
+    "option 2": "36.466"
+  },
+  "question 304": {
+    "question": "What is the mapping process for non-interleaved VRB-to-PRB mapping? [3GPP Release 17]",
+    "option 1": "VRB to PRB mapping uses a fixed pattern based on subcarrier spacing.",
+    "answer": {
+      "option 1": 0,
+      "option 2": 1
+    },
+    "option 2": "Non-interleaved VRB-to-PRB mapping assigns VRBs to PRBs in a consecutive manner."
+  },
+  "question 1660": {
+    "question": "Which interface is used to carry packet data transmission and mobility management between the SGSN and BSS? [3GPP Release 17]",
+    "option 1": "Gn/Gp interface",
+    "answer": {
+      "option 1": 0,
+      "option 2": 1
+    },
+    "option 2": "Gb interface"
+  },
+  "question 1361": {
+    "question": "What type of information can the Service & Computation Orchestrator obtain from the underlying resource layer?",
+    "option 1": "Resource availability and status data.",
+    "answer": {
+      "option 1": 1,
+      "option 2": 1
+    },
+    "option 2": "Resource status, configuration, and performance metrics."
+  },
+  "question 519": {
+    "question": "What are the effects of IRS (Intelligent reflecting surface) phase noise on the achievable rate in IRS-aided communication systems?",
+    "option 1": "Reduces achievable rate due to phase distortion.",
+    "answer": {
+      "option 1": 1,
+      "option 2": 1
+    },
+    "option 2": "IRS phase noise reduces the achievable rate by degrading channel estimation and"
+  },
+  "question 1461": {
+    "question": "What does the DCCF do when a requested data is already being collected from a Data Source? [3GPP Release 18]",
+    "option 1": "It cancels the existing data collection request.",
+    "answer": {
+      "option 1": 0,
+      "option 2": 1
+    },
+    "option 2": "The DCCF skips data collection if it is already in progress."
+  },
+  "question 428": {
+    "question": "Which Technical Specification Group (TSG) is responsible for the definition of functions, requirements, and interfaces of the access network in the physical layer, layer 2, and layer 3?",
+    "option 1": "TSG SA",
+    "answer": {
+      "option 1": 0,
+      "option 2": 0
+    },
+    "option 2": "TSG SA is responsible for access network functions, requirements"
+  },
+  "question 1218": {
+    "question": "What is the purpose of the Service Enabler Architecture Layer (SEAL) for Verticals? [3GPP Release 16]",
+    "option 1": "Enables vertical-specific services and capabilities.",
+    "answer": {
+      "option 1": 1,
+      "option 2": 1
+    },
+    "option 2": "Enables vertical-specific services and functionalities."
+  },
+  "question 1703": {
+    "question": "What specific mechanism is used to obtain start and ending times for each available white space channel? [IEEE 802.11]",
+    "option 1": "Dynamic Frequency Selection (DFS) protocol.",
+    "answer": {
+      "option 1": 0,
+      "option 2": 0
+    },
+    "option 2": "Dynamic frequency selection with white space database queries."
+  },
+  "question 9": {
+    "question": "What are some of the key requirements for eVTOL (Electric vertical takeoff and landing) technology in achieving a ubiquitous and commercially viable UAM (urban air mobility) market?",
+    "option 1": "Regulatory frameworks, safety standards, and infrastructure development.",
+    "answer": {
+      "option 1": 1,
+      "option 2": 1
+    },
+    "option 2": "High safety, efficient energy use, regulatory compliance"
+  },
+  "question 923": {
+    "question": "What does BA configuration in the UE mean? [3GPP Release 18]",
+    "option 1": "Basic Access configuration in the UE.",
+    "answer": {
+      "option 1": 0,
+      "option 2": 0
+    },
+    "option 2": "Baseband configuration in the UE for 3GPP Release 18."
+  },
+  "question 754": {
+    "question": "What is the purpose of the super PAN coordinator (SPC) in a TMCTP? [IEEE 802.15.4]",
+    "option 1": "Coordinates and manages the PANs in a multi-PAN network.",
+    "answer": {
+      "option 1": 1,
+      "option 2": 1
+    },
+    "option 2": "The SPC coordinates multiple PANs in a TMCTP network."
+  },
+  "question 1269": {
+    "question": "What is the purpose of the IMS Multimedia Telephony service? [3GPP Release 17]",
+    "option 1": "Enable IP-based multimedia communication across networks.",
+    "answer": {
+      "option 1": 1,
+      "option 2": 1
+    },
+    "option 2": "Enable IP-based voice and video calls over LTE and 5G networks."
+  },
+  "question 168": {
+    "question": "What message does the gNB-CU send to establish the UE context in the gNB-DU? [3GPP Release 17]",
+    "option 1": "UE Context Setup Request",
+    "answer": {
+      "option 1": 1,
+      "option 2": 1
+    },
+    "option 2": "UE Context Setup Request message."
+  },
+  "question 1224": {
+    "question": "What is the general URLLC (ultra-reliable low latency communication) requirement in terms of reliability and latency?",
+    "option 1": "Reliability 99.999%, latency under 1 ms.",
+    "answer": {
+      "option 1": 1,
+      "option 2": 1
+    },
+    "option 2": "Reliability above 99.999% and latency below 1 millisecond."
+  },
+  "question 58": {
+    "question": "What is the function of the Next TWT Info/Suspend Duration field in the BAT frame format? [IEEE 802.11]",
+    "option 1": "Indicates the next TWT duration for the terminal.",
+    "answer": {
+      "option 1": 0,
+      "option 2": 1
+    },
+    "option 2": "Specifies the duration for which the terminal will suspend operation after the"
+  },
+  "question 1213": {
+    "question": "Which layer of the OSI model ensures the conversion of character codes, e.g. from ASCII to EBCDIC? [IEEE 802.3]",
+    "option 1": "Presentation Layer",
+    "answer": {
+      "option 1": 1,
+      "option 2": 0
+    },
+    "option 2": "Application layer"
+  },
+  "question 279": {
+    "question": "What information does the consumer of NF load analytics need to indicate in the request? [3GPP Release 18]",
+    "option 1": "NF type and load metric requested",
+    "answer": {
+      "option 1": 1,
+      "option 2": 0
+    },
+    "option 2": "Requested data type and time interval."
+  },
+  "question 692": {
+    "question": "What is the term for the combination of exposure time with elevated temperature that results in tissue injuries? [IEEE C95.1]",
+    "option 1": "Thermal dose exposure",
+    "answer": {
+      "option 1": 1,
+      "option 2": 0
+    },
+    "option 2": "Thermal stress exposure"
+  },
+  "question 741": {
+    "question": "What is the channel generation process in the map-based hybrid model based on? [3GPP Release 17]",
+    "option 1": "User plane traffic patterns and mobility behavior.",
+    "answer": {
+      "option 1": 0,
+      "option 2": 1
+    },
+    "option 2": "The channel generation process is based on spatial correlation and propagation"
+  },
+  "question 1060": {
+    "question": "What is the main advantage of NOMA (Non-orthogonal multiple access) HetNet (Heterogeneous Network) compared to OFDM (Orthogonal Frequency Division Multiplex) HetNet?",
+    "option 1": "Higher spectral efficiency and better user fairness.",
+    "answer": {
+      "option 1": 1,
+      "option 2": 1
+    },
+    "option 2": "Higher spectral efficiency and improved user fairness."
+  },
+  "question 438": {
+    "question": "How does the achievable rate of NOMA-SM (non orthogonal multiple access-spatial modulation) compare to that of OMA (orthogonal multiple access)?",
+    "option 1": "NOMA-SM typically offers higher achievable rate than OMA.",
+    "answer": {
+      "option 1": 1,
+      "option 2": 1
+    },
+    "option 2": "NOMA-SM achieves higher rates than OMA due to spatial modulation and"
+  },
+  "question 1594": {
+    "question": "When does authentication (charging/billing network) occur in order to get access to services? [3GPP Release 18]",
+    "option 1": "During service request or PDU session establishment.",
+    "answer": {
+      "option 1": 0,
+      "option 2": 0
+    },
+    "option 2": "During service request or dedicated bearer establishment."
+  },
+  "question 401": {
+    "question": "Which of the following techniques is used to provide superior spectral efficiency by multiplexing information signals at different power levels in UAV (Unmanned aerial vehicle) systems?",
+    "option 1": "Power Division Multiple Access (PDMA)",
+    "answer": {
+      "option 1": 1,
+      "option 2": 0
+    },
+    "option 2": "Adaptive power control"
+  },
+  "question 737": {
+    "question": "How many consecutive sub-carriers during one slot correspond to one downlink resource block? [3GPP Release 17]",
+    "option 1": "12 sub-carriers",
+    "answer": {
+      "option 1": 1,
+      "option 2": 1
+    },
+    "option 2": "12 consecutive sub-carriers correspond to one downlink resource block."
+  },
+  "question 1044": {
+    "question": "Which state exists when the network has received an answer but the network has not yet awarded the call? [3GPP Release 18]",
+    "option 1": "RRC Connected state",
+    "answer": {
+      "option 1": 0,
+      "option 2": 0
+    },
+    "option 2": "RRC Connected state."
+  },
+  "question 1622": {
+    "question": "When can target UEs be positioned for lawful interception services? [3GPP Release 17]",
+    "option 1": "During service request or periodicity-based positioning.",
+    "answer": {
+      "option 1": 1,
+      "option 2": 1
+    },
+    "option 2": "When the UE is in idle mode and the network initiates a positioning request."
+  },
+  "question 687": {
+    "question": "Which measurements are agreed to be introduced for SL Positioning using SL PRS measurements? [3GPP Release 18]",
+    "option 1": "SL Positioning using SL PRS measurements introduces TA and RTT measurements.",
+    "answer": {
+      "option 1": 0,
+      "option 2": 0
+    },
+    "option 2": "SL Positioning uses SL PRS measurements for accuracy and integrity."
+  },
+  "question 593": {
+    "question": "What is the purpose of interworking between the IMS domain and the CS domain? [3GPP Release 17]",
+    "option 1": "Enable seamless communication between IMS and CS networks.",
+    "answer": {
+      "option 1": 1,
+      "option 2": 1
+    },
+    "option 2": "Enable seamless communication between IMS and traditional circuit-switched"
+  },
+  "question 14": {
+    "question": "What is the architecture called when the 5G AN is connected to the 4G Core Network? [3GPP Release 15]",
+    "option 1": "5G NG RAN connected to 4G EPC",
+    "answer": {
+      "option 1": 0,
+      "option 2": 0
+    },
+    "option 2": "5G to 4G Core Interworking Architecture"
+  },
+  "question 1154": {
+    "question": "What is the threshold for the detection of RF fields at frequencies of 2.45 GHz and above by human observers? [IEEE C95.1]",
+    "option 1": "10 V/m for 2.45 GHz and above.",
+    "answer": {
+      "option 1": 0,
+      "option 2": 0
+    },
+    "option 2": "The threshold for RF field detection at 2"
+  },
+  "question 723": {
+    "question": "What is the difference between bounded consecutive message dropout and unbounded consecutive message dropout?",
+    "option 1": "Bounded allows recovery, unbounded does not.",
+    "answer": {
+      "option 1": 1,
+      "option 2": 0
+    },
+    "option 2": "Bounded allows recovery, unbounded causes system failure."
+  },
+  "question 617": {
+    "question": "When does the UE monitor PDCCH skipping duration? [3GPP Release 17]",
+    "option 1": "During the PDCCH skipping duration, the UE monitors PDCCH on the first occasion.",
+    "answer": {
+      "option 1": 0,
+      "option 2": 0
+    },
+    "option 2": "The UE monitors PDCCH during the skip duration as per the configured search"
+  },
+  "question 1280": {
+    "question": "What is the difference between the passive attack and the active attack in terms of the ability to control pilot contamination?",
+    "option 1": "Passive attacks cannot control pilot contamination, while active attacks can.",
+    "answer": {
+      "option 1": 1,
+      "option 2": 1
+    },
+    "option 2": "Passive attacks cannot control pilot contamination, while active attacks can."
+  },
+  "question 240": {
+    "question": "What is the definition of an Authenticator in IEEE Std 802.11-2020?",
+    "option 1": "A device that verifies the identity of a user or entity.",
+    "answer": {
+      "option 1": 1,
+      "option 2": 1
+    },
+    "option 2": "An Authenticator is a device that verifies the identity of a station in a"
+  },
+  "question 1377": {
+    "question": "What is the main advantage of using Uplink-Downlink Asymmetric MSI (model state information) Exchange in edge ML?",
+    "option 1": "Improved model adaptation at the edge.",
+    "answer": {
+      "option 1": 1,
+      "option 2": 1
+    },
+    "option 2": "Improves model efficiency and reduces latency in edge ML operations."
+  },
+  "question 125": {
+    "question": "What inputs are required for the Nmfaf_3daDataManagement_Configure service operation? [3GPP Release 18]",
+    "option 1": "nfafDataManagementConfiguration, nfafDataManagementSubscription",
+    "answer": {
+      "option 1": 0,
+      "option 2": 0
+    },
+    "option 2": "Service instance ID, data management operation, and data management context."
+  },
+  "question 801": {
+    "question": "Which MEC (mobile edge computing) concept assumes that the cloud services running at distributed data centers follow the UEs (user equipments) as they roam throughout the network?",
+    "option 1": "Follow Me Cloud",
+    "answer": {
+      "option 1": 1,
+      "option 2": 0
+    },
+    "option 2": "Mobility Cloud Computing"
+  },
+  "question 1239": {
+    "question": "What is the purpose of the mode 2-based PR (passive reflection) in RIS-aided V2X (vehicle-to-everything)?",
+    "option 1": "Enhance signal reflection for improved V2X communication.",
+    "answer": {
+      "option 1": 1,
+      "option 2": 1
+    },
+    "option 2": "To enhance signal reflection for improved communication in V2X scenarios."
+  },
+  "question 787": {
+    "question": "Which protocol provides the full security triangle (origin authentication, data integrity, and confidentiality) in IP (Internet Protocol) networks?",
+    "option 1": "IPsec with AH and ESP",
+    "answer": {
+      "option 1": 1,
+      "option 2": 1
+    },
+    "option 2": "IPsec provides full security triangle in IP networks."
+  },
+  "question 6": {
+    "question": "What does STA B do on receiving the sounding PPDU from STA A? [IEEE 802.11]",
+    "option 1": "Measures channel conditions and provides feedback to STA A.",
+    "answer": {
+      "option 1": 1,
+      "option 2": 1
+    },
+    "option 2": "STA B measures the signal strength and reports back to STA A."
+  },
+  "question 118": {
+    "question": "What is the purpose of the radio resource partition in LTE-Advanced cellular networks with M2M (Machine-to-machine) communications?",
+    "option 1": "To optimize resource allocation for M2M devices in LTE-Advanced networks.",
+    "answer": {
+      "option 1": 1,
+      "option 2": 1
+    },
+    "option 2": "To optimize resource allocation for efficient M2M communication in LTE-Advanced"
+  },
+  "question 702": {
+    "question": "What is the dosimetric estimate of the tissue maximum for modeling purposes? [IEEE C95.1]",
+    "option 1": "Tissue Equivalent Phantom",
+    "answer": {
+      "option 1": 0,
+      "option 2": 0
+    },
+    "option 2": "Tissue maximum dose is 0.55 J/kg for modeling purposes."
+  },
+  "question 738": {
+    "question": "What are the two benefits of exploiting MIMO in SWIPT (Simultaneous wireless information and power transfer) networks?",
+    "option 1": "Improved spectral efficiency and enhanced energy harvesting.",
+    "answer": {
+      "option 1": 1,
+      "option 2": 1
+    },
+    "option 2": "Improved spectral efficiency and enhanced energy harvesting."
+  },
+  "question 779": {
+    "question": "What is the main difference between 5G and 6G in terms of capacity measurement?",
+    "option 1": "6G will use terabits per second capacity measurement.",
+    "answer": {
+      "option 1": 1,
+      "option 2": 1
+    },
+    "option 2": "6G offers significantly higher data rates and lower latency than 5G."
+  },
+  "question 990": {
+    "question": "What are the basic UE measurement quantities for measurements within E-UTRAN? [3GPP Release 17]",
+    "option 1": "RSRP, RSRQ, and SS-RSRP, SS-RSRQ",
+    "answer": {
+      "option 1": 0,
+      "option 2": 0
+    },
+    "option 2": "RSRP, RSRQ, SINR, TA, and RSSI."
+  },
+  "question 547": {
+    "question": "What are the two main groups of logical channels in the MAC sublayer? [3GPP Release 17]",
+    "option 1": "Control and traffic channels.",
+    "answer": {
+      "option 1": 1,
+      "option 2": 1
+    },
+    "option 2": "Control channels and traffic channels."
+  },
+  "question 65": {
+    "question": "What is the main challenge in designing a MAC (medium access control) protocol for RF-EHNs (radio frequency energy harvesting networks)?",
+    "option 1": "Energy harvesting node variability and unreliable power supply.",
+    "answer": {
+      "option 1": 1,
+      "option 2": 1
+    },
+    "option 2": "Balancing energy harvesting with reliable communication in dynamic RF"
+  },
+  "question 1421": {
+    "question": "What is Small Data Transmission (SDT)? [3GPP Release 18]",
+    "option 1": "A data transmission method for small data packets in 5G networks.",
+    "answer": {
+      "option 1": 1,
+      "option 2": 1
+    },
+    "option 2": "SDT enables efficient small data transfer in NR networks."
+  },
+  "question 203": {
+    "question": "What is the function of the near-RT RIC (RAN Intelligent Controller) in the O-RAN architecture?",
+    "option 1": "Coordinates and optimizes RAN resources in near-real-time.",
+    "answer": {
+      "option 1": 1,
+      "option 2": 1
+    },
+    "option 2": "Coordinates and optimizes RAN functions in real-time."
+  },
+  "question 1400": {
+    "question": "In the NWDAF providing PDU Session traffic analytics, who requests or subscribes to the NWDAF? [3GPP Release 18]",
+    "option 1": "The NEF (Network Exposure Function) subscribes to the NWDAF.",
+    "answer": {
+      "option 1": 0,
+      "option 2": 0
+    },
+    "option 2": "The NE requesting analytics subscribes to the NWDAF."
+  },
+  "question 1597": {
+    "question": "What are the components of a practical PHY (physical) layer architecture for RSMA (Rate-splitting multiple access)?",
+    "option 1": "Rate-splitting, MIMO, precoding, channel coding, modulation",
+    "answer": {
+      "option 1": 1,
+      "option 2": 1
+    },
+    "option 2": "Encoder, mapper, modulator, channel, demodulator, demapper, decoder."
+  },
+  "question 1415": {
+    "question": "What is the purpose of scrambling in the physical uplink shared channel? [3GPP Release 17]",
+    "option 1": "To prevent interference and ensure data integrity.",
+    "answer": {
+      "option 1": 0,
+      "option 2": 1
+    },
+    "option 2": "To prevent interference and ensure signal integrity."
+  },
+  "question 827": {
+    "question": "What is the key difference between propagation RME (radio map estimation) and signal strength RME?",
+    "option 1": "Propagation RME models path loss, while signal strength RME uses measured data.",
+    "answer": {
+      "option 1": 1,
+      "option 2": 1
+    },
+    "option 2": "Propagation RME uses environmental models"
+  },
+  "question 494": {
+    "question": "What is the purpose of the third address in frames to the AP? [IEEE 802.11]",
+    "option 1": "MAC address of the destination station.",
+    "answer": {
+      "option 1": 1,
+      "option 2": 0
+    },
+    "option 2": "Identify the source device in the frame."
+  },
+  "question 873": {
+    "question": "What type of control information can be provided by a PSFCH transmission? [3GPP Release 17]",
+    "option 1": "Physical layer signaling and control information for PUCCH format 2.",
+    "answer": {
+      "option 1": 0,
+      "option 2": 0
+    },
+    "option 2": "Power control commands and scheduling requests."
+  },
+  "question 1187": {
+    "question": "Which protocol is used in the back-end authentication server in the 802.1x architecture? [IEEE 802.11]",
+    "option 1": "RADIUS protocol is used in the back-end authentication server in the 802",
+    "answer": {
+      "option 1": 1,
+      "option 2": 1
+    },
+    "option 2": "RADIUS protocol is used for back-end authentication in 802.1x architecture."
+  }
+}

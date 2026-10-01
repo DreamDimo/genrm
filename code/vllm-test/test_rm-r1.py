@@ -26,14 +26,12 @@ from transformers import AutoTokenizer
 
 # ================= 1. 配置 =================
 # DATASET_PATH = "/seu_share/home/220256455/dataset/TeleQnA/20251227_newest/TeleQnA_test_two_options.json"
-DATASET_PATH = "/seu_share/home/220256455/dataset/Medical/Medical_test_two_options.json"
+DATASET_PATH = "/seu_share/home/220256455/GREMA/dataset/TeleQnA/TeleQnA_test_llama3p1-8b.json"
 MODEL_PATH = "/seu_share/home/220256455/model/RM-R1"
 
-# 检查点：固定路径，中断后再次运行会从此恢复
-CHECKPOINT_FILE = "/seu_share/home/220256455/verl/huawei/experiments/result/RM-R1_Medical.json"
 
-# 最终结果输出：文件名
-OUTPUT_FILENAME = "/seu_share/home/220256455/verl/huawei/experiments/result/scores_RM-R1_Medical.json"
+CHECKPOINT_FILE = "/seu_share/home/220256455/GREMA/result/RM-R1-TeleQnA_test_llama3p1-8b.json"
+OUTPUT_FILENAME = "/seu_share/home/220256455/GREMA/result/scores_RM-R1-TeleQnA_test_llama3p1-8b.json"
 
 # 并发与生成参数
 MAX_CONCURRENT_REQUESTS = 8   # 同时进行中的请求数（RM 单条较长，不宜过大）
@@ -371,3 +369,4 @@ async def main():
 
 if __name__ == "__main__":
     asyncio.run(main())
+

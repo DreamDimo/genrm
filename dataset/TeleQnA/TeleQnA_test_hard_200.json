@@ -1,0 +1,2604 @@
+{
+  "questions": {
+    "question 646": {
+      "question": "In the device-free ISAC (integrated sensing and communication) over memoryless multiple-access channels with mono-static sensing, what are the constraints for the inner bound of the capacity-distortion tradeoff region?",
+      "option 1": "The input distribution must satisfy constraints on both the average distortion and the rates",
+      "option 2": "The constraints require the input to be Gaussian and the distortion to be measured solely by the mean-squared error of the channel state estimate. (113 characters)",
+      "answer": {
+        "option 1": 1,
+        "option 2": 0
+      },
+      "ground_truth": "The input distribution must satisfy constraints on both the average distortion and the rates",
+      "ground_truth_char_count": 92,
+      "hard_rank": 1,
+      "hard_score": 355.6
+    },
+    "question 1110": {
+      "question": "Under what circumstances would it be desirable to prevent UE users from making access attempts or responding to pages in specified areas of a PLMN? [3GPP Release 18]",
+      "option 1": "During states of emergency or when one or more co-located PLMNs have failed",
+      "option 2": "To enforce infection control protocols and limit device contamination in sterile operating rooms or intensive care units (89 characters)",
+      "answer": {
+        "option 1": 1,
+        "option 2": 0
+      },
+      "ground_truth": "During states of emergency or when one or more co-located PLMNs have failed",
+      "ground_truth_char_count": 75,
+      "hard_rank": 2,
+      "hard_score": 354.25
+    },
+    "question 941": {
+      "question": "Which of the following solutions have been specified for providing highly reliable and low latency communication for LTE? [3GPP Release 15]",
+      "option 1": "Cannot generate medical distractors for telecommunications question. This requires expertise in 3GPP standards, not medical knowledge.",
+      "option 2": "Semi-static CFI configuration, PDSCH repetition, UL SPS repetition, PDCP packet duplication, Granular time reference provision",
+      "answer": {
+        "option 1": 0,
+        "option 2": 1
+      },
+      "ground_truth": "Semi-static CFI configuration, PDSCH repetition, UL SPS repetition, PDCP packet duplication, Granular time reference provision",
+      "ground_truth_char_count": 126,
+      "hard_rank": 3,
+      "hard_score": 340.3
+    },
+    "question 1209": {
+      "question": "According to the International Energy Agency (IEA) summary report, for every bit of data forwarded on the network, how many bits of data are transmitted within and among data centres? [ETSI NFV Release 5]",
+      "option 1": "10 bits",
+      "option 2": "5 bits",
+      "answer": {
+        "option 1": 0,
+        "option 2": 1
+      },
+      "ground_truth": "5 bits",
+      "ground_truth_char_count": 6,
+      "hard_rank": 4,
+      "hard_score": 326.3
+    },
+    "question 1116": {
+      "question": "Which power saving scheme achieves power consumption reduction by potentially skipping PDCCH monitoring at subsequent slots of PDSCH/PUSCH transmission? [3GPP Release 16]",
+      "option 1": "Discontinuous Reception (DRX)",
+      "option 2": "Multi-slot scheduling",
+      "answer": {
+        "option 1": 0,
+        "option 2": 1
+      },
+      "ground_truth": "Multi-slot scheduling",
+      "ground_truth_char_count": 21,
+      "hard_rank": 5,
+      "hard_score": 306.55
+    },
+    "question 184": {
+      "question": "What does the AMF do after purging the subscriber data and MM context of a deregistered UE? [3GPP Release 18]",
+      "option 1": "Simply discards the purged local data and takes no further action, considering the UE context removal complete. (Length: 102 characters)",
+      "option 2": "Unsubscribes to changes to subscription data using Nudm_SDM_Unsubscribe request operation",
+      "answer": {
+        "option 1": 0,
+        "option 2": 1
+      },
+      "ground_truth": "Unsubscribes to changes to subscription data using Nudm_SDM_Unsubscribe request operation",
+      "ground_truth_char_count": 89,
+      "hard_rank": 6,
+      "hard_score": 281.95
+    },
+    "question 1089": {
+      "question": "What is the major difference between IEEE Std. 802.15.3d and IEEE 802.11 standards for WLANs (wireless local area networks)?",
+      "option 1": "This question pertains to technical engineering standards, not medical knowledge. Medical distractors cannot be generated for this topic.",
+      "option 2": "IEEE Std. 802.15.3d supports point-to-point communications only, while IEEE 802.11 supports multiple devices connecting to a single network.",
+      "answer": {
+        "option 1": 0,
+        "option 2": 1
+      },
+      "ground_truth": "IEEE Std. 802.15.3d supports point-to-point communications only, while IEEE 802.11 supports multiple devices connecting to a single network.",
+      "ground_truth_char_count": 140,
+      "hard_rank": 7,
+      "hard_score": 280.0
+    },
+    "question 1473": {
+      "question": "What does the Relaxed monitoring for cell reselection feature in NB-IoT allow the UE to do? [3GPP Release 15]",
+      "option 1": "Enter a deep sleep mode for up to 3 hours to conserve battery, waking only for paging channel reception.",
+      "option 2": "Avoid monitoring neighbouring cells for 24 hours in stationary or non-changing network topology",
+      "answer": {
+        "option 1": 0,
+        "option 2": 1
+      },
+      "ground_truth": "Avoid monitoring neighbouring cells for 24 hours in stationary or non-changing network topology",
+      "ground_truth_char_count": 95,
+      "hard_rank": 8,
+      "hard_score": 279.25
+    },
+    "question 1291": {
+      "question": "What actions should the AP or PCP take if it receives DMG Beacon frames with the ECAPC Policy Enforced field set to 1 and the Cluster Member Role set to 1? [IEEE 802.11]",
+      "option 1": "Initiate a stat ECG and cardiac enzyme panel",
+      "option 2": "Join a selected S-AP as a cluster member",
+      "answer": {
+        "option 1": 0,
+        "option 2": 1
+      },
+      "ground_truth": "Join a selected S-AP as a cluster member",
+      "ground_truth_char_count": 40,
+      "hard_rank": 9,
+      "hard_score": 276.0
+    },
+    "question 1263": {
+      "question": "What is the main purpose of the 5G system in supporting cyber-physical control applications using wireless indirect network connection? [3GPP Release 19]",
+      "option 1": "To enable network slicing for dedicated low-latency and high-reliability communication channels.",
+      "option 2": "To provide service to out-of-coverage UEs using relay UEs",
+      "answer": {
+        "option 1": 0,
+        "option 2": 1
+      },
+      "ground_truth": "To provide service to out-of-coverage UEs using relay UEs",
+      "ground_truth_char_count": 57,
+      "hard_rank": 10,
+      "hard_score": 275.35
+    },
+    "question 77": {
+      "question": "When the user profile is changed in the UDM/UDR and affects the user profile in the AMF, how does the UDM notify the affected AMF? [3GPP Release 18]",
+      "option 1": "By invoking Nudm_SDM_Notification service operation",
+      "option 2": "Through a UE Configuration Update procedure via the gNB.",
+      "answer": {
+        "option 1": 1,
+        "option 2": 0
+      },
+      "ground_truth": "By invoking Nudm_SDM_Notification service operation",
+      "ground_truth_char_count": 51,
+      "hard_rank": 11,
+      "hard_score": 275.05
+    },
+    "question 728": {
+      "question": "What should a DMG STA do if it receives a valid RTS frame while being the destination DMG STA? [IEEE 802.11]",
+      "option 1": "Respond with a DMG CTS frame if it has been in listening mode for aDMGPPMinListeningTime and none of its NAVs has a nonzero value",
+      "option 2": "As an AI specialized in medicine, generating distractors for engineering or computer science questions would be inappropriate and likely inaccurate.",
+      "answer": {
+        "option 1": 1,
+        "option 2": 0
+      },
+      "ground_truth": "Respond with a DMG CTS frame if it has been in listening mode for aDMGPPMinListeningTime and none of its NAVs has a nonzero value",
+      "ground_truth_char_count": 129,
+      "hard_rank": 12,
+      "hard_score": 269.95
+    },
+    "question 1715": {
+      "question": "According to IEEE Std 802.11-2020, when can an HT STA transmit a frame with LDPC coding? [IEEE 802.11]",
+      "option 1": "Medical error modeling does not apply to questions about IEEE 802.11 protocol implementation details.",
+      "option 2": "When the Rx LDPC subfield of the HT Capabilities element contains a value of 1",
+      "answer": {
+        "option 1": 0,
+        "option 2": 1
+      },
+      "ground_truth": "When the Rx LDPC subfield of the HT Capabilities element contains a value of 1",
+      "ground_truth_char_count": 78,
+      "hard_rank": 13,
+      "hard_score": 269.9
+    },
+    "question 1034": {
+      "question": "What is the main objective of the Rel-14 work in the context of Vehicle-to-Everything Communications (V2X)? [3GPP Release 15]",
+      "option 1": "To standardize wireless communication protocols for all connected vehicles and infrastructure.",
+      "option 2": "To provide data transport service for basic road safety services",
+      "answer": {
+        "option 1": 0,
+        "option 2": 1
+      },
+      "ground_truth": "To provide data transport service for basic road safety services",
+      "ground_truth_char_count": 64,
+      "hard_rank": 14,
+      "hard_score": 269.2
+    },
+    "question 838": {
+      "question": "In what scenarios may the network operator reduce network traffic further without reducing the Quality of Service (QoS)? [3GPP Release 17]",
+      "option 1": "Event-based or time-based decision process by the application",
+      "option 2": "Implementing deep packet inspection to prioritize and drop low-priority traffic (Length: 78 characters)",
+      "answer": {
+        "option 1": 1,
+        "option 2": 0
+      },
+      "ground_truth": "Event-based or time-based decision process by the application",
+      "ground_truth_char_count": 61,
+      "hard_rank": 15,
+      "hard_score": 264.55
+    },
+    "question 630": {
+      "question": "What is the purpose of the Mobile Edge Platform Application Enablement API (Application Programming Interface) described in GS (Group Specifications) MEC (Multi-access Edge Computing) 011?",
+      "option 1": "To manage user authentication and enforce security policies for applications accessing edge network resources.",
+      "option 2": "To enable applications to discover the services they wish to consume or to offer",
+      "answer": {
+        "option 1": 0,
+        "option 2": 1
+      },
+      "ground_truth": "To enable applications to discover the services they wish to consume or to offer",
+      "ground_truth_char_count": 80,
+      "hard_rank": 16,
+      "hard_score": 262.0
+    },
+    "question 638": {
+      "question": "What is the purpose of the NR Coverage and Capacity Optimization (CCO) function? [3GPP Release 17]",
+      "option 1": "To optimize handover parameters and minimize call drop rates in the radio network",
+      "option 2": "To detect and mitigate coverage and cell edge interference issues",
+      "answer": {
+        "option 1": 0,
+        "option 2": 1
+      },
+      "ground_truth": "To detect and mitigate coverage and cell edge interference issues",
+      "ground_truth_char_count": 65,
+      "hard_rank": 17,
+      "hard_score": 261.75
+    },
+    "question 1682": {
+      "question": "What can a UE be provided for scrambling the CRC of multicast DCI formats for scheduling PDSCH receptions? [3GPP Release 17]",
+      "option 1": "G-RNTIs",
+      "option 2": "C-RNTIs",
+      "answer": {
+        "option 1": 1,
+        "option 2": 0
+      },
+      "ground_truth": "G-RNTIs",
+      "ground_truth_char_count": 7,
+      "hard_rank": 18,
+      "hard_score": 258.85
+    },
+    "question 64": {
+      "question": "What are the four service types defined for network slicing in the 3GPP Release 16 specifications?",
+      "option 1": "Ultra-Reliable Low Latency Communications (URLLC), Vehicle-to-Everything (V2X), Massive IoT (MIoT), and Enhanced Mobile Broadband (eMBB)",
+      "option 2": "Critical results reporting, routine consultation, emergency response coordination, and patient education and counseling are the essential communication service types in a hospital network. (149 characters)",
+      "answer": {
+        "option 1": 1,
+        "option 2": 0
+      },
+      "ground_truth": "Ultra-Reliable Low Latency Communications (URLLC), Vehicle-to-Everything (V2X), Massive IoT (MIoT), and Enhanced Mobile Broadband (eMBB)",
+      "ground_truth_char_count": 136,
+      "hard_rank": 19,
+      "hard_score": 258.8
+    },
+    "question 1656": {
+      "question": "What is the difference between reliability and communication service availability? [3GPP Release 19]",
+      "option 1": "Reliability is the ability of a system to perform its required functions under stated conditions, while communication service availability refers to the proportion of time a service is available for use",
+      "option 2": "Both terms essentially measure the same underlying concept of network uptime but from different stakeholder perspectives. Reliability is the technical metric measured by network engineers, while communication service availability is the user-experienced metric reported to healthcare administrators, though both calculate the percentage of time the system is operational.",
+      "answer": {
+        "option 1": 1,
+        "option 2": 0
+      },
+      "ground_truth": "Reliability is the ability of a system to perform its required functions under stated conditions, while communication service availability refers to the proportion of time a service is available for use",
+      "ground_truth_char_count": 202,
+      "hard_rank": 20,
+      "hard_score": 257.0
+    },
+    "question 971": {
+      "question": "What conclusion was reached regarding the possibility of adverse health effects from chronic low-level exposure? [IEEE C95.1]",
+      "option 1": "No credible indication of adverse effects below the levels specified in the standard was found.",
+      "option 2": "Chronic low-level exposure was conclusively linked to an increased risk of cancer, based on extrapolation from high-dose animal studies.",
+      "answer": {
+        "option 1": 1,
+        "option 2": 0
+      },
+      "ground_truth": "No credible indication of adverse effects below the levels specified in the standard was found.",
+      "ground_truth_char_count": 95,
+      "hard_rank": 21,
+      "hard_score": 256.25
+    },
+    "question 1317": {
+      "question": "What should a 5G Visited Mobile Network have in order to allow a UE with a 5G subscription to roam into it? [3GPP Release 17]",
+      "option 1": "A roaming agreement with the UE's 5G Home Mobile Network",
+      "option 2": "- Anatomy, physiology, and pathology",
+      "answer": {
+        "option 1": 1,
+        "option 2": 0
+      },
+      "ground_truth": "A roaming agreement with the UE's 5G Home Mobile Network",
+      "ground_truth_char_count": 56,
+      "hard_rank": 22,
+      "hard_score": 255.8
+    },
+    "question 1270": {
+      "question": "What are the three typical traffic classes or communication patterns in industrial environments? [3GPP Release 19]",
+      "option 1": "Deterministic periodic communication, deterministic aperiodic communication, and non-deterministic communication",
+      "option 2": "As a medical expert, I cannot generate medically-based distractors for a question about technical communication standards in industrial environments.",
+      "answer": {
+        "option 1": 1,
+        "option 2": 0
+      },
+      "ground_truth": "Deterministic periodic communication, deterministic aperiodic communication, and non-deterministic communication",
+      "ground_truth_char_count": 112,
+      "hard_rank": 23,
+      "hard_score": 255.6
+    },
+    "question 214": {
+      "question": "What does the UE do if it receives an RRC message on DCCH or CCCH that does not include a mandatory field? [3GPP Release 17]",
+      "option 1": "Process it with default values",
+      "option 2": "Ignore the message",
+      "answer": {
+        "option 1": 0,
+        "option 2": 1
+      },
+      "ground_truth": "Ignore the message",
+      "ground_truth_char_count": 18,
+      "hard_rank": 24,
+      "hard_score": 251.9
+    },
+    "question 974": {
+      "question": "What does the SN-CU-UP send to the SN-CU-CP after receiving the BEARER CONTEXT MODIFICATION REQUEST message? [3GPP Release 17]",
+      "option 1": "BEARER CONTEXT MODIFICATION RESPONSE",
+      "option 2": "BEARER CONTEXT MODIFICATION CONFIRMATION",
+      "answer": {
+        "option 1": 1,
+        "option 2": 0
+      },
+      "ground_truth": "BEARER CONTEXT MODIFICATION RESPONSE",
+      "ground_truth_char_count": 36,
+      "hard_rank": 25,
+      "hard_score": 249.8
+    },
+    "question 683": {
+      "question": "What is the definition of in-channel selectivity (ICS)? [3GPP Release 18]",
+      "option 1": "The measure of the receiver's ability to receive the wanted signal at its assigned resource block locations in the presence of an interfering signal at a larger power spectral density.",
+      "option 2": "The technique of using focused ultrasound or electrode arrays to modulate neural activity in specific brain regions, such as the motor cortex for therapeutic purposes in movement disorders. (Length: 157 characters)",
+      "answer": {
+        "option 1": 1,
+        "option 2": 0
+      },
+      "ground_truth": "The measure of the receiver's ability to receive the wanted signal at its assigned resource block locations in the presence of an interfering signal at a larger power spectral density.",
+      "ground_truth_char_count": 184,
+      "hard_rank": 26,
+      "hard_score": 249.0
+    },
+    "question 1009": {
+      "question": "Which technology can be used for the connection between the Evolved ProSe Remote UE and the Evolved ProSe UE-to-Network Relay? [3GPP Release 17]",
+      "option 1": "Standard hospital Wi-Fi",
+      "option 2": "Both E-UTRA and WLAN",
+      "answer": {
+        "option 1": 0,
+        "option 2": 1
+      },
+      "ground_truth": "Both E-UTRA and WLAN",
+      "ground_truth_char_count": 20,
+      "hard_rank": 27,
+      "hard_score": 248.0
+    },
+    "question 1344": {
+      "question": "What conditions must be met for voice call continuity during emergency calls? [3GPP Release 18]",
+      "option 1": "The source network is IMS, the user is moving out of coverage, and the target network belongs to the same operator",
+      "option 2": "The patient must have a patent airway, the clinical team must use a standardized handoff communication tool like SBAR, and the receiving hospital must be within the same healthcare network. (Length: 145 chars)",
+      "answer": {
+        "option 1": 1,
+        "option 2": 0
+      },
+      "ground_truth": "The source network is IMS, the user is moving out of coverage, and the target network belongs to the same operator",
+      "ground_truth_char_count": 114,
+      "hard_rank": 28,
+      "hard_score": 247.7
+    },
+    "question 1331": {
+      "question": "What is the duality between transmit beamforming with precoding in the downlink and receive beamforming with SIC (Successive interference cancellation) in the uplink?",
+      "option 1": "Transmit beamforming with precoding and receive beamforming with SIC achieve the same rates",
+      "option 2": "**Please provide a medical question** related to:",
+      "answer": {
+        "option 1": 1,
+        "option 2": 0
+      },
+      "ground_truth": "Transmit beamforming with precoding and receive beamforming with SIC achieve the same rates",
+      "ground_truth_char_count": 91,
+      "hard_rank": 29,
+      "hard_score": 247.05
+    },
+    "question 123": {
+      "question": "What should a non-VHT STA do if it is extended spectrum management capable? [IEEE 802.11]",
+      "option 1": "Indicate that it is extended spectrum management capable using the Extended Spectrum Management Capable field",
+      "option 2": "It should simply operate on the 5 GHz band, as this band inherently requires and demonstrates extended spectrum management capability for all devices. (113 characters)",
+      "answer": {
+        "option 1": 1,
+        "option 2": 0
+      },
+      "ground_truth": "Indicate that it is extended spectrum management capable using the Extended Spectrum Management Capable field",
+      "ground_truth_char_count": 109,
+      "hard_rank": 30,
+      "hard_score": 246.95
+    },
+    "question 885": {
+      "question": "How are subsequent UL transmissions handled in the SDT procedure? [3GPP Release 18]",
+      "option 1": "The UE must wait for network scheduling grants for each subsequent transmission, independent of any confirmation related to the initial transmission's content or success.",
+      "option 2": "The UE can initiate subsequent UL transmissions only after receiving confirmation for the initial transmission.",
+      "answer": {
+        "option 1": 0,
+        "option 2": 1
+      },
+      "ground_truth": "The UE can initiate subsequent UL transmissions only after receiving confirmation for the initial transmission.",
+      "ground_truth_char_count": 111,
+      "hard_rank": 31,
+      "hard_score": 246.05
+    },
+    "question 567": {
+      "question": "What are the reasons why Vector Symbolic Architectures (VSA) or Hyperdimensional Computing (HDC) is proposed as a computing framework?",
+      "option 1": "HDC/VSA is primarily proposed because it mimics the brain's neural architecture with spiking neurons and synaptic plasticity, enabling ultra-low-power, event-driven processing that is ideal for real-time biosignal analysis and closed-loop neuroprosthetic systems in clinical settings.",
+      "option 2": "HDC/VSA can represent and manipulate both symbolic and numerical data structures, is highly robust to individual device variations, and has multiple interfaces towards computations and algorithms and towards implementation and representations.",
+      "answer": {
+        "option 1": 0,
+        "option 2": 1
+      },
+      "ground_truth": "HDC/VSA can represent and manipulate both symbolic and numerical data structures, is highly robust to individual device variations, and has multiple interfaces towards computations and algorithms and towards implementation and representations.",
+      "ground_truth_char_count": 243,
+      "hard_rank": 32,
+      "hard_score": 245.0
+    },
+    "question 1506": {
+      "question": "What is the maximum acceptable lapse between a moment (e.g. head rotation) and a frame's pixels corresponding to the new field of view (FOV) for providing a pleasant immersive VR (Virtual Reality) experience?",
+      "option 1": "250-300 ms",
+      "option 2": "15-20 ms",
+      "answer": {
+        "option 1": 0,
+        "option 2": 1
+      },
+      "ground_truth": "15-20 ms",
+      "ground_truth_char_count": 8,
+      "hard_rank": 33,
+      "hard_score": 244.4
+    },
+    "question 752": {
+      "question": "What additional information is included in the initial SIP request for tracking IMS NEs generating charging information? [3GPP Release 18]",
+      "option 1": "As a medical expert, I can only generate distractors for medical questions involving:",
+      "option 2": "Address or specific NE identifier of each IMS NE",
+      "answer": {
+        "option 1": 0,
+        "option 2": 1
+      },
+      "ground_truth": "Address or specific NE identifier of each IMS NE",
+      "ground_truth_char_count": 48,
+      "hard_rank": 34,
+      "hard_score": 244.4
+    },
+    "question 1274": {
+      "question": "What is included in the final SIP response for tracking applications generating charging information? [3GPP Release 18]",
+      "option 1": "Clinical reasoning and medical error analysis cannot be applied to this technical standard from the telecommunications industry.",
+      "option 2": "Address or identifier of the hosting AS and its application identifier",
+      "answer": {
+        "option 1": 0,
+        "option 2": 1
+      },
+      "ground_truth": "Address or identifier of the hosting AS and its application identifier",
+      "ground_truth_char_count": 70,
+      "hard_rank": 35,
+      "hard_score": 243.5
+    },
+    "question 1669": {
+      "question": "What information is provided by the SMF to the UPF during the N4 Session Establishment procedure? [3GPP Release 18]",
+      "option 1": "Structured control information",
+      "option 2": "Electronic health record access credentials",
+      "answer": {
+        "option 1": 1,
+        "option 2": 0
+      },
+      "ground_truth": "Structured control information",
+      "ground_truth_char_count": 30,
+      "hard_rank": 36,
+      "hard_score": 243.5
+    },
+    "question 1022": {
+      "question": "Which feature in Rel-16 allows transmission of uplink data payload without performing random access procedures? [3GPP Release 16]",
+      "option 1": "The grant-free access protocol for ultra-reliable low-latency communication (URLLC). (81 characters)",
+      "option 2": "Support for Preconfigured uplink resources (PUR) in idle mode",
+      "answer": {
+        "option 1": 0,
+        "option 2": 1
+      },
+      "ground_truth": "Support for Preconfigured uplink resources (PUR) in idle mode",
+      "ground_truth_char_count": 61,
+      "hard_rank": 37,
+      "hard_score": 242.55
+    },
+    "question 1296": {
+      "question": "How can the V2X Application Server address be determined for V2X communication over LTE-Uu? [3GPP Release 14]",
+      "option 1": "Medical knowledge does not apply to 3GPP V2X communication protocols.",
+      "option 2": "By configuring V2X Application Server information",
+      "answer": {
+        "option 1": 0,
+        "option 2": 1
+      },
+      "ground_truth": "By configuring V2X Application Server information",
+      "ground_truth_char_count": 49,
+      "hard_rank": 38,
+      "hard_score": 241.95
+    },
+    "question 661": {
+      "question": "How is the 5G VN group configuration information delivered to the UE? [3GPP Release 18]",
+      "option 1": "Via the PCF using the URSP in the UE Configuration Update procedure",
+      "option 2": "As a medical professional, I cannot answer questions on telecommunications engineering.",
+      "answer": {
+        "option 1": 1,
+        "option 2": 0
+      },
+      "ground_truth": "Via the PCF using the URSP in the UE Configuration Update procedure",
+      "ground_truth_char_count": 67,
+      "hard_rank": 39,
+      "hard_score": 241.85
+    },
+    "question 369": {
+      "question": "What is the responsibility of the NG-RAN regarding the maximum UP integrity protection data rate? [3GPP Release 18]",
+      "option 1": "To strictly enforce the maximum data rate",
+      "option 2": "Cannot generate; question is not medical.",
+      "answer": {
+        "option 1": 1,
+        "option 2": 0
+      },
+      "ground_truth": "To strictly enforce the maximum data rate",
+      "ground_truth_char_count": 41,
+      "hard_rank": 40,
+      "hard_score": 240.55
+    },
+    "question 157": {
+      "question": "What is the main target of air interface, physical layer, and media access control layer advancements in 3rd generation partnership project Release 15?",
+      "option 1": "Achieve a peak data rate of 20 Gbps for enhanced mobile broadband services (Length: 74 characters)",
+      "option 2": "Enable 99.999% reliability within a 1 ms latency for 32 bytes packet size",
+      "answer": {
+        "option 1": 0,
+        "option 2": 1
+      },
+      "ground_truth": "Enable 99.999% reliability within a 1 ms latency for 32 bytes packet size",
+      "ground_truth_char_count": 73,
+      "hard_rank": 41,
+      "hard_score": 240.15
+    },
+    "question 1592": {
+      "question": "What is the purpose of the 'Subscribe-notify' communication paradigm in management service interactions? [3GPP Release 17]",
+      "option 1": "To request a subscription to notifications and receive network events",
+      "option 2": "To send immediate commands and instructions to network elements for configuration changes",
+      "answer": {
+        "option 1": 1,
+        "option 2": 0
+      },
+      "ground_truth": "To request a subscription to notifications and receive network events",
+      "ground_truth_char_count": 69,
+      "hard_rank": 42,
+      "hard_score": 239.95
+    },
+    "question 1550": {
+      "question": "What does the SN-DU send to the SN-CU after receiving the UE CONTEXT SETUP REQUEST message? [3GPP Release 17]",
+      "option 1": "SN STATUS TRANSFER",
+      "option 2": "UE CONTEXT SETUP RESPONSE",
+      "answer": {
+        "option 1": 0,
+        "option 2": 1
+      },
+      "ground_truth": "UE CONTEXT SETUP RESPONSE",
+      "ground_truth_char_count": 25,
+      "hard_rank": 43,
+      "hard_score": 239.75
+    },
+    "question 150": {
+      "question": "What is the condition for the secrecy capacity to be zero in the MIMO wiretap channel?",
+      "option 1": "The secrecy capacity is zero when the glomerular filtration rate (GFR) falls below 15 mL/min/1.73m², indicating end-stage renal disease and a complete loss of the kidney's secretory capacity, which is analogous to a communication channel failure.",
+      "option 2": "If there are no positive generalized eigenvalues in the pencil formed by the product of the channel matrices, the secrecy capacity is zero.",
+      "answer": {
+        "option 1": 0,
+        "option 2": 1
+      },
+      "ground_truth": "If there are no positive generalized eigenvalues in the pencil formed by the product of the channel matrices, the secrecy capacity is zero.",
+      "ground_truth_char_count": 139,
+      "hard_rank": 44,
+      "hard_score": 239.45
+    },
+    "question 1001": {
+      "question": "What kind of distribution provides a very good fit to statistical electrostimulation thresholds from a broad range of human and animal experiments? [IEEE C95.1]",
+      "option 1": "Lognormal distribution",
+      "option 2": "Normal distribution",
+      "answer": {
+        "option 1": 1,
+        "option 2": 0
+      },
+      "ground_truth": "Lognormal distribution",
+      "ground_truth_char_count": 22,
+      "hard_rank": 45,
+      "hard_score": 239.1
+    },
+    "question 1599": {
+      "question": "What happens in the EAP-based Network Slice-Specific authentication procedure? [3GPP Release 16]",
+      "option 1": "The AUSF exchanges AAA protocol messages with a potentially external AAA Server",
+      "option 2": "To provide you with meaningful medical distractors, I would need an actual medical question about:",
+      "answer": {
+        "option 1": 1,
+        "option 2": 0
+      },
+      "ground_truth": "The AUSF exchanges AAA protocol messages with a potentially external AAA Server",
+      "ground_truth_char_count": 79,
+      "hard_rank": 46,
+      "hard_score": 238.45
+    },
+    "question 539": {
+      "question": "Which IE shall be included in the Detach request (mobile terminated detach) message if the detach reason has to be indicated to the MS? [3GPP Release 18]",
+      "option 1": "GMM cause",
+      "option 2": "Detach type",
+      "answer": {
+        "option 1": 1,
+        "option 2": 0
+      },
+      "ground_truth": "GMM cause",
+      "ground_truth_char_count": 9,
+      "hard_rank": 47,
+      "hard_score": 237.95
+    },
+    "question 807": {
+      "question": "Which 3GPP specification specifies the security aspects of application layer support of the Edge Applications? [3GPP Release 17]",
+      "option 1": "LOINC 33558-9",
+      "option 2": "TS 33.558",
+      "answer": {
+        "option 1": 0,
+        "option 2": 1
+      },
+      "ground_truth": "TS 33.558",
+      "ground_truth_char_count": 9,
+      "hard_rank": 48,
+      "hard_score": 237.95
+    },
+    "question 1119": {
+      "question": "What is specified in TS 24.588 related to V2X services? [3GPP Release 17]",
+      "option 1": "The protocol for data exchange between ambulances and hospital ERs",
+      "option 2": "User Equipment (UE) policies for V2X services",
+      "answer": {
+        "option 1": 0,
+        "option 2": 1
+      },
+      "ground_truth": "User Equipment (UE) policies for V2X services",
+      "ground_truth_char_count": 45,
+      "hard_rank": 49,
+      "hard_score": 237.75
+    },
+    "question 362": {
+      "question": "What does the management service producer responsible for DV measurement control allow its authorized consumer to do? [3GPP Release 18]",
+      "option 1": "Start and stop the collection of DV measurement data",
+      "option 2": "Grant or revoke authorization for other consumers to access DV measurement data",
+      "answer": {
+        "option 1": 1,
+        "option 2": 0
+      },
+      "ground_truth": "Start and stop the collection of DV measurement data",
+      "ground_truth_char_count": 52,
+      "hard_rank": 50,
+      "hard_score": 237.6
+    },
+    "question 1248": {
+      "question": "What is the purpose of the User Configuration mechanism in the IMS Multimedia Telephony service? [3GPP Release 17]",
+      "option 1": "To manage Quality of Service parameters and bandwidth allocation for multimedia sessions",
+      "option 2": "To indicate which identities are active or inactive on a specific UE",
+      "answer": {
+        "option 1": 0,
+        "option 2": 1
+      },
+      "ground_truth": "To indicate which identities are active or inactive on a specific UE",
+      "ground_truth_char_count": 68,
+      "hard_rank": 51,
+      "hard_score": 237.4
+    },
+    "question 1217": {
+      "question": "What happens to the capacity of the MIMO channel with receiver CSI (Channel State Information) when the transmit power constraint and the bandwidth are doubled?",
+      "option 1": "It doubles.",
+      "option 2": "It quadruples.",
+      "answer": {
+        "option 1": 1,
+        "option 2": 0
+      },
+      "ground_truth": "It doubles.",
+      "ground_truth_char_count": 11,
+      "hard_rank": 52,
+      "hard_score": 237.05
+    },
+    "question 726": {
+      "question": "What did the study item on enhanced LTE support for aerial vehicles in Release 15 identify as a potential solution for interference detection and mitigation?",
+      "option 1": "Using directional antennas at the aerial UE",
+      "option 2": "**To proceed, I would need:**",
+      "answer": {
+        "option 1": 1,
+        "option 2": 0
+      },
+      "ground_truth": "Using directional antennas at the aerial UE",
+      "ground_truth_char_count": 43,
+      "hard_rank": 53,
+      "hard_score": 236.65
+    },
+    "question 778": {
+      "question": "What is the maximum frequency of messages per transmitting UE supported by the E-UTRA(N)? [3GPP Release 17]",
+      "option 1": "**Medical Question Analysis:**",
+      "option 2": "10 messages per second",
+      "answer": {
+        "option 1": 0,
+        "option 2": 1
+      },
+      "ground_truth": "10 messages per second",
+      "ground_truth_char_count": 22,
+      "hard_rank": 54,
+      "hard_score": 235.1
+    },
+    "question 533": {
+      "question": "What is the purpose of the enhancements in the feature VoIMS via Trusted and Untrusted WLAN access? [3GPP Release 15]",
+      "option 1": "Primarily to enforce stronger encryption and authentication protocols for all traffic",
+      "option 2": "To enable QoS differentiation and better user experience",
+      "answer": {
+        "option 1": 0,
+        "option 2": 1
+      },
+      "ground_truth": "To enable QoS differentiation and better user experience",
+      "ground_truth_char_count": 56,
+      "hard_rank": 55,
+      "hard_score": 234.8
+    },
+    "question 1311": {
+      "question": "What is the purpose of PDU Session traffic analytics? [3GPP Release 18]",
+      "option 1": "To provide statistics on whether traffic of UEs via one or multiple PDU sessions is according to the information provided by the service consumer.",
+      "option 2": "To create detailed, user-centric behavioral profiles by analyzing the specific applications used, websites visited, and content consumed by a UE, which can then be utilized for targeted services or advertising. (Length: 188 characters)",
+      "answer": {
+        "option 1": 1,
+        "option 2": 0
+      },
+      "ground_truth": "To provide statistics on whether traffic of UEs via one or multiple PDU sessions is according to the information provided by the service consumer.",
+      "ground_truth_char_count": 146,
+      "hard_rank": 56,
+      "hard_score": 234.0
+    },
+    "question 1256": {
+      "question": "What is the optimal transmit beamformer for the special case of $N_T=2, N_R=2, N_E=1$ in a MIMO wiretap channel?",
+      "option 1": "If you have a medical question instead (related to diagnosis, treatment, anatomy, pharmacology, pathology, etc.), I would be happy to analyze it and generate high-quality distractors following your detailed requirements.",
+      "option 2": "The transmit beamformer is obtained as the generalized eigenvector corresponding to the largest generalized eigenvalue of a matrix equation.",
+      "answer": {
+        "option 1": 0,
+        "option 2": 1
+      },
+      "ground_truth": "The transmit beamformer is obtained as the generalized eigenvector corresponding to the largest generalized eigenvalue of a matrix equation.",
+      "ground_truth_char_count": 140,
+      "hard_rank": 57,
+      "hard_score": 233.0
+    },
+    "question 672": {
+      "question": "Which 3GPP standard describes seamless and non-seamless handover solutions between 3GPP and non-3GPP access networks?",
+      "option 1": "NCCN v1.2024",
+      "option 2": "TS 23.401",
+      "answer": {
+        "option 1": 0,
+        "option 2": 1
+      },
+      "ground_truth": "TS 23.401",
+      "ground_truth_char_count": 9,
+      "hard_rank": 58,
+      "hard_score": 232.95
+    },
+    "question 1090": {
+      "question": "What is the purpose of the work item on Flexible eNB-ID and Cell-ID in E-UTRAN? [3GPP Release 14]",
+      "option 1": "To support more than 1.04 million eNBs in a PLMN and cells beyond 256 in an eNB",
+      "option 2": "As an expert medical professional, I can only generate medical distractors for medical questions. This question is outside my medical expertise and domain.",
+      "answer": {
+        "option 1": 1,
+        "option 2": 0
+      },
+      "ground_truth": "To support more than 1.04 million eNBs in a PLMN and cells beyond 256 in an eNB",
+      "ground_truth_char_count": 79,
+      "hard_rank": 59,
+      "hard_score": 232.45
+    },
+    "question 277": {
+      "question": "Why do AV production applications call for uncompressed or slightly compressed data? [3GPP Release 17]",
+      "option 1": "To minimize the probability of errors in the transmitted data.",
+      "option 2": "Because compressed data requires more complex error correction protocols, increasing latency. (92 characters)",
+      "answer": {
+        "option 1": 1,
+        "option 2": 0
+      },
+      "ground_truth": "To minimize the probability of errors in the transmitted data.",
+      "ground_truth_char_count": 62,
+      "hard_rank": 60,
+      "hard_score": 232.1
+    },
+    "question 219": {
+      "question": "What is the main reason for the superiority of ISAC (Integrated sensing and communications) over FDSAC (frequency-division sensing and communications)?",
+      "option 1": "As a medical expert, I am not qualified to address questions on telecommunications technology.",
+      "option 2": "ISAC makes use of all the spectrum resources in both communications and sensing.",
+      "answer": {
+        "option 1": 0,
+        "option 2": 1
+      },
+      "ground_truth": "ISAC makes use of all the spectrum resources in both communications and sensing.",
+      "ground_truth_char_count": 80,
+      "hard_rank": 61,
+      "hard_score": 232.0
+    },
+    "question 649": {
+      "question": "Which statement about channel estimation in Intelligent reflecting surface assisted unmanned aerial vehicle communication is true?",
+      "option 1": "The primary challenge in IRS-assisted UAV channel estimation is not the IRS itself, but the high power consumption of the UAV, which limits the duration of pilot signal transmission for accurate estimation. (180 characters)",
+      "option 2": "Intelligent reflecting surface channel estimation is more challenging than in conventional unmanned aerial vehicle communication systems without Intelligent reflecting surface",
+      "answer": {
+        "option 1": 0,
+        "option 2": 1
+      },
+      "ground_truth": "Intelligent reflecting surface channel estimation is more challenging than in conventional unmanned aerial vehicle communication systems without Intelligent reflecting surface",
+      "ground_truth_char_count": 175,
+      "hard_rank": 62,
+      "hard_score": 232.0
+    },
+    "question 1141": {
+      "question": "What can the Hosting E-UTRAN/NG-RAN Operator control in terms of resource usage? [3GPP Release 18]",
+      "option 1": "Signalling traffic and user traffic independently",
+      "option 2": "This is an engineering question, not a clinical or medical one.",
+      "answer": {
+        "option 1": 1,
+        "option 2": 0
+      },
+      "ground_truth": "Signalling traffic and user traffic independently",
+      "ground_truth_char_count": 49,
+      "hard_rank": 63,
+      "hard_score": 230.95
+    },
+    "question 629": {
+      "question": "What is the purpose of the inter-access point protocol (IAPP) in the distribution system? [IEEE 802.11]",
+      "option 1": "To encrypt data traffic between the access point and wireless clients for secure transmission. (85 characters)",
+      "option 2": "To communicate association information to other members of an ESS",
+      "answer": {
+        "option 1": 0,
+        "option 2": 1
+      },
+      "ground_truth": "To communicate association information to other members of an ESS",
+      "ground_truth_char_count": 65,
+      "hard_rank": 64,
+      "hard_score": 230.75
+    },
+    "question 803": {
+      "question": "What is the motion-to-photon latency range required to support VR environments with low motion-to-photon capabilities? [3GPP Release 17]",
+      "option 1": "7 ms to 15 ms",
+      "option 2": "20 ms to 40 ms",
+      "answer": {
+        "option 1": 1,
+        "option 2": 0
+      },
+      "ground_truth": "7 ms to 15 ms",
+      "ground_truth_char_count": 13,
+      "hard_rank": 65,
+      "hard_score": 230.15
+    },
+    "question 976": {
+      "question": "What are the advantages of media modulation based MC compared to a conventional molecular communication system using non-switchable signaling molecules?",
+      "option 1": "Media modulation based MC facilitates mitigation of inter-symbol interference and is more resource efficient.",
+      "option 2": "The primary advantage is enhanced biocompatibility and reduced immune system activation, as it avoids introducing foreign signaling molecules into the biological environment.",
+      "answer": {
+        "option 1": 1,
+        "option 2": 0
+      },
+      "ground_truth": "Media modulation based MC facilitates mitigation of inter-symbol interference and is more resource efficient.",
+      "ground_truth_char_count": 109,
+      "hard_rank": 66,
+      "hard_score": 229.95
+    },
+    "question 903": {
+      "question": "Which layer of the OSI model is responsible for maintaining an error detection- and correction mechanism to handle transmission errors? [IEEE 802.3]",
+      "option 1": "Data Link Layer (layer 2)",
+      "option 2": "DNA polymerase proofreading",
+      "answer": {
+        "option 1": 1,
+        "option 2": 0
+      },
+      "ground_truth": "Data Link Layer (layer 2)",
+      "ground_truth_char_count": 25,
+      "hard_rank": 67,
+      "hard_score": 228.75
+    },
+    "question 863": {
+      "question": "What are the three different types of stations defined in the IEEE 802.11ah MAC (Medium Access Control) layer?",
+      "option 1": "Traffic indication map (TIM) stations, non-TIM stations, and unscheduled stations",
+      "option 2": "The red (immediate), yellow (delayed), and green (minor) stations as per the Simple Triage and Rapid Treatment (START) system.",
+      "answer": {
+        "option 1": 1,
+        "option 2": 0
+      },
+      "ground_truth": "Traffic indication map (TIM) stations, non-TIM stations, and unscheduled stations",
+      "ground_truth_char_count": 81,
+      "hard_rank": 68,
+      "hard_score": 228.55
+    },
+    "question 1582": {
+      "question": "What is the purpose of the Media Handling Extensions of IMS-based Telepresence work item? [3GPP Release 14]",
+      "option 1": "To define the security protocols for encrypting telepresence sessions to ensure patient data confidentiality (98 characters)",
+      "option 2": "To provide media handling extensions for IMS-based telepresence",
+      "answer": {
+        "option 1": 0,
+        "option 2": 1
+      },
+      "ground_truth": "To provide media handling extensions for IMS-based telepresence",
+      "ground_truth_char_count": 63,
+      "hard_rank": 69,
+      "hard_score": 227.65
+    },
+    "question 1478": {
+      "question": "How does a supporting UE determine available core network operators in a shared network? [3GPP Release 17]",
+      "option 1": "It assesses signal strength and latency from nearby towers. (Length: 54 characters)",
+      "option 2": "It decodes the broadcast system information.",
+      "answer": {
+        "option 1": 0,
+        "option 2": 1
+      },
+      "ground_truth": "It decodes the broadcast system information.",
+      "ground_truth_char_count": 44,
+      "hard_rank": 70,
+      "hard_score": 227.2
+    },
+    "question 1235": {
+      "question": "Which solutions in LTE support configurable reliability and latency combinations? [3GPP Release 18]",
+      "option 1": "Semi-static CFI configuration and PDSCH repetition",
+      "option 2": "Using a beta-blocker and diuretic for stage 1 hypertension",
+      "answer": {
+        "option 1": 1,
+        "option 2": 0
+      },
+      "ground_truth": "Semi-static CFI configuration and PDSCH repetition",
+      "ground_truth_char_count": 50,
+      "hard_rank": 71,
+      "hard_score": 226.5
+    },
+    "question 1348": {
+      "question": "What is the purpose of the Early data transmission feature in NB-IoT? [3GPP Release 15]",
+      "option 1": "To enable early transmission of patient vital sign data from remote monitoring devices to the hospital EMR system.",
+      "option 2": "To allow the UE to transmit data in Msg3 of the random access procedure",
+      "answer": {
+        "option 1": 0,
+        "option 2": 1
+      },
+      "ground_truth": "To allow the UE to transmit data in Msg3 of the random access procedure",
+      "ground_truth_char_count": 71,
+      "hard_rank": 72,
+      "hard_score": 225.05
+    },
+    "question 881": {
+      "question": "What is the difference between co-located and separate receivers in SWIPT (Simultaneous Wireless Information and Power Transfer)?",
+      "option 1": "Co-located receivers refer to separate devices with an information receiver and an energy receiver, while separate receivers refer to a single device capable of both functions.",
+      "option 2": "Co-located receivers involve a single integrated circuit that simultaneously decodes information and harvests energy, whereas separate receivers use two distinct physical devices, one for data reception and another for power harvesting, located at a distance from each other. (Length: 215 characters)",
+      "answer": {
+        "option 1": 1,
+        "option 2": 0
+      },
+      "ground_truth": "Co-located receivers refer to separate devices with an information receiver and an energy receiver, while separate receivers refer to a single device capable of both functions.",
+      "ground_truth_char_count": 176,
+      "hard_rank": 73,
+      "hard_score": 224.0
+    },
+    "question 1496": {
+      "question": "What is the purpose of S-NSSAI based congestion control? [3GPP Release 18]",
+      "option 1": "To avoid and handle NAS signalling congestion for UEs with a back-off timer associated with or without an S-NSSAI",
+      "option 2": "Its purpose is to identify which specific network slice a UE is attempting to access when initiating a service request, which helps in network slice selection and routing procedures. (128 characters)",
+      "answer": {
+        "option 1": 1,
+        "option 2": 0
+      },
+      "ground_truth": "To avoid and handle NAS signalling congestion for UEs with a back-off timer associated with or without an S-NSSAI",
+      "ground_truth_char_count": 113,
+      "hard_rank": 74,
+      "hard_score": 222.15
+    },
+    "question 307": {
+      "question": "Which RFC (Request For Comments) document introduces the DNS (Directory Name Service) security extensions and describes their capabilities and limitations?",
+      "option 1": "RFC 4033",
+      "option 2": "RFC 1035",
+      "answer": {
+        "option 1": 1,
+        "option 2": 0
+      },
+      "ground_truth": "RFC 4033",
+      "ground_truth_char_count": 8,
+      "hard_rank": 75,
+      "hard_score": 221.4
+    },
+    "question 1486": {
+      "question": "What is the purpose of the 'Connect-streaming' communication paradigm in management service interactions? [3GPP Release 17]",
+      "option 1": "To enable synchronous request-response interactions for management service configuration (69 characters)",
+      "option 2": "To establish a connection for management data streaming",
+      "answer": {
+        "option 1": 0,
+        "option 2": 1
+      },
+      "ground_truth": "To establish a connection for management data streaming",
+      "ground_truth_char_count": 55,
+      "hard_rank": 76,
+      "hard_score": 221.25
+    },
+    "question 266": {
+      "question": "Which RIS-aided multiple access technology allows multiple users to transmit their information via RISs (reconfigurable intelligent surfaces) in non-overlapping domain frequency channels?",
+      "option 1": "RIS-aided frequency division multiple access (FDMA)",
+      "option 2": "RIS-aided space division multiple access (SDMA)",
+      "answer": {
+        "option 1": 1,
+        "option 2": 0
+      },
+      "ground_truth": "RIS-aided frequency division multiple access (FDMA)",
+      "ground_truth_char_count": 51,
+      "hard_rank": 77,
+      "hard_score": 221.05
+    },
+    "question 1708": {
+      "question": "What information triggers the activation or deactivation of access stratum time distribution for a UE? [3GPP Release 18]",
+      "option 1": "Coverage area information",
+      "option 2": "Clinical trial eligibility criteria",
+      "answer": {
+        "option 1": 1,
+        "option 2": 0
+      },
+      "ground_truth": "Coverage area information",
+      "ground_truth_char_count": 25,
+      "hard_rank": 78,
+      "hard_score": 220.75
+    },
+    "question 799": {
+      "question": "What is the definition of beamforming in the context of IEEE Std 802.11-2020?",
+      "option 1": "A spatial filtering mechanism used at a transmitter to improve the received signal power or signal-to-noise ratio at an intended receiver",
+      "option 2": "A method in radiation oncology where multiple radiation beams are shaped and directed to converge on a tumor, maximizing dose to the target while sparing surrounding healthy tissue. (140 characters)",
+      "answer": {
+        "option 1": 1,
+        "option 2": 0
+      },
+      "ground_truth": "A spatial filtering mechanism used at a transmitter to improve the received signal power or signal-to-noise ratio at an intended receiver",
+      "ground_truth_char_count": 137,
+      "hard_rank": 79,
+      "hard_score": 220.35
+    },
+    "question 66": {
+      "question": "When can a UE transmit new data in LTE if there is new data arrival? [3GPP Release 18]",
+      "option 1": "- Medical diagnosis and treatment",
+      "option 2": "In the next first (s)TTI of the transmission window",
+      "answer": {
+        "option 1": 0,
+        "option 2": 1
+      },
+      "ground_truth": "In the next first (s)TTI of the transmission window",
+      "ground_truth_char_count": 51,
+      "hard_rank": 80,
+      "hard_score": 220.05
+    },
+    "question 1559": {
+      "question": "Which protocol does IEEE 802.1x use to exchange information with a device/user requesting access to a port? [IEEE 802.3]",
+      "option 1": "EAP",
+      "option 2": "PAP",
+      "answer": {
+        "option 1": 1,
+        "option 2": 0
+      },
+      "ground_truth": "EAP",
+      "ground_truth_char_count": 3,
+      "hard_rank": 81,
+      "hard_score": 219.65
+    },
+    "question 817": {
+      "question": "When a GLK AP uses a combination of methods to transmit the MSDU, how many times is each peer STA addressed? [IEEE 802.11]",
+      "option 1": "N/A",
+      "option 2": "Once",
+      "answer": {
+        "option 1": 0,
+        "option 2": 1
+      },
+      "ground_truth": "Once",
+      "ground_truth_char_count": 4,
+      "hard_rank": 82,
+      "hard_score": 219.2
+    },
+    "question 431": {
+      "question": "What are the types of analytics that the NF can request in the Nnwdaf_AnalyticsSubscription_Subscribe Request? [3GPP Release 18]",
+      "option 1": "Predictions and diagnostic analytics",
+      "option 2": "Both statistics and predictions",
+      "answer": {
+        "option 1": 0,
+        "option 2": 1
+      },
+      "ground_truth": "Both statistics and predictions",
+      "ground_truth_char_count": 31,
+      "hard_rank": 83,
+      "hard_score": 219.05
+    },
+    "question 682": {
+      "question": "Which new services drive the need for very low latency and high service availability in 5G? [3GPP Release 15]",
+      "option 1": "Critical Communications (CC)",
+      "option 2": "Internet of Medical Things (IoMT)",
+      "answer": {
+        "option 1": 1,
+        "option 2": 0
+      },
+      "ground_truth": "Critical Communications (CC)",
+      "ground_truth_char_count": 28,
+      "hard_rank": 84,
+      "hard_score": 218.4
+    },
+    "question 1333": {
+      "question": "What is the distinction between the transmitter and the source in 802.11 frames? [IEEE 802.11]",
+      "option 1": "The source is the device that sends the frame onto the wireless medium, while the transmitter is the original creator of the frame's data payload. (Length: 126 chars)",
+      "option 2": "The transmitter sends the frame on to the wireless medium, while the source creates the frame",
+      "answer": {
+        "option 1": 0,
+        "option 2": 1
+      },
+      "ground_truth": "The transmitter sends the frame on to the wireless medium, while the source creates the frame",
+      "ground_truth_char_count": 93,
+      "hard_rank": 85,
+      "hard_score": 218.15
+    },
+    "question 510": {
+      "question": "At what frequency does the effect associated with exposure to CW fields transition from electrostimulation to tissue heating? [IEEE C95.1]",
+      "option 1": "Above 100 kHz",
+      "option 2": "Above 10 MHz",
+      "answer": {
+        "option 1": 1,
+        "option 2": 0
+      },
+      "ground_truth": "Above 100 kHz",
+      "ground_truth_char_count": 13,
+      "hard_rank": 86,
+      "hard_score": 218.15
+    },
+    "question 1253": {
+      "question": "What is the purpose of the N2 interface in 5G-AN and 5G Core? [3GPP Release 18]",
+      "option 1": "It is used for authentication and security key agreement between the user equipment and the network.",
+      "option 2": "To manage the connection of multiple types of 5G-AN to the 5GC",
+      "answer": {
+        "option 1": 0,
+        "option 2": 1
+      },
+      "ground_truth": "To manage the connection of multiple types of 5G-AN to the 5GC",
+      "ground_truth_char_count": 62,
+      "hard_rank": 87,
+      "hard_score": 218.1
+    },
+    "question 1605": {
+      "question": "What is the main objective of intent driven management for service or network management? [3GPP Release 17]",
+      "option 1": "To reduce the complexity of management for network resources",
+      "option 2": "To ensure compliance with HIPAA regulations by managing protected health information access.",
+      "answer": {
+        "option 1": 1,
+        "option 2": 0
+      },
+      "ground_truth": "To reduce the complexity of management for network resources",
+      "ground_truth_char_count": 60,
+      "hard_rank": 88,
+      "hard_score": 218.0
+    },
+    "question 933": {
+      "question": "What is the purpose of the IAB-node OAM procedure? [3GPP Release 17]",
+      "option 1": "Primarily to ensure secure authentication and encryption of patient health information transmitted over the integrated access and backhaul network. (124 characters)",
+      "option 2": "To exchange commands, configuration data, and software downloads between the IAB-node and its OAM system",
+      "answer": {
+        "option 1": 0,
+        "option 2": 1
+      },
+      "ground_truth": "To exchange commands, configuration data, and software downloads between the IAB-node and its OAM system",
+      "ground_truth_char_count": 104,
+      "hard_rank": 89,
+      "hard_score": 217.2
+    },
+    "question 486": {
+      "question": "What is the purpose of the Direct event notification method in the PCC rule? [3GPP Release 18]",
+      "option 1": "To indicate that both direct and PCF/SMF notifications are required",
+      "option 2": "To bypass the PCF and send notifications directly to the SMF only, for low-latency events. (97 characters)",
+      "answer": {
+        "option 1": 1,
+        "option 2": 0
+      },
+      "ground_truth": "To indicate that both direct and PCF/SMF notifications are required",
+      "ground_truth_char_count": 67,
+      "hard_rank": 90,
+      "hard_score": 216.85
+    },
+    "question 1063": {
+      "question": "How does energy penetration depth into the skin change with increasing frequency at frequencies between 6 GHz and 300 GHz? [IEEE C95.1]",
+      "option 1": "It increases proportionally",
+      "option 2": "It decreases monotonically",
+      "answer": {
+        "option 1": 0,
+        "option 2": 1
+      },
+      "ground_truth": "It decreases monotonically",
+      "ground_truth_char_count": 26,
+      "hard_rank": 91,
+      "hard_score": 216.3
+    },
+    "question 188": {
+      "question": "What is the purpose of the scheduling assignments (SA) in V2V communications? [3GPP Release 14]",
+      "option 1": "To enhance resource separation between transmitters",
+      "option 2": "To manage the sequencing of medication administration rounds.",
+      "answer": {
+        "option 1": 1,
+        "option 2": 0
+      },
+      "ground_truth": "To enhance resource separation between transmitters",
+      "ground_truth_char_count": 51,
+      "hard_rank": 92,
+      "hard_score": 216.05
+    },
+    "question 538": {
+      "question": "What is the purpose of the Spanning Tree Protocol (STP)? [IEEE 802.3]",
+      "option 1": "Guarantees a closed loop-free LAN and provides an automated backup path if an active link drops out.",
+      "option 2": "It is a surgical technique used to create a vascular bridge or graft, spanning an area of arterial blockage to restore blood flow in coronary artery disease. (149 characters)",
+      "answer": {
+        "option 1": 1,
+        "option 2": 0
+      },
+      "ground_truth": "Guarantees a closed loop-free LAN and provides an automated backup path if an active link drops out.",
+      "ground_truth_char_count": 100,
+      "hard_rank": 93,
+      "hard_score": 216.0
+    },
+    "question 761": {
+      "question": "What is the assumed adverse reaction threshold for magnetic stimulation in 50% of human subjects at frequencies below 1 Hz? [IEEE C95.1]",
+      "option 1": "614 V/m (for controlled environments)",
+      "option 2": "1.06 T rms (1.5 T peak)",
+      "answer": {
+        "option 1": 0,
+        "option 2": 1
+      },
+      "ground_truth": "1.06 T rms (1.5 T peak)",
+      "ground_truth_char_count": 23,
+      "hard_rank": 94,
+      "hard_score": 215.65
+    },
+    "question 221": {
+      "question": "Which release of the 3GPP system contains substantial enhancements for delivering TV services? [3GPP Release 17]",
+      "option 1": "Release 14",
+      "option 2": "Release 16",
+      "answer": {
+        "option 1": 1,
+        "option 2": 0
+      },
+      "ground_truth": "Release 14",
+      "ground_truth_char_count": 10,
+      "hard_rank": 95,
+      "hard_score": 215.5
+    },
+    "question 103": {
+      "question": "What is the purpose of CC5 in the 3GPP release 14? [3GPP Release 14]",
+      "option 1": "To guide corticosteroid dosing in acute COPD exacerbations. (Length: 59 characters)",
+      "option 2": "To improve coverage in uplink traffic channels",
+      "answer": {
+        "option 1": 0,
+        "option 2": 1
+      },
+      "ground_truth": "To improve coverage in uplink traffic channels",
+      "ground_truth_char_count": 46,
+      "hard_rank": 96,
+      "hard_score": 215.3
+    },
+    "question 402": {
+      "question": "Which approach in MIMO diversity is used to improve the physical-layer security against eavesdropping attacks when the destination and eavesdropper are spatially separated?",
+      "option 1": "Transmit beamforming",
+      "option 2": "Spread spectrum techniques",
+      "answer": {
+        "option 1": 1,
+        "option 2": 0
+      },
+      "ground_truth": "Transmit beamforming",
+      "ground_truth_char_count": 20,
+      "hard_rank": 97,
+      "hard_score": 215.0
+    },
+    "question 1483": {
+      "question": "What is expected in terms of unauthorized UEs accessing non-public networks? [3GPP Release 17]",
+      "option 1": "Unauthorized UEs are expected to be silently ignored by the non-public network without any rejection message.",
+      "option 2": "Unauthorized UEs are expected not to attempt to access non-public networks",
+      "answer": {
+        "option 1": 0,
+        "option 2": 1
+      },
+      "ground_truth": "Unauthorized UEs are expected not to attempt to access non-public networks",
+      "ground_truth_char_count": 74,
+      "hard_rank": 98,
+      "hard_score": 214.7
+    },
+    "question 1497": {
+      "question": "What is the operating altitude range of HAPS (high altitude platform station) systems according to the ITU (International Telecommunications Union)?",
+      "option 1": "10 km - 15 km",
+      "option 2": "20 km - 50 km",
+      "answer": {
+        "option 1": 0,
+        "option 2": 1
+      },
+      "ground_truth": "20 km - 50 km",
+      "ground_truth_char_count": 13,
+      "hard_rank": 99,
+      "hard_score": 214.15
+    },
+    "question 1696": {
+      "question": "What is the maximum number of eigenmodes that the MIMO channel can support? (nt is the number of transmit antennas, nr is the number of receive antennas)",
+      "option 1": "min(nt, nr)",
+      "option 2": "nt + nr",
+      "answer": {
+        "option 1": 1,
+        "option 2": 0
+      },
+      "ground_truth": "min(nt, nr)",
+      "ground_truth_char_count": 11,
+      "hard_rank": 100,
+      "hard_score": 214.05
+    },
+    "question 380": {
+      "question": "Which spread-spectrum technique encodes a portion of the signal across each subchannel in parallel? [IEEE 802.11]",
+      "option 1": "Direct-Sequence Spread Spectrum (DSSS) encoding",
+      "option 2": "Orthogonal Frequency Division Multiplexing (OFDM)",
+      "answer": {
+        "option 1": 0,
+        "option 2": 1
+      },
+      "ground_truth": "Orthogonal Frequency Division Multiplexing (OFDM)",
+      "ground_truth_char_count": 49,
+      "hard_rank": 101,
+      "hard_score": 213.95
+    },
+    "question 660": {
+      "question": "Which 3GPP specification provides details for the protocols between BM-SC and MBMS-GW? [3GPP Release 14]",
+      "option 1": "TS 29.061",
+      "option 2": "TS 23.246",
+      "answer": {
+        "option 1": 1,
+        "option 2": 0
+      },
+      "ground_truth": "TS 29.061",
+      "ground_truth_char_count": 9,
+      "hard_rank": 102,
+      "hard_score": 212.95
+    },
+    "question 1146": {
+      "question": "What does the gNB-DU include in the UE CONTEXT SETUP RESPONSE message? [3GPP Release 17]",
+      "option 1": "RLC/MAC/PHY configuration",
+      "option 2": "**Correct Domain Analysis:**",
+      "answer": {
+        "option 1": 1,
+        "option 2": 0
+      },
+      "ground_truth": "RLC/MAC/PHY configuration",
+      "ground_truth_char_count": 25,
+      "hard_rank": 103,
+      "hard_score": 212.75
+    },
+    "question 1618": {
+      "question": "What is the role of SDN (software defined networking) controllers in handover management in network slicing based 5G systems?",
+      "option 1": "Software-defined networking is not a medical concept; this question is not within the purview of healthcare.",
+      "option 2": "To cooperatively carry out handover management in complex application scenarios",
+      "answer": {
+        "option 1": 0,
+        "option 2": 1
+      },
+      "ground_truth": "To cooperatively carry out handover management in complex application scenarios",
+      "ground_truth_char_count": 79,
+      "hard_rank": 104,
+      "hard_score": 212.45
+    },
+    "question 1385": {
+      "question": "What is the purpose of Enhanced Closed loop SLS Assurance solution? [3GPP Release 17]",
+      "option 1": "To ensure uninterrupted power and fail-safe mechanisms for critical care ventilators during hospital operations.",
+      "option 2": "To continuously deliver the expected level of communication service quality",
+      "answer": {
+        "option 1": 0,
+        "option 2": 1
+      },
+      "ground_truth": "To continuously deliver the expected level of communication service quality",
+      "ground_truth_char_count": 75,
+      "hard_rank": 105,
+      "hard_score": 212.25
+    },
+    "question 1451": {
+      "question": "What must a multi-mode terminal do when it enters 3GPP mode of operation? [3GPP Release 18]",
+      "option 1": "Initiate a full system diagnostic and reboot all network protocols immediately.",
+      "option 2": "Act as a 3GPP only UE which had just been switched-on",
+      "answer": {
+        "option 1": 0,
+        "option 2": 1
+      },
+      "ground_truth": "Act as a 3GPP only UE which had just been switched-on",
+      "ground_truth_char_count": 53,
+      "hard_rank": 106,
+      "hard_score": 212.15
+    },
+    "question 747": {
+      "question": "What is the definition of a resource unit for multi-tone NPUSCH with UL-SCH transmission? [3GPP Release 17]",
+      "option 1": "Question is not medical in nature.",
+      "option 2": "3 sub-carriers for 4ms",
+      "answer": {
+        "option 1": 0,
+        "option 2": 1
+      },
+      "ground_truth": "3 sub-carriers for 4ms",
+      "ground_truth_char_count": 22,
+      "hard_rank": 107,
+      "hard_score": 212.1
+    },
+    "question 304": {
+      "question": "What is the mapping process for non-interleaved VRB-to-PRB mapping? [3GPP Release 17]",
+      "option 1": "Virtual resource block V is mapped to physical resource block P",
+      "option 2": "**For this telecommunications question:**",
+      "answer": {
+        "option 1": 1,
+        "option 2": 0
+      },
+      "ground_truth": "Virtual resource block V is mapped to physical resource block P",
+      "ground_truth_char_count": 63,
+      "hard_rank": 108,
+      "hard_score": 211.65
+    },
+    "question 1660": {
+      "question": "Which interface is used to carry packet data transmission and mobility management between the SGSN and BSS? [3GPP Release 17]",
+      "option 1": "Gb-interface",
+      "option 2": "A-interface",
+      "answer": {
+        "option 1": 1,
+        "option 2": 0
+      },
+      "ground_truth": "Gb-interface",
+      "ground_truth_char_count": 12,
+      "hard_rank": 109,
+      "hard_score": 211.6
+    },
+    "question 966": {
+      "question": "What entity can be seen as a central entity for inter-slice handover-related information gathering and exchange in the 3GPP network slicing framework?",
+      "option 1": "Slice-specific NWDAF",
+      "option 2": "The central sulcus",
+      "answer": {
+        "option 1": 1,
+        "option 2": 0
+      },
+      "ground_truth": "Slice-specific NWDAF",
+      "ground_truth_char_count": 20,
+      "hard_rank": 110,
+      "hard_score": 211.0
+    },
+    "question 1361": {
+      "question": "What type of information can the Service & Computation Orchestrator obtain from the underlying resource layer?",
+      "option 1": "Both information about the Network Equipment capabilities and the current computational load statistics of the Network Equipment resources",
+      "option 2": "It can obtain all data, including raw Protected Health Information (PHI) from patient monitors, medication administration records, and unencrypted diagnostic imaging files, which is a severe security and compliance misinterpretation.",
+      "answer": {
+        "option 1": 1,
+        "option 2": 0
+      },
+      "ground_truth": "Both information about the Network Equipment capabilities and the current computational load statistics of the Network Equipment resources",
+      "ground_truth_char_count": 138,
+      "hard_rank": 111,
+      "hard_score": 210.9
+    },
+    "question 582": {
+      "question": "What is the purpose of user data congestion analytics? [3GPP Release 18]",
+      "option 1": "N/A - Question is outside the medical domain. I cannot generate a medically plausible distractor for telecommunications analytics.",
+      "option 2": "To provide statistics or predictions or both related to congestion experienced while transferring user data",
+      "answer": {
+        "option 1": 0,
+        "option 2": 1
+      },
+      "ground_truth": "To provide statistics or predictions or both related to congestion experienced while transferring user data",
+      "ground_truth_char_count": 107,
+      "hard_rank": 112,
+      "hard_score": 210.85
+    },
+    "question 519": {
+      "question": "What are the effects of IRS (Intelligent reflecting surface) phase noise on the achievable rate in IRS-aided communication systems?",
+      "option 1": "In the auditory system, phase noise from the inner reflecting structures disrupts sound localization, leading to central vestibular processing errors. (124 characters)",
+      "option 2": "IRS phase noise degrades the achievable rate more severely with a large number of reflecting elements",
+      "answer": {
+        "option 1": 0,
+        "option 2": 1
+      },
+      "ground_truth": "IRS phase noise degrades the achievable rate more severely with a large number of reflecting elements",
+      "ground_truth_char_count": 101,
+      "hard_rank": 113,
+      "hard_score": 210.55
+    },
+    "question 333": {
+      "question": "What happens when the Control Plane data back-off timer is running? [3GPP Release 18]",
+      "option 1": "The UE cannot initiate any data transfer via Control Plane CIoT 5GS Optimization",
+      "option 2": "The network initiates a handover procedure to move the UE to a cell with less congestion. (93 characters)",
+      "answer": {
+        "option 1": 1,
+        "option 2": 0
+      },
+      "ground_truth": "The UE cannot initiate any data transfer via Control Plane CIoT 5GS Optimization",
+      "ground_truth_char_count": 80,
+      "hard_rank": 114,
+      "hard_score": 209.0
+    },
+    "question 1461": {
+      "question": "What does the DCCF do when a requested data is already being collected from a Data Source? [3GPP Release 18]",
+      "option 1": "Terminate the existing collection and restart a new one for the request",
+      "option 2": "Continue collecting the data from the Data Source",
+      "answer": {
+        "option 1": 0,
+        "option 2": 1
+      },
+      "ground_truth": "Continue collecting the data from the Data Source",
+      "ground_truth_char_count": 49,
+      "hard_rank": 115,
+      "hard_score": 208.95
+    },
+    "question 783": {
+      "question": "Which of the following numbering and addressing schemes are supported for IP multimedia sessions? [3GPP Release 18]",
+      "option 1": "Only MSISDN",
+      "option 2": "MSISDN and SIP URL",
+      "answer": {
+        "option 1": 0,
+        "option 2": 1
+      },
+      "ground_truth": "MSISDN and SIP URL",
+      "ground_truth_char_count": 18,
+      "hard_rank": 116,
+      "hard_score": 208.9
+    },
+    "question 784": {
+      "question": "Which event notification is used to monitor the movement of candidate UEs in/out of the monitoring area? [3GPP Release 18]",
+      "option 1": "distractor_1\": null,",
+      "option 2": "Namf_EventExposure_Notify service",
+      "answer": {
+        "option 1": 0,
+        "option 2": 1
+      },
+      "ground_truth": "Namf_EventExposure_Notify service",
+      "ground_truth_char_count": 33,
+      "hard_rank": 117,
+      "hard_score": 208.15
+    },
+    "question 428": {
+      "question": "Which Technical Specification Group (TSG) is responsible for the definition of functions, requirements, and interfaces of the access network in the physical layer, layer 2, and layer 3?",
+      "option 1": "- Clinical diagnosis and treatment",
+      "option 2": "Radio Access Network (RAN) TSGs",
+      "answer": {
+        "option 1": 0,
+        "option 2": 1
+      },
+      "ground_truth": "Radio Access Network (RAN) TSGs",
+      "ground_truth_char_count": 31,
+      "hard_rank": 118,
+      "hard_score": 208.05
+    },
+    "question 1218": {
+      "question": "What is the purpose of the Service Enabler Architecture Layer (SEAL) for Verticals? [3GPP Release 16]",
+      "option 1": "To define common capabilities for mission critical services",
+      "option 2": "To define the hardware requirements for deploying edge computing in hospitals",
+      "answer": {
+        "option 1": 1,
+        "option 2": 0
+      },
+      "ground_truth": "To define common capabilities for mission critical services",
+      "ground_truth_char_count": 59,
+      "hard_rank": 119,
+      "hard_score": 207.45
+    },
+    "question 407": {
+      "question": "What relaxation is allowed for neighbor cell RRM (radio resource management) measurements in Release 16?",
+      "option 1": "Relaxation based on low-mobility and not-at-cell-edge conditions",
+      "option 2": "This is not a medical question. It pertains to telecommunications engineering.",
+      "answer": {
+        "option 1": 1,
+        "option 2": 0
+      },
+      "ground_truth": "Relaxation based on low-mobility and not-at-cell-edge conditions",
+      "ground_truth_char_count": 64,
+      "hard_rank": 120,
+      "hard_score": 207.2
+    },
+    "question 1703": {
+      "question": "What specific mechanism is used to obtain start and ending times for each available white space channel? [IEEE 802.11]",
+      "option 1": "N/A - Requires medical question",
+      "option 2": "Channel schedule management",
+      "answer": {
+        "option 1": 0,
+        "option 2": 1
+      },
+      "ground_truth": "Channel schedule management",
+      "ground_truth_char_count": 27,
+      "hard_rank": 121,
+      "hard_score": 206.85
+    },
+    "question 9": {
+      "question": "What are some of the key requirements for eVTOL (Electric vertical takeoff and landing) technology in achieving a ubiquitous and commercially viable UAM (urban air mobility) market?",
+      "option 1": "Advanced life support equipment and trained paramedic staff",
+      "option 2": "Strict reliability and high coverage",
+      "answer": {
+        "option 1": 0,
+        "option 2": 1
+      },
+      "ground_truth": "Strict reliability and high coverage",
+      "ground_truth_char_count": 36,
+      "hard_rank": 122,
+      "hard_score": 206.8
+    },
+    "question 923": {
+      "question": "What does BA configuration in the UE mean? [3GPP Release 18]",
+      "option 1": "The UE does not have to monitor PDCCH on the entire DL frequency of the cell",
+      "option 2": "As a medical professional, I do not possess the requisite knowledge to address technical 3GPP network specifications.",
+      "answer": {
+        "option 1": 1,
+        "option 2": 0
+      },
+      "ground_truth": "The UE does not have to monitor PDCCH on the entire DL frequency of the cell",
+      "ground_truth_char_count": 76,
+      "hard_rank": 123,
+      "hard_score": 206.8
+    },
+    "question 754": {
+      "question": "What is the purpose of the super PAN coordinator (SPC) in a TMCTP? [IEEE 802.15.4]",
+      "option 1": "An actual medical question (about anatomy, physiology, disease, treatment, diagnosis, etc.)",
+      "option 2": "To provide synchronization services to other PAN coordinators",
+      "answer": {
+        "option 1": 0,
+        "option 2": 1
+      },
+      "ground_truth": "To provide synchronization services to other PAN coordinators",
+      "ground_truth_char_count": 61,
+      "hard_rank": 124,
+      "hard_score": 206.55
+    },
+    "question 545": {
+      "question": "What is the purpose of the NWDAF discovery and selection process? [3GPP Release 18]",
+      "option 1": "To diagnose network-related neurological deficits by analyzing patient signal pathways (136 characters)",
+      "option 2": "To select an NWDAF instance based on required analytics capabilities",
+      "answer": {
+        "option 1": 0,
+        "option 2": 1
+      },
+      "ground_truth": "To select an NWDAF instance based on required analytics capabilities",
+      "ground_truth_char_count": 68,
+      "hard_rank": 125,
+      "hard_score": 206.4
+    },
+    "question 1269": {
+      "question": "What is the purpose of the IMS Multimedia Telephony service? [3GPP Release 17]",
+      "option 1": "To provide multimedia conversational communications between two or more users",
+      "option 2": "The \"correct answer\" provided has nothing to do with medicine",
+      "answer": {
+        "option 1": 1,
+        "option 2": 0
+      },
+      "ground_truth": "To provide multimedia conversational communications between two or more users",
+      "ground_truth_char_count": 77,
+      "hard_rank": 126,
+      "hard_score": 206.35
+    },
+    "question 168": {
+      "question": "What message does the gNB-CU send to establish the UE context in the gNB-DU? [3GPP Release 17]",
+      "option 1": "UE CONTEXT SETUP REQUEST",
+      "option 2": "PATIENT ADMISSION REQUEST FORM",
+      "answer": {
+        "option 1": 1,
+        "option 2": 0
+      },
+      "ground_truth": "UE CONTEXT SETUP REQUEST",
+      "ground_truth_char_count": 24,
+      "hard_rank": 127,
+      "hard_score": 206.2
+    },
+    "question 1224": {
+      "question": "What is the general URLLC (ultra-reliable low latency communication) requirement in terms of reliability and latency?",
+      "option 1": "A reliability target of (1-10^-3) for mission-critical data packets and an end-to-end latency not exceeding 5ms.",
+      "option 2": "Reliability of one packet with 32 bytes at (1-10^-5) and user plane latency of 1ms",
+      "answer": {
+        "option 1": 0,
+        "option 2": 1
+      },
+      "ground_truth": "Reliability of one packet with 32 bytes at (1-10^-5) and user plane latency of 1ms",
+      "ground_truth_char_count": 82,
+      "hard_rank": 128,
+      "hard_score": 206.1
+    },
+    "question 657": {
+      "question": "At what electric field strength can approximately 50% of standing adults perceive a 60 Hz field in an outdoor environment? [IEEE C95.1]",
+      "option 1": "20 kV/m",
+      "option 2": "2 kV/m",
+      "answer": {
+        "option 1": 1,
+        "option 2": 0
+      },
+      "ground_truth": "20 kV/m",
+      "ground_truth_char_count": 7,
+      "hard_rank": 129,
+      "hard_score": 205.85
+    },
+    "question 58": {
+      "question": "What is the function of the Next TWT Info/Suspend Duration field in the BAT frame format? [IEEE 802.11]",
+      "option 1": "To specify a flow suspension duration, in microseconds",
+      "option 2": "To indicate the recommended suspension time for a medication before drawing a blood level.",
+      "answer": {
+        "option 1": 1,
+        "option 2": 0
+      },
+      "ground_truth": "To specify a flow suspension duration, in microseconds",
+      "ground_truth_char_count": 54,
+      "hard_rank": 130,
+      "hard_score": 205.7
+    },
+    "question 1128": {
+      "question": "What is the safety factor for whole-body exposure in ordinary room environments over the entire 6 GHz to 300 GHz range? [IEEE C95.1]",
+      "option 1": "More than 10",
+      "option 2": "More than 50",
+      "answer": {
+        "option 1": 1,
+        "option 2": 0
+      },
+      "ground_truth": "More than 10",
+      "ground_truth_char_count": 12,
+      "hard_rank": 131,
+      "hard_score": 205.6
+    },
+    "question 1213": {
+      "question": "Which layer of the OSI model ensures the conversion of character codes, e.g. from ASCII to EBCDIC? [IEEE 802.3]",
+      "option 1": "Presentation Layer (layer 6)",
+      "option 2": "Physical Layer (layer 1)",
+      "answer": {
+        "option 1": 1,
+        "option 2": 0
+      },
+      "ground_truth": "Presentation Layer (layer 6)",
+      "ground_truth_char_count": 28,
+      "hard_rank": 132,
+      "hard_score": 205.4
+    },
+    "question 279": {
+      "question": "What information does the consumer of NF load analytics need to indicate in the request? [3GPP Release 18]",
+      "option 1": "Analytics ID and Target of Analytics Reporting",
+      "option 2": "Patient ID, diagnosis code, and required analytics timeframe",
+      "answer": {
+        "option 1": 1,
+        "option 2": 0
+      },
+      "ground_truth": "Analytics ID and Target of Analytics Reporting",
+      "ground_truth_char_count": 46,
+      "hard_rank": 133,
+      "hard_score": 205.3
+    },
+    "question 692": {
+      "question": "What is the term for the combination of exposure time with elevated temperature that results in tissue injuries? [IEEE C95.1]",
+      "option 1": "Critical thermal maximum",
+      "option 2": "Thermal dose threshold",
+      "answer": {
+        "option 1": 1,
+        "option 2": 0
+      },
+      "ground_truth": "Critical thermal maximum",
+      "ground_truth_char_count": 24,
+      "hard_rank": 134,
+      "hard_score": 205.2
+    },
+    "question 741": {
+      "question": "What is the channel generation process in the map-based hybrid model based on? [3GPP Release 17]",
+      "option 1": "Deterministic ray-tracing and stochastic components",
+      "option 2": "The deterministic cellular automata rules for tissue growth",
+      "answer": {
+        "option 1": 1,
+        "option 2": 0
+      },
+      "ground_truth": "Deterministic ray-tracing and stochastic components",
+      "ground_truth_char_count": 51,
+      "hard_rank": 135,
+      "hard_score": 205.05
+    },
+    "question 1510": {
+      "question": "What is the difference between mixed digital-optical beamforming and hybrid digital-analog beamforming?",
+      "option 1": "Mixed digital-optical beamforming combines digital and optical beamforming, while hybrid digital-analog beamforming combines digital and analog beamforming",
+      "option 2": "Mixed digital-optical beamforming utilizes digital processing with optical delay lines for phase control, whereas hybrid digital-analog beamforming uses digital processing with analog phase shifters, making the latter less precise but more cost-effective for certain applications.",
+      "answer": {
+        "option 1": 1,
+        "option 2": 0
+      },
+      "ground_truth": "Mixed digital-optical beamforming combines digital and optical beamforming, while hybrid digital-analog beamforming combines digital and analog beamforming",
+      "ground_truth_char_count": 155,
+      "hard_rank": 136,
+      "hard_score": 205.0
+    },
+    "question 1060": {
+      "question": "What is the main advantage of NOMA (Non-orthogonal multiple access) HetNet (Heterogeneous Network) compared to OFDM (Orthogonal Frequency Division Multiplex) HetNet?",
+      "option 1": "Higher spectrum efficiency.",
+      "option 2": "Topic is telecommunications, not medicine.",
+      "answer": {
+        "option 1": 1,
+        "option 2": 0
+      },
+      "ground_truth": "Higher spectrum efficiency.",
+      "ground_truth_char_count": 27,
+      "hard_rank": 137,
+      "hard_score": 204.85
+    },
+    "question 438": {
+      "question": "How does the achievable rate of NOMA-SM (non orthogonal multiple access-spatial modulation) compare to that of OMA (orthogonal multiple access)?",
+      "option 1": "The rates are generally comparable, with NOMA-SM offering only a marginal improvement in specific scenarios.",
+      "option 2": "The achievable rate of NOMA-SM is two-times higher than that of OMA",
+      "answer": {
+        "option 1": 0,
+        "option 2": 1
+      },
+      "ground_truth": "The achievable rate of NOMA-SM is two-times higher than that of OMA",
+      "ground_truth_char_count": 67,
+      "hard_rank": 138,
+      "hard_score": 204.85
+    },
+    "question 1606": {
+      "question": "What is the strict latency requirement for applications like factory automation and tele-surgery in 5G URLLC (ultra-reliable low latency communication)?",
+      "option 1": "Less than 1ms",
+      "option 2": "Less than 100ms",
+      "answer": {
+        "option 1": 1,
+        "option 2": 0
+      },
+      "ground_truth": "Less than 1ms",
+      "ground_truth_char_count": 13,
+      "hard_rank": 139,
+      "hard_score": 204.15
+    },
+    "question 1594": {
+      "question": "When does authentication (charging/billing network) occur in order to get access to services? [3GPP Release 18]",
+      "option 1": "After service access is granted",
+      "option 2": "For all types of calls",
+      "answer": {
+        "option 1": 0,
+        "option 2": 1
+      },
+      "ground_truth": "For all types of calls",
+      "ground_truth_char_count": 22,
+      "hard_rank": 140,
+      "hard_score": 204.1
+    },
+    "question 401": {
+      "question": "Which of the following techniques is used to provide superior spectral efficiency by multiplexing information signals at different power levels in UAV (Unmanned aerial vehicle) systems?",
+      "option 1": "NOMA",
+      "option 2": "N/A",
+      "answer": {
+        "option 1": 1,
+        "option 2": 0
+      },
+      "ground_truth": "NOMA",
+      "ground_truth_char_count": 4,
+      "hard_rank": 141,
+      "hard_score": 203.2
+    },
+    "question 891": {
+      "question": "What is the purpose of the Multi-Device (MuD) service? [3GPP Release 16]",
+      "option 1": "This question is outside the scope of medical expertise; I cannot provide a medically plausible distractor for a telecommunications standard.",
+      "option 2": "To enable a user to use different UEs that are registered under the same public user identity",
+      "answer": {
+        "option 1": 0,
+        "option 2": 1
+      },
+      "ground_truth": "To enable a user to use different UEs that are registered under the same public user identity",
+      "ground_truth_char_count": 93,
+      "hard_rank": 142,
+      "hard_score": 203.15
+    },
+    "question 262": {
+      "question": "What is the purpose of using orthogonal hopping sequences in multiple 802.11 networks in a single area? [IEEE 802.11]",
+      "option 1": "To minimize interference between the networks",
+      "option 2": "My expertise is limited to medical science, not wireless communication standards.",
+      "answer": {
+        "option 1": 1,
+        "option 2": 0
+      },
+      "ground_truth": "To minimize interference between the networks",
+      "ground_truth_char_count": 45,
+      "hard_rank": 143,
+      "hard_score": 202.75
+    },
+    "question 1314": {
+      "question": "Which IEEE standard introduced the thin Ethernet, also known as cheapernet or 10Base2? [IEEE 802.3]",
+      "option 1": "IEEE802.3a",
+      "option 2": "Hydrochlorothiazide",
+      "answer": {
+        "option 1": 1,
+        "option 2": 0
+      },
+      "ground_truth": "IEEE802.3a",
+      "ground_truth_char_count": 10,
+      "hard_rank": 144,
+      "hard_score": 202.5
+    },
+    "question 737": {
+      "question": "How many consecutive sub-carriers during one slot correspond to one downlink resource block? [3GPP Release 17]",
+      "option 1": "N/A",
+      "option 2": "12",
+      "answer": {
+        "option 1": 0,
+        "option 2": 1
+      },
+      "ground_truth": "12",
+      "ground_truth_char_count": 2,
+      "hard_rank": 145,
+      "hard_score": 202.1
+    },
+    "question 57": {
+      "question": "What should a VHT beamformee do when responding to a Beamforming Report Poll frame? [IEEE 802.11]",
+      "option 1": "Adjust the radiation beam angle based on the latest tumor imaging report",
+      "option 2": "Transmit only the indicated feedback segments",
+      "answer": {
+        "option 1": 0,
+        "option 2": 1
+      },
+      "ground_truth": "Transmit only the indicated feedback segments",
+      "ground_truth_char_count": 45,
+      "hard_rank": 146,
+      "hard_score": 201.75
+    },
+    "question 949": {
+      "question": "What is the purpose of UE radio capability signalling optimization? [3GPP Release 16]",
+      "option 1": "To efficiently signal UE radio capability information",
+      "option 2": "N/A - Question is outside medical domain",
+      "answer": {
+        "option 1": 1,
+        "option 2": 0
+      },
+      "ground_truth": "To efficiently signal UE radio capability information",
+      "ground_truth_char_count": 53,
+      "hard_rank": 147,
+      "hard_score": 201.15
+    },
+    "question 1044": {
+      "question": "Which state exists when the network has received an answer but the network has not yet awarded the call? [3GPP Release 18]",
+      "option 1": "Active state (N10)",
+      "option 2": "Connect request (N8)",
+      "answer": {
+        "option 1": 0,
+        "option 2": 1
+      },
+      "ground_truth": "Connect request (N8)",
+      "ground_truth_char_count": 20,
+      "hard_rank": 148,
+      "hard_score": 201.0
+    },
+    "question 1622": {
+      "question": "When can target UEs be positioned for lawful interception services? [3GPP Release 17]",
+      "option 1": "N/A - Question is outside the scope of medical expertise",
+      "option 2": "Under all circumstances required by local regulatory requirements",
+      "answer": {
+        "option 1": 0,
+        "option 2": 1
+      },
+      "ground_truth": "Under all circumstances required by local regulatory requirements",
+      "ground_truth_char_count": 65,
+      "hard_rank": 149,
+      "hard_score": 200.75
+    },
+    "question 220": {
+      "question": "How is the transmit spectral content defined in a given integration bandwidth? [IEEE 802.15.4]",
+      "option 1": "The ratio of the in-channel power to the out-of-channel power",
+      "option 2": "The total power of the signal contained within the specified frequency range.",
+      "answer": {
+        "option 1": 1,
+        "option 2": 0
+      },
+      "ground_truth": "The ratio of the in-channel power to the out-of-channel power",
+      "ground_truth_char_count": 61,
+      "hard_rank": 150,
+      "hard_score": 200.55
+    },
+    "question 687": {
+      "question": "Which measurements are agreed to be introduced for SL Positioning using SL PRS measurements? [3GPP Release 18]",
+      "option 1": "SL RSRP measurement",
+      "option 2": "Signal strength measurement",
+      "answer": {
+        "option 1": 1,
+        "option 2": 0
+      },
+      "ground_truth": "SL RSRP measurement",
+      "ground_truth_char_count": 19,
+      "hard_rank": 151,
+      "hard_score": 200.45
+    },
+    "question 593": {
+      "question": "What is the purpose of interworking between the IMS domain and the CS domain? [3GPP Release 17]",
+      "option 1": "To provide multimedia telephony communications",
+      "option 2": "**Analysis of the Problem:**",
+      "answer": {
+        "option 1": 1,
+        "option 2": 0
+      },
+      "ground_truth": "To provide multimedia telephony communications",
+      "ground_truth_char_count": 46,
+      "hard_rank": 152,
+      "hard_score": 200.3
+    },
+    "question 843": {
+      "question": "What does OTA REFSENS requirement ensure? [3GPP Release 18]",
+      "option 1": "N/A - Question is outside the medical domain.",
+      "option 2": "The minimum mean power received at the RIB for a specified reference measurement channel.",
+      "answer": {
+        "option 1": 0,
+        "option 2": 1
+      },
+      "ground_truth": "The minimum mean power received at the RIB for a specified reference measurement channel.",
+      "ground_truth_char_count": 89,
+      "hard_rank": 153,
+      "hard_score": 199.95
+    },
+    "question 14": {
+      "question": "What is the architecture called when the 5G AN is connected to the 4G Core Network? [3GPP Release 15]",
+      "option 1": "Non-Stand Alone (NSA)",
+      "option 2": "Stand-Alone (SA) Architecture",
+      "answer": {
+        "option 1": 1,
+        "option 2": 0
+      },
+      "ground_truth": "Non-Stand Alone (NSA)",
+      "ground_truth_char_count": 21,
+      "hard_rank": 154,
+      "hard_score": 199.55
+    },
+    "question 1154": {
+      "question": "What is the threshold for the detection of RF fields at frequencies of 2.45 GHz and above by human observers? [IEEE C95.1]",
+      "option 1": "0.5 °C",
+      "option 2": "~0.07 °C",
+      "answer": {
+        "option 1": 0,
+        "option 2": 1
+      },
+      "ground_truth": "~0.07 °C",
+      "ground_truth_char_count": 8,
+      "hard_rank": 155,
+      "hard_score": 199.4
+    },
+    "question 451": {
+      "question": "What is the operation of a WPCN (wireless powered communication network) model under the harvest-then-transmit protocol?",
+      "option 1": "Wireless devices harvest energy in the first phase and transmit data in the second phase",
+      "option 2": "This question pertains to telecommunications engineering, not clinical medicine, and therefore cannot be answered with medical knowledge.",
+      "answer": {
+        "option 1": 1,
+        "option 2": 0
+      },
+      "ground_truth": "Wireless devices harvest energy in the first phase and transmit data in the second phase",
+      "ground_truth_char_count": 88,
+      "hard_rank": 156,
+      "hard_score": 199.4
+    },
+    "question 942": {
+      "question": "Have low levels of RF exposure been shown to cause changes in hormones in laboratory animals? [IEEE C95.1]",
+      "option 1": "No, RF exposure only causes thermal effects, not hormonal.",
+      "option 2": "Yes, but the changes are inconsistent",
+      "answer": {
+        "option 1": 0,
+        "option 2": 1
+      },
+      "ground_truth": "Yes, but the changes are inconsistent",
+      "ground_truth_char_count": 37,
+      "hard_rank": 157,
+      "hard_score": 199.35
+    },
+    "question 1064": {
+      "question": "What happens when the DNAI mapping information is changed in the UDR? [3GPP Release 18]",
+      "option 1": "- Disease diagnosis and treatment",
+      "option 2": "UDR notifies the NEF with all the DNAI mapping information",
+      "answer": {
+        "option 1": 0,
+        "option 2": 1
+      },
+      "ground_truth": "UDR notifies the NEF with all the DNAI mapping information",
+      "ground_truth_char_count": 58,
+      "hard_rank": 158,
+      "hard_score": 198.9
+    },
+    "question 957": {
+      "question": "What are the three key requirements addressed by the solutions defined in the BBF (Broadband Forum) WT-378 specification?",
+      "option 1": "Per-packet load balancing, assigning a single address to end-hosts, and Network Ingress Filtering.",
+      "option 2": "Traffic prioritization for latency-sensitive applications, dual-stack support for IPv4 and IPv6, and subscriber session management and authentication.",
+      "answer": {
+        "option 1": 1,
+        "option 2": 0
+      },
+      "ground_truth": "Per-packet load balancing, assigning a single address to end-hosts, and Network Ingress Filtering.",
+      "ground_truth_char_count": 98,
+      "hard_rank": 159,
+      "hard_score": 198.9
+    },
+    "question 512": {
+      "question": "What are the data services included in MCData in Release 14? [3GPP Release 14]",
+      "option 1": "Exclusively the secure short message service for clinical alerts",
+      "option 2": "Both short message service and file transfer service",
+      "answer": {
+        "option 1": 0,
+        "option 2": 1
+      },
+      "ground_truth": "Both short message service and file transfer service",
+      "ground_truth_char_count": 52,
+      "hard_rank": 160,
+      "hard_score": 198.6
+    },
+    "question 1350": {
+      "question": "In what market sector are 3GPP networks expected to become an important tool? [3GPP Release 17]",
+      "option 1": "AV content production",
+      "option 2": "Medical imaging transmission",
+      "answer": {
+        "option 1": 1,
+        "option 2": 0
+      },
+      "ground_truth": "AV content production",
+      "ground_truth_char_count": 21,
+      "hard_rank": 161,
+      "hard_score": 198.55
+    },
+    "question 734": {
+      "question": "In the case of insufficient TXOP size, what does a QoS Null frame with a queue size transmit? [IEEE 802.11]",
+      "option 1": "TID and TXOP duration",
+      "option 2": "N/A - Question is not medical",
+      "answer": {
+        "option 1": 1,
+        "option 2": 0
+      },
+      "ground_truth": "TID and TXOP duration",
+      "ground_truth_char_count": 21,
+      "hard_rank": 162,
+      "hard_score": 198.55
+    },
+    "question 913": {
+      "question": "Which of the following is true about the location of MEC (Mobile Edge Computing) and C-RAN?",
+      "option 1": "MEC is co-located with base stations or aggregation points, while C-RAN is centralized in remote data centers.",
+      "option 2": "MEC and C-RAN refer to the same architectural concept where computing resources are virtualized and placed at cell tower sites, failing to distinguish between edge computing and centralized cloud radio processing.",
+      "answer": {
+        "option 1": 1,
+        "option 2": 0
+      },
+      "ground_truth": "MEC is co-located with base stations or aggregation points, while C-RAN is centralized in remote data centers.",
+      "ground_truth_char_count": 110,
+      "hard_rank": 163,
+      "hard_score": 198.5
+    },
+    "question 1228": {
+      "question": "What determines the number of layers (ʋ) for the associated PSSCH transmission in the same slot? [3GPP Release 17]",
+      "option 1": "Number of DMRS port",
+      "option 2": "Question is not medically relevant",
+      "answer": {
+        "option 1": 1,
+        "option 2": 0
+      },
+      "ground_truth": "Number of DMRS port",
+      "ground_truth_char_count": 19,
+      "hard_rank": 164,
+      "hard_score": 198.45
+    },
+    "question 723": {
+      "question": "What is the difference between bounded consecutive message dropout and unbounded consecutive message dropout?",
+      "option 1": "Bounded consecutive message dropout has limited number of consecutive message dropouts, while unbounded consecutive message dropout does not",
+      "option 2": "Bounded consecutive message dropout refers to a protocol where messages are dropped to manage bandwidth, while unbounded dropout is used to prioritize critical patient alerts over routine data. (Length: 150 characters)",
+      "answer": {
+        "option 1": 1,
+        "option 2": 0
+      },
+      "ground_truth": "Bounded consecutive message dropout has limited number of consecutive message dropouts, while unbounded consecutive message dropout does not",
+      "ground_truth_char_count": 140,
+      "hard_rank": 165,
+      "hard_score": 198.0
+    },
+    "question 1219": {
+      "question": "What does the QoE measurement configuration received from OAM or CN encapsulated in? [3GPP Release 14]",
+      "option 1": "A Measurement Control message",
+      "option 2": "A physician's order for vital signs (38 characters)",
+      "answer": {
+        "option 1": 1,
+        "option 2": 0
+      },
+      "ground_truth": "A Measurement Control message",
+      "ground_truth_char_count": 29,
+      "hard_rank": 166,
+      "hard_score": 197.95
+    },
+    "question 617": {
+      "question": "When does the UE monitor PDCCH skipping duration? [3GPP Release 17]",
+      "option 1": "When the UE detects poor radio link quality or high BLER",
+      "option 2": "During PDCCH monitoring adaptation mechanisms",
+      "answer": {
+        "option 1": 0,
+        "option 2": 1
+      },
+      "ground_truth": "During PDCCH monitoring adaptation mechanisms",
+      "ground_truth_char_count": 45,
+      "hard_rank": 167,
+      "hard_score": 197.75
+    },
+    "question 1084": {
+      "question": "What does the FTM field being set to 1 indicate? [IEEE 802.11]",
+      "option 1": "The BSSID has set the Fine Timing Measurement Responder field of the Extended Capabilities element to 1",
+      "option 2": "A positive Fetal Tissue Morphology (FTM) screen indicates a high risk of chromosomal aneuploidy, such as Trisomy 21, on prenatal testing. (143 characters)",
+      "answer": {
+        "option 1": 1,
+        "option 2": 0
+      },
+      "ground_truth": "The BSSID has set the Fine Timing Measurement Responder field of the Extended Capabilities element to 1",
+      "ground_truth_char_count": 103,
+      "hard_rank": 168,
+      "hard_score": 197.65
+    },
+    "question 1280": {
+      "question": "What is the difference between the passive attack and the active attack in terms of the ability to control pilot contamination?",
+      "option 1": "The active attack can control pilot contamination, while the passive attack cannot.",
+      "option 2": "The passive attack can control pilot contamination, while the active attack cannot. (Length: 73 characters)",
+      "answer": {
+        "option 1": 1,
+        "option 2": 0
+      },
+      "ground_truth": "The active attack can control pilot contamination, while the passive attack cannot.",
+      "ground_truth_char_count": 83,
+      "hard_rank": 169,
+      "hard_score": 197.65
+    },
+    "question 240": {
+      "question": "What is the definition of an Authenticator in IEEE Std 802.11-2020?",
+      "option 1": "This query involves an engineering specification, not a medical concept like a disease, treatment, or anatomical structure, so creating plausible clinical distractors is not possible within my designated field of knowledge.",
+      "option 2": "An entity at one end of a point-to-point LAN segment that facilitates authentication of the entity attached to the other end of that link",
+      "answer": {
+        "option 1": 0,
+        "option 2": 1
+      },
+      "ground_truth": "An entity at one end of a point-to-point LAN segment that facilitates authentication of the entity attached to the other end of that link",
+      "ground_truth_char_count": 137,
+      "hard_rank": 170,
+      "hard_score": 197.35
+    },
+    "question 1377": {
+      "question": "What is the main advantage of using Uplink-Downlink Asymmetric MSI (model state information) Exchange in edge ML?",
+      "option 1": "It improves the communication efficiency by reducing the uplink communication overhead",
+      "option 2": "It primarily enhances patient data privacy by encrypting the model parameters before transmission to the central server.",
+      "answer": {
+        "option 1": 1,
+        "option 2": 0
+      },
+      "ground_truth": "It improves the communication efficiency by reducing the uplink communication overhead",
+      "ground_truth_char_count": 86,
+      "hard_rank": 171,
+      "hard_score": 197.3
+    },
+    "question 125": {
+      "question": "What inputs are required for the Nmfaf_3daDataManagement_Configure service operation? [3GPP Release 18]",
+      "option 1": "Data Consumer or Analytics Consumer Information",
+      "option 2": "Database connection strings and API endpoint configurations (64 characters)",
+      "answer": {
+        "option 1": 1,
+        "option 2": 0
+      },
+      "ground_truth": "Data Consumer or Analytics Consumer Information",
+      "ground_truth_char_count": 47,
+      "hard_rank": 172,
+      "hard_score": 196.85
+    },
+    "question 1222": {
+      "question": "What does ThreshBackhRateDLWLAN, Low represent? [3GPP Release 17]",
+      "option 1": "Cannot generate medical distractors for telecommunications engineering content",
+      "option 2": "The backhaul available downlink bandwidth threshold for traffic steering from WLAN to E-UTRAN.",
+      "answer": {
+        "option 1": 0,
+        "option 2": 1
+      },
+      "ground_truth": "The backhaul available downlink bandwidth threshold for traffic steering from WLAN to E-UTRAN.",
+      "ground_truth_char_count": 94,
+      "hard_rank": 173,
+      "hard_score": 196.7
+    },
+    "question 801": {
+      "question": "Which MEC (mobile edge computing) concept assumes that the cloud services running at distributed data centers follow the UEs (user equipments) as they roam throughout the network?",
+      "option 1": "The correct medical answer",
+      "option 2": "Follow me cloud (FMC)",
+      "answer": {
+        "option 1": 0,
+        "option 2": 1
+      },
+      "ground_truth": "Follow me cloud (FMC)",
+      "ground_truth_char_count": 21,
+      "hard_rank": 174,
+      "hard_score": 196.55
+    },
+    "question 1239": {
+      "question": "What is the purpose of the mode 2-based PR (passive reflection) in RIS-aided V2X (vehicle-to-everything)?",
+      "option 1": "**Medical Focus Requirement**: As an AI specialized in medicine, I can only process and respond to medical questions involving:",
+      "option 2": "To allow the UE to autonomously select SL resources and operate without network coverage",
+      "answer": {
+        "option 1": 0,
+        "option 2": 1
+      },
+      "ground_truth": "To allow the UE to autonomously select SL resources and operate without network coverage",
+      "ground_truth_char_count": 88,
+      "hard_rank": 175,
+      "hard_score": 196.4
+    },
+    "question 787": {
+      "question": "Which protocol provides the full security triangle (origin authentication, data integrity, and confidentiality) in IP (Internet Protocol) networks?",
+      "option 1": "SSL/TLS",
+      "option 2": "IP/IPSec",
+      "answer": {
+        "option 1": 0,
+        "option 2": 1
+      },
+      "ground_truth": "IP/IPSec",
+      "ground_truth_char_count": 8,
+      "hard_rank": 176,
+      "hard_score": 196.4
+    },
+    "question 1596": {
+      "question": "How can the K-factor of LOS channel models be changed? [3GPP Release 17]",
+      "option 1": "By scaling the powers and re-normalizing the delay spread",
+      "option 2": "By reclassifying the patient from Killip class I to a higher class based on clinical symptoms",
+      "answer": {
+        "option 1": 1,
+        "option 2": 0
+      },
+      "ground_truth": "By scaling the powers and re-normalizing the delay spread",
+      "ground_truth_char_count": 57,
+      "hard_rank": 177,
+      "hard_score": 196.35
+    },
+    "question 6": {
+      "question": "What does STA B do on receiving the sounding PPDU from STA A? [IEEE 802.11]",
+      "option 1": "Computes steering matrices and sends a steered PPDU back to STA A.",
+      "option 2": "Requires actual medical content for valid distractor generation",
+      "answer": {
+        "option 1": 1,
+        "option 2": 0
+      },
+      "ground_truth": "Computes steering matrices and sends a steered PPDU back to STA A.",
+      "ground_truth_char_count": 66,
+      "hard_rank": 178,
+      "hard_score": 196.3
+    },
+    "question 1548": {
+      "question": "Which interface is used to support mobility and bearer management between the MME and S-GW? [3GPP Release 17]",
+      "option 1": "S11-interface",
+      "option 2": "S5/S8 interface",
+      "answer": {
+        "option 1": 1,
+        "option 2": 0
+      },
+      "ground_truth": "S11-interface",
+      "ground_truth_char_count": 13,
+      "hard_rank": 179,
+      "hard_score": 196.15
+    },
+    "question 118": {
+      "question": "What is the purpose of the radio resource partition in LTE-Advanced cellular networks with M2M (Machine-to-machine) communications?",
+      "option 1": "To improve the spectral efficiency of the network",
+      "option 2": "To prevent network congestion, analogous to managing airway resistance in asthma",
+      "answer": {
+        "option 1": 1,
+        "option 2": 0
+      },
+      "ground_truth": "To improve the spectral efficiency of the network",
+      "ground_truth_char_count": 49,
+      "hard_rank": 180,
+      "hard_score": 195.95
+    },
+    "question 702": {
+      "question": "What is the dosimetric estimate of the tissue maximum for modeling purposes? [IEEE C95.1]",
+      "option 1": "Mean electric field value averaged across all tissue types",
+      "option 2": "99th percentile electric field within each tissue type",
+      "answer": {
+        "option 1": 0,
+        "option 2": 1
+      },
+      "ground_truth": "99th percentile electric field within each tissue type",
+      "ground_truth_char_count": 54,
+      "hard_rank": 181,
+      "hard_score": 195.7
+    },
+    "question 738": {
+      "question": "What are the two benefits of exploiting MIMO in SWIPT (Simultaneous wireless information and power transfer) networks?",
+      "option 1": "Increased harvested energy and improved efficiency of information transfer",
+      "option 2": "Enhanced beamforming precision and reduced signal interference (45 characters)",
+      "answer": {
+        "option 1": 1,
+        "option 2": 0
+      },
+      "ground_truth": "Increased harvested energy and improved efficiency of information transfer",
+      "ground_truth_char_count": 74,
+      "hard_rank": 182,
+      "hard_score": 195.7
+    },
+    "question 779": {
+      "question": "What is the main difference between 5G and 6G in terms of capacity measurement?",
+      "option 1": "5G measures capacity in 1-D (bps/Hz) or 2-D (bps/Hz/m^2) and 6G measures capacity in 3-D (bps/Hz/m^3)",
+      "option 2": "5G measures capacity in 2-D (severity and duration), while 6G measures in 3-D by adding a third axis for patient comorbidity burden. (Length: 116 characters)",
+      "answer": {
+        "option 1": 1,
+        "option 2": 0
+      },
+      "ground_truth": "5G measures capacity in 1-D (bps/Hz) or 2-D (bps/Hz/m^2) and 6G measures capacity in 3-D (bps/Hz/m^3)",
+      "ground_truth_char_count": 101,
+      "hard_rank": 183,
+      "hard_score": 195.55
+    },
+    "question 867": {
+      "question": "What does the feature 'Enhanced status (on-network)' enable for the MCData service? [3GPP Release 15]",
+      "option 1": "Cannot generate a valid medical distractor for this technical question.",
+      "option 2": "Sharing the current MCData system defined status",
+      "answer": {
+        "option 1": 0,
+        "option 2": 1
+      },
+      "ground_truth": "Sharing the current MCData system defined status",
+      "ground_truth_char_count": 48,
+      "hard_rank": 184,
+      "hard_score": 195.4
+    },
+    "question 990": {
+      "question": "What are the basic UE measurement quantities for measurements within E-UTRAN? [3GPP Release 17]",
+      "option 1": "RSSI and SINR",
+      "option 2": "RSRP and RSRQ",
+      "answer": {
+        "option 1": 0,
+        "option 2": 1
+      },
+      "ground_truth": "RSRP and RSRQ",
+      "ground_truth_char_count": 13,
+      "hard_rank": 185,
+      "hard_score": 195.15
+    },
+    "question 213": {
+      "question": "Which coding scheme showed that an arbitrarily large secrecy rate is achievable for Gaussian wiretap channels with an external helper using structured integer and nested lattice codes?",
+      "option 1": "Nested lattice codes",
+      "option 2": "Nested linear block codes",
+      "answer": {
+        "option 1": 1,
+        "option 2": 0
+      },
+      "ground_truth": "Nested lattice codes",
+      "ground_truth_char_count": 20,
+      "hard_rank": 186,
+      "hard_score": 195.0
+    },
+    "question 1645": {
+      "question": "In an S1G BSS, when is S1G_1M preamble transmission allowed as the response? [IEEE 802.11]",
+      "option 1": "S1G_1M preamble transmission is not allowed in an S1G BSS",
+      "option 2": "Medical expertise cannot be applied to this IEEE 802.11 protocol query.",
+      "answer": {
+        "option 1": 1,
+        "option 2": 0
+      },
+      "ground_truth": "S1G_1M preamble transmission is not allowed in an S1G BSS",
+      "ground_truth_char_count": 57,
+      "hard_rank": 187,
+      "hard_score": 194.35
+    },
+    "question 547": {
+      "question": "What are the two main groups of logical channels in the MAC sublayer? [3GPP Release 17]",
+      "option 1": "Control channels and Traffic channels",
+      "option 2": "Signaling channels and Data channels",
+      "answer": {
+        "option 1": 1,
+        "option 2": 0
+      },
+      "ground_truth": "Control channels and Traffic channels",
+      "ground_truth_char_count": 37,
+      "hard_rank": 188,
+      "hard_score": 194.35
+    },
+    "question 65": {
+      "question": "What is the main challenge in designing a MAC (medium access control) protocol for RF-EHNs (radio frequency energy harvesting networks)?",
+      "option 1": "- Disease diagnosis and treatment",
+      "option 2": "Managing RF energy harvesting process",
+      "answer": {
+        "option 1": 0,
+        "option 2": 1
+      },
+      "ground_truth": "Managing RF energy harvesting process",
+      "ground_truth_char_count": 37,
+      "hard_rank": 189,
+      "hard_score": 194.35
+    },
+    "question 1421": {
+      "question": "What is Small Data Transmission (SDT)? [3GPP Release 18]",
+      "option 1": "A power-saving mode that disables all data transmission and signaling to extend device battery life, used primarily in RRC_IDLE state. (Length: 121 chars)",
+      "option 2": "A procedure allowing data and/or signalling transmission while remaining in RRC_INACTIVE state.",
+      "answer": {
+        "option 1": 0,
+        "option 2": 1
+      },
+      "ground_truth": "A procedure allowing data and/or signalling transmission while remaining in RRC_INACTIVE state.",
+      "ground_truth_char_count": 95,
+      "hard_rank": 190,
+      "hard_score": 194.25
+    },
+    "question 203": {
+      "question": "What is the function of the near-RT RIC (RAN Intelligent Controller) in the O-RAN architecture?",
+      "option 1": "To enable control and optimization of the protocol stack functions of the RAN through xApps",
+      "option 2": "Its primary function is to collect and process all performance measurement data from the RAN for network monitoring purposes. (Length: 113 characters)",
+      "answer": {
+        "option 1": 1,
+        "option 2": 0
+      },
+      "ground_truth": "To enable control and optimization of the protocol stack functions of the RAN through xApps",
+      "ground_truth_char_count": 91,
+      "hard_rank": 191,
+      "hard_score": 194.05
+    },
+    "question 175": {
+      "question": "What is the relationship between the variations of normalized instantaneous channel gain and the number of antennas in NLoS (Non Line of Sight) propagation?",
+      "option 1": "**To properly assist you:**",
+      "option 2": "Decreases as the number of antennas increases",
+      "answer": {
+        "option 1": 0,
+        "option 2": 1
+      },
+      "ground_truth": "Decreases as the number of antennas increases",
+      "ground_truth_char_count": 45,
+      "hard_rank": 192,
+      "hard_score": 193.75
+    },
+    "question 1400": {
+      "question": "In the NWDAF providing PDU Session traffic analytics, who requests or subscribes to the NWDAF? [3GPP Release 18]",
+      "option 1": "UPF",
+      "option 2": "PCF",
+      "answer": {
+        "option 1": 0,
+        "option 2": 1
+      },
+      "ground_truth": "PCF",
+      "ground_truth_char_count": 3,
+      "hard_rank": 193,
+      "hard_score": 193.65
+    },
+    "question 1597": {
+      "question": "What are the components of a practical PHY (physical) layer architecture for RSMA (Rate-splitting multiple access)?",
+      "option 1": "Finite constellation modulation schemes, finite length polar codes, and AMC",
+      "option 2": "The SOAP note format: Subjective, Objective, Assessment, and Plan documentation.",
+      "answer": {
+        "option 1": 1,
+        "option 2": 0
+      },
+      "ground_truth": "Finite constellation modulation schemes, finite length polar codes, and AMC",
+      "ground_truth_char_count": 75,
+      "hard_rank": 194,
+      "hard_score": 193.25
+    },
+    "question 1415": {
+      "question": "What is the purpose of scrambling in the physical uplink shared channel? [3GPP Release 17]",
+      "option 1": "- Disease diagnosis and treatment",
+      "option 2": "To randomize the bits before modulation.",
+      "answer": {
+        "option 1": 0,
+        "option 2": 1
+      },
+      "ground_truth": "To randomize the bits before modulation.",
+      "ground_truth_char_count": 40,
+      "hard_rank": 195,
+      "hard_score": 193.0
+    },
+    "question 827": {
+      "question": "What is the key difference between propagation RME (radio map estimation) and signal strength RME?",
+      "option 1": "Propagation RME is used in ultrasound to model wave travel through heterogeneous tissues, and signal strength RME is a parameter in MRI to estimate local magnetic field inhomogeneities affecting image quality. (Character count: 172)",
+      "option 2": "Propagation RME estimates the channel gains between arbitrary pairs of locations, while signal strength RME estimates the path loss between two locations.",
+      "answer": {
+        "option 1": 0,
+        "option 2": 1
+      },
+      "ground_truth": "Propagation RME estimates the channel gains between arbitrary pairs of locations, while signal strength RME estimates the path loss between two locations.",
+      "ground_truth_char_count": 154,
+      "hard_rank": 196,
+      "hard_score": 193.0
+    },
+    "question 494": {
+      "question": "What is the purpose of the third address in frames to the AP? [IEEE 802.11]",
+      "option 1": "A medical professional's knowledge base is not applicable to this networking standard query.",
+      "option 2": "To forward data to the appropriate location in the distribution system",
+      "answer": {
+        "option 1": 0,
+        "option 2": 1
+      },
+      "ground_truth": "To forward data to the appropriate location in the distribution system",
+      "ground_truth_char_count": 70,
+      "hard_rank": 197,
+      "hard_score": 192.5
+    },
+    "question 873": {
+      "question": "What type of control information can be provided by a PSFCH transmission? [3GPP Release 17]",
+      "option 1": "Question is about telecommunications, not medicine or healthcare.",
+      "option 2": "Both HARQ-ACK information and conflict information",
+      "answer": {
+        "option 1": 0,
+        "option 2": 1
+      },
+      "ground_truth": "Both HARQ-ACK information and conflict information",
+      "ground_truth_char_count": 50,
+      "hard_rank": 198,
+      "hard_score": 192.5
+    },
+    "question 1187": {
+      "question": "Which protocol is used in the back-end authentication server in the 802.1x architecture? [IEEE 802.11]",
+      "option 1": "EHR",
+      "option 2": "RADIUS",
+      "answer": {
+        "option 1": 0,
+        "option 2": 1
+      },
+      "ground_truth": "RADIUS",
+      "ground_truth_char_count": 6,
+      "hard_rank": 199,
+      "hard_score": 192.3
+    },
+    "question 1294": {
+      "question": "What does NEF do after receiving the DNAI mapping information from UDR? [3GPP Release 18]",
+      "option 1": "Initiates a charging request to the CHF",
+      "option 2": "Determines the suitable DNAI(s)",
+      "answer": {
+        "option 1": 0,
+        "option 2": 1
+      },
+      "ground_truth": "Determines the suitable DNAI(s)",
+      "ground_truth_char_count": 31,
+      "hard_rank": 200,
+      "hard_score": 192.05
+    }
+  }
+}

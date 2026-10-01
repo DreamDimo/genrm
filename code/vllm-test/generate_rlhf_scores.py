@@ -34,7 +34,7 @@ BASE_URL = "http://localhost:6009/v1/"  # 根据实际情况修改
 MODEL_NAME = 'Qwen3-8B'
 
 # 数据集路径
-DATASET_PATH = "/mnt/public/wwj/zhaozq/exp1/dataset/TeleQnA/20251227_newest/TeleQnA_test.json"
+DATASET_PATH = "/seu_share/home/220256455/GREMA/dataset/TeleQnA/TeleQnA_test_llama3p1-8b.json"
 
 # 并发配置
 MAX_CONCURRENT_REQUESTS = 20  # 最大并发请求数
@@ -45,8 +45,8 @@ API_TIMEOUT = 60.0  # API超时时间（秒）
 model = MODEL_NAME
 # 文件路径
 timestamp = datetime.now().strftime('%Y%m%d_%H%M%S')
-CHECKPOINT_FILE = f"/mnt/public/wwj/zhaozq/exp1/verl/huawei/experiments/result/rlhf_scores_checkpoint_{model}_{timestamp}.json"
-OUTPUT_FILE = f"/mnt/public/wwj/zhaozq/exp1/verl/huawei/experiments/result/rlhf_scores_{model}_{timestamp}.json"
+CHECKPOINT_FILE = f"/seu_share/home/220256455/GREMA/result/rlhf_scores_checkpoint_{model}_{timestamp}.json"
+OUTPUT_FILE = f"/seu_share/home/220256455/GREMA/result/rlhf_scores_{model}_{timestamp}.json"
 
 # API 端点
 API_ENDPOINT = f"{BASE_URL}score/evaluation"
@@ -397,4 +397,5 @@ async def main():
 
 if __name__ == "__main__":
     asyncio.run(main())
+
 

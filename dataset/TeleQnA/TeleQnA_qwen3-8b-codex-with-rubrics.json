@@ -1,0 +1,1399 @@
+{
+  "question 646": {
+    "question": "In the device-free ISAC (integrated sensing and communication) over memoryless multiple-access channels with mono-static sensing, what are the constraints for the inner bound of the capacity-distortion tradeoff region?",
+    "option 1": "Orthogonality and power constraints",
+    "option 2": "Inner bound constraints involve power allocation and distortion constraints.",
+    "answer": {
+      "option 1": 0,
+      "option 2": 1
+    },
+    "rubrics": [
+      "A correct answer must state that the constraints arise from the memoryless multiple-access channel's capacity region and incorporate a distortion constraint for the sensing output.",
+      "The inner bound is defined by constraints on the rates of messages to the decoder and a joint constraint on the distribution of transmitted codewords and the state estimate for sensing.",
+      "An answer is wrong if it confuses device-free sensing (with a passive target) for device-based sensing, or omits the distortion metric's dependency on the channel output.",
+      "A correct answer must identify the core trade-off: communication rates (R1, R2,...) must satisfy multiple-access capacity bounds while the sensing distortion (D) is bounded by an expected function of the channel output.",
+      "An answer is incorrect if it fails to specify that the key constraints involve an auxiliary random variable or input distribution, tying the communication and sensing objectives into a single joint information-theoretic expression."
+    ]
+  },
+  "question 1116": {
+    "question": "Which power saving scheme achieves power consumption reduction by potentially skipping PDCCH monitoring at subsequent slots of PDSCH/PUSCH transmission? [3GPP Release 16]",
+    "option 1": "Release 16 introduced inactive mode for NR.",
+    "option 2": "Enhanced Discontinuous Reception (eDRX)",
+    "answer": {
+      "option 1": 0,
+      "option 2": 0
+    },
+    "rubrics": [
+      "The answer must correctly associate the mechanism with reducing UE power consumption by skipping PDCCH monitoring opportunities after a grant is received, not by other means like Discontinuous Reception (DRX) or going to sleep.",
+      "An answer is incorrect if it confuses this with latency reduction techniques, like minimizing K0/K2, which require more frequent PDCCH monitoring instead of skipping it.",
+      "The answer is incorrect if it cites a 3GPP Release (e.g., 15 or 17) other than the specified Release 16 for this specific power saving enhancement.",
+      "A correct answer should imply that the UE, after detecting a PDSCH/PUSCH grant, can skip PDCCH in following slots within the same scheduling period, as this is the core power-saving action."
+    ]
+  },
+  "question 77": {
+    "question": "When the user profile is changed in the UDM/UDR and affects the user profile in the AMF, how does the UDM notify the affected AMF? [3GPP Release 18]",
+    "option 1": "UDM sends N4 session modification request to AMF.",
+    "option 2": "The UDM notifies the AMF via the N26 interface.",
+    "answer": {
+      "option 1": 0,
+      "option 2": 0
+    },
+    "rubrics": [
+      "The correct answer must state that the UDM initiates an Nudm_SDM_Notification service operation towards the AMF, as defined in 3GPP TS 29.503.",
+      "An answer is incorrect if it describes a pull-based mechanism (e.g., the AMF polling the UDM) as the primary notification method for this profile change scenario.",
+      "An answer is incorrect if it confuses this procedure with the UE-initiated Deregistration or Registration procedures, or with notifications sent to the SMF (Nudm_SDM_Info)."
+    ]
+  },
+  "question 838": {
+    "question": "In what scenarios may the network operator reduce network traffic further without reducing the Quality of Service (QoS)? [3GPP Release 17]",
+    "option 1": "Network slicing and dynamic resource allocation.",
+    "option 2": "Using network slicing for optimized resource allocation.",
+    "answer": {
+      "option 1": 0,
+      "option 2": 0
+    },
+    "rubrics": [
+      "A correct answer must identify scenarios where traffic reduction is achieved by eliminating redundant or unnecessary data transmission, not by degrading user-perceived service quality.",
+      "An answer is incorrect if it suggests reducing QoS parameters (e.g., lowering bitrate, increasing latency) as a method, as this directly contradicts the 'without reducing QoS' requirement.",
+      "The answer should correctly frame the concept as improving network efficiency or resource utilization, for example through enhanced traffic steering, network slicing policies, or application-aware optimizations.",
+      "A common error is proposing generic compression or caching without linking it to 3GPP-specified procedures or the control/user plane context defined in Release 17 standards."
+    ]
+  },
+  "question 638": {
+    "question": "What is the purpose of the NR Coverage and Capacity Optimization (CCO) function? [3GPP Release 17]",
+    "option 1": "Improves network performance through coverage and capacity enhancements.",
+    "option 2": "Optimizes network performance by balancing coverage and capacity.",
+    "answer": {
+      "option 1": 1,
+      "option 2": 1
+    },
+    "rubrics": [
+      "A correct answer must state that the primary purpose of NR CCO is to autonomously optimize radio coverage and capacity in a 5G network, often by adjusting cell parameters.",
+      "The answer must correctly associate CCO with Self-Organizing Network (SON) functionality for automated operation and management (OAM).",
+      "An answer is incorrect if it confuses CCO with a different SON function, such as Mobility Robustness Optimization (MRO) or Mobility Load Balancing (MLB), which have distinct primary objectives.",
+      "The answer should reflect that CCO operates based on performance measurements (e.g., from UEs and gNBs) to adjust parameters like antenna tilt, power, or PCI to improve coverage/capacity trade-offs.",
+      "An answer is fundamentally wrong if it describes CCO as a manual planning tool, a core network function, or a feature exclusive to a different RAT (e.g., LTE) without the 5G NR context."
+    ]
+  },
+  "question 64": {
+    "question": "What are the four service types defined for network slicing in the 3GPP Release 16 specifications?",
+    "option 1": "eMBB, URLLC, mMTC, and NPB",
+    "option 2": "E2E service, B2B service, IaaS service, and NaaS service.",
+    "answer": {
+      "option 1": 1,
+      "option 2": 0
+    },
+    "rubrics": []
+  },
+  "question 971": {
+    "question": "What conclusion was reached regarding the possibility of adverse health effects from chronic low-level exposure? [IEEE C95.1]",
+    "option 1": "No adverse health effects were found.",
+    "option 2": "No adverse health effects were found from chronic low-level exposure.",
+    "answer": {
+      "option 1": 1,
+      "option 2": 1
+    },
+    "rubrics": [
+      "A correct answer must state that the standard's conclusion is that no adverse health effects are established for exposure below the defined limits.",
+      "The answer must correctly reference the specific conclusion from IEEE C95.1 regarding chronic, low-level RF exposure, not just general safety statements.",
+      "An answer is incorrect if it asserts that chronic low-level exposure is proven to be harmful or poses a definite health risk according to the standard.",
+      "The answer must reflect the scientific consensus and regulatory philosophy embedded in the standard, which is based on the absence of confirmed evidence of harm at exposure levels below the limits.",
+      "An answer is incorrect if it confuses the standard's conclusion with a statement of absolute, proven safety for all individuals under all conditions; the standard establishes protective limits based on current scientific knowledge."
+    ]
+  },
+  "question 214": {
+    "question": "What does the UE do if it receives an RRC message on DCCH or CCCH that does not include a mandatory field? [3GPP Release 17]",
+    "option 1": "The UE shall discard the message.",
+    "option 2": "The UE shall discard the message and assume it is corrupted.",
+    "answer": {
+      "option 1": 1,
+      "option 2": 1
+    },
+    "rubrics": [
+      "The answer must be specific to a mandatory field being missing, not just any error in the message.",
+      "The answer must be consistent with 3GPP TS 38.331 handling of invalid ASN.1 syntax (like a missing mandatory field), not a procedural or conditional violation."
+    ]
+  },
+  "question 974": {
+    "question": "What does the SN-CU-UP send to the SN-CU-CP after receiving the BEARER CONTEXT MODIFICATION REQUEST message? [3GPP Release 17]",
+    "option 1": "Bearer Context Modification Response",
+    "option 2": "Bearer Context Modification Response message.",
+    "answer": {
+      "option 1": 1,
+      "option 2": 1
+    },
+    "rubrics": [
+      "The correct answer must state that the SN-CU-UP sends a BEARER CONTEXT MODIFICATION RESPONSE message.",
+      "The answer must correctly identify the message flow direction (from SN-CU-UP to SN-CU-CP) and the initiating message (BEARER CONTEXT MODIFICATION REQUEST).",
+      "An answer is incorrect if it describes the SN-CU-UP sending a request (e.g., a new BEARER CONTEXT MODIFICATION REQUEST) instead of a response.",
+      "An answer is incorrect if it confuses this E1-AP procedure with other procedures (e.g., Bearer Context Setup, Bearer Context Release).",
+      "The answer must be consistent with the 3GPP NG-RAN architecture and the E1-AP protocol specification for the Bearer Context Modification procedure."
+    ]
+  },
+  "question 1009": {
+    "question": "Which technology can be used for the connection between the Evolved ProSe Remote UE and the Evolved ProSe UE-to-Network Relay? [3GPP Release 17]",
+    "option 1": "Narrowband Internet of Things (NB-IoT)",
+    "option 2": "Narrowband Internet of Things (NB-IoT)",
+    "answer": {
+      "option 1": 0,
+      "option 2": 0
+    },
+    "rubrics": []
+  },
+  "question 1344": {
+    "question": "What conditions must be met for voice call continuity during emergency calls? [3GPP Release 18]",
+    "option 1": "UE supports EPS fallback and NR coverage for voice call continuity during",
+    "option 2": "Voice call continuity requires core network and radio interface support for",
+    "answer": {
+      "option 1": 0,
+      "option 2": 0
+    },
+    "rubrics": []
+  },
+  "question 1331": {
+    "question": "What is the duality between transmit beamforming with precoding in the downlink and receive beamforming with SIC (Successive interference cancellation) in the uplink?",
+    "option 1": "Uplink SIC mirrors downlink precoding via channel reciprocity.",
+    "option 2": "The uplink SIC mirrors downlink precoding through reciprocal channel properties.",
+    "answer": {
+      "option 1": 1,
+      "option 2": 1
+    },
+    "rubrics": [
+      "A correct answer must state that the duality is based on the mathematical equivalence of the downlink broadcast channel with precoding and the uplink multiple-access channel with SIC, as established by the MAC-BC duality theorem.",
+      "The answer must correctly identify that the role of the linear precoding matrix (e.g., Zero-Forcing) in the downlink corresponds to the role of the linear receive filter (e.g., decorrelator) combined with SIC ordering in the uplink.",
+      "An answer is incorrect if it confuses the fundamental roles, such as stating that SIC is used in the downlink or that precoding is used for interference cancellation at the user terminals in the uplink.",
+      "The answer must convey that this duality implies the same set of beamforming vectors (or their mathematical equivalents) can achieve the same signal-to-interference-plus-noise ratio (SINR) targets or sum capacity in both directions under a total power constraint."
+    ]
+  },
+  "question 885": {
+    "question": "How are subsequent UL transmissions handled in the SDT procedure? [3GPP Release 18]",
+    "option 1": "Subsequent UL transmissions are allowed in the SDT procedure.",
+    "option 2": "Subsequent UL transmissions are scheduled based on grant information from the",
+    "answer": {
+      "option 1": 1,
+      "option 2": 1
+    },
+    "rubrics": [
+      "An answer is incorrect if it states that the UE must perform a full Random Access Channel (RACH) procedure for each subsequent UL transmission during the SDT procedure.",
+      "An answer is incorrect if it conflates the SDT procedure with the initial access or transition to RRC_CONNECTED state, failing to recognize SDT's purpose of transmitting data while remaining in RRC_INACTIVE."
+    ]
+  },
+  "question 1506": {
+    "question": "What is the maximum acceptable lapse between a moment (e.g. head rotation) and a frame's pixels corresponding to the new field of view (FOV) for providing a pleasant immersive VR (Virtual Reality) experience?",
+    "option 1": "100 milliseconds or less.",
+    "option 2": "Less than 20 milliseconds for a seamless VR experience.",
+    "answer": {
+      "option 1": 0,
+      "option 2": 1
+    },
+    "rubrics": [
+      "A correct answer must identify the critical threshold for motion-to-photon latency, which is widely accepted as 20 milliseconds or less for a pleasant, immersive VR experience.",
+      "The answer must correctly link the concept to the user's perception of 'presence' and the avoidance of simulator sickness, which are compromised by higher latencies.",
+      "An answer is incorrect if it confuses this end-to-end system latency with other metrics like display refresh rate (e.g., 90 Hz) or suggests acceptable latencies significantly above 50 ms.",
+      "The answer should recognize that this latency encompasses the total pipeline from sensor input (e.g., IMU), through application and rendering, to the final pixel update on the display.",
+      "A correct answer may reference that sub-20ms is a target for high-end systems, and that lower latencies (e.g., <15ms) are increasingly sought for optimal comfort and immersion."
+    ]
+  },
+  "question 1669": {
+    "question": "What information is provided by the SMF to the UPF during the N4 Session Establishment procedure? [3GPP Release 18]",
+    "option 1": "Bearer context and QoS rules.",
+    "option 2": "SMF provides UPF with session parameters and flow rules.",
+    "answer": {
+      "option 1": 1,
+      "option 2": 1
+    },
+    "rubrics": [
+      "A correct answer must state that the SMF provides the UPF with the PDRs (Packet Detection Rules) and FARs (Forwarding Action Rules) required to establish the user plane context.",
+      "A correct answer must include that the SMF provides the UPF with QoS Enforcement Rules (QERs) and/or Usage Reporting Rules (URRs) as part of the session context.",
+      "An answer is incorrect if it conflates N4 with N11 or N10 interfaces, or states the SMF provides AMF/UDM-derived information like subscription data or policy decisions directly.",
+      "A correct answer should reference the establishment of the N4 session as the context for providing these rules, not the modification or release procedures."
+    ]
+  },
+  "question 1022": {
+    "question": "Which feature in Rel-16 allows transmission of uplink data payload without performing random access procedures? [3GPP Release 16]",
+    "option 1": "Non-Contention Based Uplink Transmission",
+    "option 2": "Uplink data transmission without random access in Rel-16 is called",
+    "answer": {
+      "option 1": 0,
+      "option 2": 0
+    },
+    "rubrics": []
+  },
+  "question 369": {
+    "question": "What is the responsibility of the NG-RAN regarding the maximum UP integrity protection data rate? [3GPP Release 18]",
+    "option 1": "The NG-RAN ensures the maximum UP integrity protection data rate is not exceeded",
+    "option 2": "The NG-RAN ensures the maximum UP integrity protection data rate is not exceeded",
+    "answer": {
+      "option 1": 1,
+      "option 2": 1
+    },
+    "rubrics": []
+  },
+  "question 1550": {
+    "question": "What does the SN-DU send to the SN-CU after receiving the UE CONTEXT SETUP REQUEST message? [3GPP Release 17]",
+    "option 1": "UE Context Setup Response",
+    "option 2": "UE CONTEXT SETUP RESPONSE message.",
+    "answer": {
+      "option 1": 1,
+      "option 2": 1
+    },
+    "rubrics": [
+      "A correct answer must state that the SN-DU sends a UE CONTEXT SETUP RESPONSE message to the SN-CU.",
+      "The answer must correctly identify the direction of the message (from SN-DU to SN-CU) and the initiating trigger (the reception of the UE CONTEXT SETUP REQUEST).",
+      "An answer is incorrect if it states the SN-DU sends a UE CONTEXT SETUP REQUEST, as this is the message it receives, not sends.",
+      "An answer is incorrect if it confuses the protocol or interface, e.g., stating a message is sent over F1-C when the context is about E1, or involving the wrong network function (e.g., gNB-CU-UP).",
+      "An answer is incorrect if it describes a different procedure, such as modification or release, instead of the initial setup response."
+    ]
+  },
+  "question 1217": {
+    "question": "What happens to the capacity of the MIMO channel with receiver CSI (Channel State Information) when the transmit power constraint and the bandwidth are doubled?",
+    "option 1": "Capacity increases by a factor of four.",
+    "option 2": "Capacity increases by a factor of four.",
+    "answer": {
+      "option 1": 0,
+      "option 2": 0
+    },
+    "rubrics": [
+      "Correctly applies the high-SNR capacity formula, C = N_min * B * log2(1 + SNR), or the SNR-invariant relationship: Capacity scales linearly with the number of spatial degrees of freedom (N_min = min(N_t, N_r)) and with bandwidth (B).",
+      "Correctly analyzes the power scaling: Doubling transmit power (P) while doubling bandwidth (B) keeps the SNR per degree of freedom constant, as SNR per dimension scales as P/(N0 * B * N_min).",
+      "Arrives at the correct conclusion: Capacity doubles because the system scales the degrees of freedom in both the power (via constant SNR) and bandwidth domains, leading to a multiplicative factor of 2.",
+      "Recognizes the critical role of 'receiver CSI': The capacity formula and scaling used is for the case where the receiver knows the channel perfectly; the answer must not incorrectly assume or imply a need for transmitter CSI to achieve this scaling.",
+      "Does not claim that capacity quadruples (a common error from misapplying log rules to the (1+SNR) term) or that scaling depends on specific antenna configuration beyond N_min; the scaling result is general for any fixed N_t, N_r."
+    ]
+  },
+  "question 726": {
+    "question": "What did the study item on enhanced LTE support for aerial vehicles in Release 15 identify as a potential solution for interference detection and mitigation?",
+    "option 1": "Intercell interference coordination",
+    "option 2": "Use of enhanced inter-cell interference coordination techniques.",
+    "answer": {
+      "option 1": 1,
+      "option 2": 1
+    },
+    "rubrics": [
+      "The correct answer must identify 'beamforming' or 'beam-based interference detection and mitigation' as the potential solution identified in the Release 15 study item.",
+      "The answer must correctly link the solution to managing interference from aerial vehicles (UAVs) to/from terrestrial LTE networks.",
+      "An answer is incorrect if it names a solution not part of the Release 15 study conclusions, such as power control alone, dedicated spectrum, or non-3GPP technologies like radar.",
+      "The answer must be specific to the technical scope of 3GPP Release 15's work on 'Enhanced LTE support for aerial vehicles'.",
+      "An answer is incorrect if it misattributes the solution to a different 3GPP release (e.g., Release 16 or 17) or a different study item (e.g., NR-UAV)."
+    ]
+  },
+  "question 533": {
+    "question": "What is the purpose of the enhancements in the feature VoIMS via Trusted and Untrusted WLAN access? [3GPP Release 15]",
+    "option 1": "Enable secure VoIMS services over both trusted and untrusted WLANs.",
+    "option 2": "Enable secure VoIMS service over both trusted and untrusted WLAN networks.",
+    "answer": {
+      "option 1": 1,
+      "option 2": 1
+    },
+    "rubrics": [
+      "An incorrect answer would conflate the purpose with unrelated legacy features (e.g., IMS Centralized Services) or incorrectly suggest VoIMS over WLAN is only about emergency services or is independent of 5G core network integration."
+    ]
+  },
+  "question 1256": {
+    "question": "What is the optimal transmit beamformer for the special case of $N_T=2, N_R=2, N_E=1$ in a MIMO wiretap channel?",
+    "option 1": "ZF beamformer with secrecy rate maximization",
+    "option 2": "ZFBF with artificial noise injection.",
+    "answer": {
+      "option 1": 0,
+      "option 2": 0
+    },
+    "rubrics": [
+      "The answer must recognize that for this specific case (N_T=2, N_R=2, N_E=1), the solution simplifies from a general MIMO wiretap problem, and the beamformer is a 2x1 complex vector maximizing the secrecy rate.",
+      "An answer is incorrect if it proposes a standard MRT (Maximum Ratio Transmission) beamformer towards Bob without considering the eavesdropper, or a ZF (Zero-Forcing) null towards Eve that does not maximize the secrecy rate criterion.",
+      "The answer must be grounded in the secrecy rate maximization (SRM) or signal-to-leakage-and-noise ratio (SLNR) maximization framework for the wiretap channel, not general MIMO capacity without security."
+    ]
+  },
+  "question 672": {
+    "question": "Which 3GPP standard describes seamless and non-seamless handover solutions between 3GPP and non-3GPP access networks?",
+    "option 1": "36.413",
+    "option 2": "36.409 defines handover between 3GPP and non-3GPP networks.",
+    "answer": {
+      "option 1": 0,
+      "option 2": 0
+    },
+    "rubrics": [
+      "A correct answer must explicitly or implicitly refer to the standard that describes both seamless handover (mobility with service continuity) and non-seamless handover (mobility without service continuity) in the context of 3GPP-non-3GPP interworking.",
+      "An answer is incorrect if it names a standard that defines architectural requirements or stage 1 descriptions (e.g., TS 22.261) instead of the stage 2/3 technical specification detailing the handover procedures."
+    ]
+  },
+  "question 277": {
+    "question": "Why do AV production applications call for uncompressed or slightly compressed data? [3GPP Release 17]",
+    "option 1": "Minimize latency and ensure real-time processing.",
+    "option 2": "Uncompressed or slightly compressed data ensures high-quality audio and video",
+    "answer": {
+      "option 1": 1,
+      "option 2": 1
+    },
+    "rubrics": []
+  },
+  "question 649": {
+    "question": "Which statement about channel estimation in Intelligent reflecting surface assisted unmanned aerial vehicle communication is true?",
+    "option 1": "Channel estimation accuracy is critical for beamforming in IRS-enabled UAV",
+    "option 2": "Channel estimation accuracy is critical for optimizing beamforming in",
+    "answer": {
+      "option 1": 1,
+      "option 2": 1
+    },
+    "rubrics": [
+      "A correct answer must accurately identify the primary challenge of channel estimation in IRS-assisted UAV systems, which is the double-fading effect and the cascaded channel structure requiring estimation of the combined UAV-IRS-User path.",
+      "An answer is incorrect if it claims channel estimation for the IRS link is simple or equivalent to a direct point-to-point link, ignoring the passive, nearly instantaneous reflection property of the IRS that creates a cascaded channel.",
+      "A correct answer must acknowledge that practical estimation often involves configuring the IRS with different reflection patterns (e.g., using orthogonal pilots) to resolve the individual channel components or the overall cascaded channel."
+    ]
+  },
+  "question 976": {
+    "question": "What are the advantages of media modulation based MC compared to a conventional molecular communication system using non-switchable signaling molecules?",
+    "option 1": "Higher data rates and reduced interference",
+    "option 2": "Higher data rates and improved signal integrity through modulation techniques.",
+    "answer": {
+      "option 1": 1,
+      "option 2": 1
+    },
+    "rubrics": [
+      "A correct answer must state that media modulation enables dynamic control of the transmission channel's properties (e.g., viscosity, flow), allowing for higher data rates and more efficient signal propagation compared to a static channel.",
+      "A correct answer must explain that media modulation reduces intersymbol interference (ISI) by actively managing the propagation environment, a key advantage over systems using non-switchable molecules that cause persistent diffusion and signal mixing.",
+      "A correct answer must highlight that media modulation provides superior energy efficiency by modulating the medium itself, rather than continuously releasing large quantities of signaling molecules, which is a major drawback of conventional systems.",
+      "An answer is incorrect if it confuses media modulation with molecule-based modulation (e.g., concentration shift keying) or fails to distinguish between controlling the medium versus controlling the messenger particles."
+    ]
+  },
+  "question 903": {
+    "question": "Which layer of the OSI model is responsible for maintaining an error detection- and correction mechanism to handle transmission errors? [IEEE 802.3]",
+    "option 1": "Data Link Layer",
+    "option 2": "Data Link Layer",
+    "answer": {
+      "option 1": 1,
+      "option 2": 1
+    },
+    "rubrics": [
+      "The correct answer must identify the Data Link Layer (Layer 2) as the primary layer responsible for error detection and correction in the context of the IEEE 802.3 (Ethernet) standard.",
+      "An answer is incorrect if it names any layer other than the Data Link Layer (e.g., Physical, Network, Transport) as the one primarily responsible for this function within the IEEE 802.3 frame structure.",
+      "The answer must correctly associate the mechanism (e.g., Frame Check Sequence/FCS using CRC) with the Data Link Layer's LLC and/or MAC sublayers for IEEE 802.3.",
+      "An answer is incorrect if it conflates the Data Link Layer's error detection (which is robust in 802.3) with comprehensive error correction, as 802.3's FCS detects errors but typically triggers retransmission (a higher-layer function) rather than performing bit-level correction.",
+      "The answer must be consistent with the OSI model's division of responsibilities, where the Data Link Layer ensures reliable node-to-node delivery within a network segment, which includes error detection as a core function."
+    ]
+  },
+  "question 1582": {
+    "question": "What is the purpose of the Media Handling Extensions of IMS-based Telepresence work item? [3GPP Release 14]",
+    "option 1": "Enable media handling in IMS-based telepresence systems.",
+    "option 2": "To enable media handling in IMS-based telepresence systems.",
+    "answer": {
+      "option 1": 1,
+      "option 2": 1
+    },
+    "rubrics": [
+      "The answer must state that the purpose is to define the service-specific IMS profile and new media-related capabilities required for enabling commercial-grade Telepresence services.",
+      "The answer must correctly link the extensions to a specific Technical Specification (TS 26.114 Release 14) under the work item 3GPP SA4#86.",
+      "The answer must identify that the work item addresses enhancements for codecs, media transport, session setup procedures, and floor control for multi-stream telepresence sessions in an IMS context.",
+      "A wrong answer would mistakenly focus on general IMS multimedia principles unrelated to the specified Release 14 work item, or conflate it with older video telephony standards like H.324M or unrelated 3GPP subsystems.",
+      "The answer must convey that the purpose is to enable and standardize a service, not just to perform a generic technical function like 'transport media' or 'establish calls'."
+    ]
+  },
+  "question 1235": {
+    "question": "Which solutions in LTE support configurable reliability and latency combinations? [3GPP Release 18]",
+    "option 1": "URLLC with enhanced capabilities",
+    "option 2": "URLLC and eMBB in Release 18 provide configurable reliability and latency.",
+    "answer": {
+      "option 1": 0,
+      "option 2": 0
+    },
+    "rubrics": []
+  },
+  "question 1496": {
+    "question": "What is the purpose of S-NSSAI based congestion control? [3GPP Release 18]",
+    "option 1": "Optimize network resource allocation during congestion.",
+    "option 2": "To manage network congestion by limiting traffic based on S-NSSAI.",
+    "answer": {
+      "option 1": 0,
+      "option 2": 1
+    },
+    "rubrics": []
+  },
+  "question 1486": {
+    "question": "What is the purpose of the 'Connect-streaming' communication paradigm in management service interactions? [3GPP Release 17]",
+    "option 1": "Enables efficient real-time service management interactions.",
+    "option 2": "Enables efficient, continuous data transfer for real-time services.",
+    "answer": {
+      "option 1": 0,
+      "option 2": 1
+    },
+    "rubrics": []
+  },
+  "question 266": {
+    "question": "Which RIS-aided multiple access technology allows multiple users to transmit their information via RISs (reconfigurable intelligent surfaces) in non-overlapping domain frequency channels?",
+    "option 1": "RIS-aided NOMA",
+    "option 2": "RIS-aided NOMA.",
+    "answer": {
+      "option 1": 0,
+      "option 2": 0
+    },
+    "rubrics": [
+      "The correct answer must identify the technology as RIS-aided Frequency Division Multiple Access (RIS-aided FDMA).",
+      "The answer must correctly state that the technology's core principle is the allocation of non-overlapping frequency channels to different users.",
+      "An answer is incorrect if it confuses the domain with time (TDMA), code (CDMA), or power (NOMA), as the question specifies the 'non-overlapping domain frequency channels'.",
+      "The answer must correctly associate the RIS with aiding the multiple access scheme by reflecting/controlling signals for the users in their respective frequency bands.",
+      "An answer is incorrect if it proposes a generic or non-specific multiple access technology (e.g., just 'multiple access' or 'OFDMA' without the RIS-aided FDMA context) that does not match the precise technical description in the question."
+    ]
+  },
+  "question 1559": {
+    "question": "Which protocol does IEEE 802.1x use to exchange information with a device/user requesting access to a port? [IEEE 802.3]",
+    "option 1": "EAP over LAN",
+    "option 2": "EAP over LANs",
+    "answer": {
+      "option 1": 1,
+      "option 2": 1
+    },
+    "rubrics": [
+      "The answer must correctly identify Extensible Authentication Protocol (EAP) as the authentication framework used by IEEE 802.1X.",
+      "The answer must recognize that EAP operates over the IEEE 802 LAN segment, typically encapsulated in EAP over LAN (EAPoL) frames for Ethernet/IEEE 802.3.",
+      "An answer is incorrect if it names a non-authentication protocol from the network/transport layers (e.g., RADIUS, TACACS+, LDAP, DHCP, or HTTP) as the direct exchange protocol with the supplicant.",
+      "An answer is incorrect if it confuses the port control protocol (IEEE 802.1X itself) with the authentication protocol (EAP) used within that framework.",
+      "The answer must distinguish EAP as the authentication messaging protocol between the supplicant and authenticator, acknowledging that RADIUS is a back-end protocol between the authenticator and authentication server."
+    ]
+  },
+  "question 817": {
+    "question": "When a GLK AP uses a combination of methods to transmit the MSDU, how many times is each peer STA addressed? [IEEE 802.11]",
+    "option 1": "Once per MSDU transmission.",
+    "option 2": "Once per MSDU transmission.",
+    "answer": {
+      "option 1": 1,
+      "option 2": 1
+    },
+    "rubrics": [
+      "The correct answer must state that each peer STA is addressed exactly once, as the GLK (Groupcast with Link Adaptation) AP transmits a single MSDU (MAC Service Data Unit) using a combination of methods (e.g., OFDMA and/or MU-MIMO) to multiple STAs simultaneously.",
+      "The answer must be based on the IEEE 802.11ax (High Efficiency WLAN) standard, where GLK is defined as a method for efficient group-addressed (multicast/broadcast) frame delivery.",
+      "An answer is incorrect if it suggests the MSDU is transmitted multiple times (e.g., once per STA) or that the AP uses sequential unicast, as the core concept of GLK is simultaneous transmission to a group.",
+      "The answer must correctly interpret 'addressed' in the MAC layer context, meaning the frame's RA (Receiver Address) field targets the group or set of peer STAs, not that each STA receives a physically separate, individually-addressed frame.",
+      "An answer is incorrect if it confuses GLK with legacy multicast (where all STAs receive the same physical transmission) without acknowledging the 'combination of methods' (OFDMA/MU-MIMO) that define GLK's simultaneous, resource-efficient delivery."
+    ]
+  },
+  "question 431": {
+    "question": "What are the types of analytics that the NF can request in the Nnwdaf_AnalyticsSubscription_Subscribe Request? [3GPP Release 18]",
+    "option 1": "Analytics types requested by the NF include usage, performance",
+    "option 2": "Real-time, historical, and predictive analytics.",
+    "answer": {
+      "option 1": 0,
+      "option 2": 1
+    },
+    "rubrics": [
+      "The answer is incorrect if it lists analytics types from other services (e.g., Nnwdaf_EventsSubscription) or confuses the request with a different 3GPP service operation."
+    ]
+  },
+  "question 1333": {
+    "question": "What is the distinction between the transmitter and the source in 802.11 frames? [IEEE 802.11]",
+    "option 1": "The source is the device generating data",
+    "option 2": "The source is the device initiating the frame",
+    "answer": {
+      "option 1": 1,
+      "option 2": 1
+    },
+    "rubrics": [
+      "A correct answer must state that the 'Source Address' (SA) identifies the original creator of the frame (the MAC address of the station that generated the MSDU), while the 'Transmitter Address' (TA) identifies the immediate sender on the current wireless hop (e.g., the MAC address of the AP in an infrastructure BSS).",
+      "A correct answer must explain that the distinction is critical in multi-hop wireless scenarios (like an infrastructure BSS with an AP), where the frame originator (Source) and the radio transmitting it (Transmitter) are different entities.",
+      "An answer is incorrect if it conflates the Source and Transmitter addresses, stating they are the same or serve the same purpose, as this misses the fundamental addressing logic for relayed frames.",
+      "A correct answer should reference that these are distinct fields in the MAC header of 802.11 data frames (and some management frames), not a single conceptual entity.",
+      "An answer is incorrect if it misattributes these addresses to layers above the MAC (e.g., IP addresses) or fails to anchor the distinction in the context of the 802.11 MAC frame format and BSS types."
+    ]
+  },
+  "question 1253": {
+    "question": "What is the purpose of the N2 interface in 5G-AN and 5G Core? [3GPP Release 18]",
+    "option 1": "Connects 5G-AN to 5G Core for user plane data transfer.",
+    "option 2": "Facilitates control plane communication between 5G-AN and 5G Core.",
+    "answer": {
+      "option 1": 0,
+      "option 2": 1
+    },
+    "rubrics": [
+      "A correct answer must state that the N2 interface connects the Access Network (5G-AN, e.g., gNB) to the Access and Mobility Management Function (AMF) in the 5G Core.",
+      "A correct answer must identify that the N2 interface is used for control plane signaling, specifically for NAS transport and mobility management.",
+      "An answer is incorrect if it misplaces the N2 interface (e.g., connecting to the UPF, SMF, or between two gNBs) or confuses it with the N3 user plane interface.",
+      "A correct answer should mention that key procedures over N2 include initial registration, handovers, and PDU session establishment/modification signaling.",
+      "An answer is incorrect if it describes N2 as a user plane interface or fails to specify its role in connecting the RAN to the core network's control plane (AMF)."
+    ]
+  },
+  "question 1063": {
+    "question": "How does energy penetration depth into the skin change with increasing frequency at frequencies between 6 GHz and 300 GHz? [IEEE C95.1]",
+    "option 1": "Energy penetration depth decreases with increasing frequency.",
+    "option 2": "Energy penetration depth decreases with increasing frequency.",
+    "answer": {
+      "option 1": 1,
+      "option 2": 1
+    },
+    "rubrics": [
+      "A correct answer must state that the penetration depth (skin depth) decreases with increasing frequency between 6 GHz and 300 GHz.",
+      "An answer is incorrect if it claims penetration depth increases with frequency or remains constant over this frequency range (6-300 GHz).",
+      "The answer must recognize this as an electromagnetic wave attenuation phenomenon in conductive tissues, relevant to IEEE C95.1 (EMF exposure safety standards).",
+      "At these frequencies, waves are strongly attenuated with depth; a correct answer should convey that higher frequency means shallower energy penetration into biological tissue."
+    ]
+  },
+  "question 538": {
+    "question": "What is the purpose of the Spanning Tree Protocol (STP)? [IEEE 802.3]",
+    "option 1": "Prevents network loops by blocking redundant paths.",
+    "option 2": "Prevents network loops by blocking redundant paths in Ethernet networks.",
+    "answer": {
+      "option 1": 1,
+      "option 2": 1
+    },
+    "rubrics": [
+      "A correct answer must state that STP's primary purpose is to prevent network loops in Ethernet LANs with redundant paths.",
+      "A correct answer must indicate that STP achieves this by logically blocking redundant paths, creating a single, loop-free active topology.",
+      "An answer is incorrect if it confuses STP's purpose with routing, load balancing, or creating multiple active paths for performance.",
+      "A correct answer should reference the context of Layer 2 bridges/switches and the IEEE 802.1D standard (not 802.3, which is a common error in the question).",
+      "An answer is incorrect if it states STP's purpose is primarily for fault tolerance or backup without first establishing its core function of loop prevention."
+    ]
+  },
+  "question 761": {
+    "question": "What is the assumed adverse reaction threshold for magnetic stimulation in 50% of human subjects at frequencies below 1 Hz? [IEEE C95.1]",
+    "option 1": "50% threshold at 1 Hz is 10 mA.",
+    "option 2": "50% threshold at 1 Hz is 12 mA for magnetic stimulation.",
+    "answer": {
+      "option 1": 0,
+      "option 2": 0
+    },
+    "rubrics": [
+      "The answer must correctly associate this threshold with the frequency range of 'below 1 Hz' as defined in the IEEE C95.1 standard.",
+      "An answer is incorrect if it misstates the applicable population percentage, which is 50% of the general public for this basic restriction.",
+      "An answer is incorrect if it confuses this threshold with limits for other frequency ranges (e.g., >1 Hz to 300 GHz) or other physical quantities (e.g., electric field strength)."
+    ]
+  },
+  "question 1497": {
+    "question": "What is the operating altitude range of HAPS (high altitude platform station) systems according to the ITU (International Telecommunications Union)?",
+    "option 1": "15 to 50 kilometers",
+    "option 2": "HAPS systems operate between 18 and 32 kilometers altitude.",
+    "answer": {
+      "option 1": 0,
+      "option 2": 0
+    },
+    "rubrics": [
+      "A correct answer must state that the ITU defines the operating altitude range for HAPS as being between 20 km and 50 km above the Earth's surface.",
+      "The answer must reference the correct ITU definition, typically found in ITU Radio Regulations (RR) or relevant ITU-R Recommendations (e.g., RR No. 1.66A).",
+      "An answer is incorrect if it confuses HAPS altitude with other platforms, such as Low Earth Orbit (LEO) satellites (hundreds to ~2000 km) or commercial aircraft (typically below 12 km).",
+      "An answer is incorrect if it provides a single, specific altitude (e.g., 'exactly 20 km') instead of the defined range, as the ITU specifies a band of altitudes.",
+      "An answer is incorrect if it misattributes the definition to another organization (e.g., FAA, ICAO) or a specific manufacturer's system, rather than the ITU's regulatory definition."
+    ]
+  },
+  "question 1696": {
+    "question": "What is the maximum number of eigenmodes that the MIMO channel can support? (nt is the number of transmit antennas, nr is the number of receive antennas)",
+    "option 1": "The maximum number of eigenmodes is the minimum of nt and nr.",
+    "option 2": "The maximum number of eigenmodes is the minimum of nt and nr.",
+    "answer": {
+      "option 1": 1,
+      "option 2": 1
+    },
+    "rubrics": [
+      "A correct answer must state that the maximum number of eigenmodes is min(n_t, n_r), where n_t is the number of transmit antennas and n_r is the number of receive antennas.",
+      "The answer must correctly identify that the number of eigenmodes is determined by the rank of the channel matrix, which is limited by the smaller of the two antenna array dimensions.",
+      "An answer is incorrect if it states the number of eigenmodes is n_t * n_r, n_t + n_r, or max(n_t, n_r), as these are common misconceptions.",
+      "The answer must be based on the theoretical maximum for a generic MIMO channel, independent of specific propagation conditions or SNR.",
+      "An answer that confuses eigenmodes with the total number of antennas or the total number of possible spatial channels is factually incorrect."
+    ]
+  },
+  "question 380": {
+    "question": "Which spread-spectrum technique encodes a portion of the signal across each subchannel in parallel? [IEEE 802.11]",
+    "option 1": "FHSS",
+    "option 2": "Orthogonal Frequency Division Multiplexing",
+    "answer": {
+      "option 1": 0,
+      "option 2": 1
+    },
+    "rubrics": [
+      "The correct answer must identify the technique as Orthogonal Frequency Division Multiplexing (OFDM), which is the spread-spectrum method used in modern 802.11 standards (e.g., 802.11a/g/n/ac/ax) that encodes data across multiple orthogonal subcarriers in parallel.",
+      "An answer is incorrect if it names a technique that spreads the signal sequentially across a wide bandwidth, such as Direct Sequence Spread Spectrum (DSSS) or Frequency Hopping Spread Spectrum (FHSS), which were used in early 802.11 (1997) and 802.11b but do not encode portions in parallel subchannels.",
+      "The answer must correctly associate the technique with the IEEE 802.11 context, specifically its use in high-data-rate PHY layers, not with other wireless standards like cellular networks, though the technical description of OFDM is the same.",
+      "A correct answer should reflect the core concept of parallel transmission across multiple narrowband subcarriers (subchannels) to achieve spread-spectrum-like robustness against interference and multipath, which is the defining characteristic asked for in the question.",
+      "An answer mentioning Multi-Carrier Code Division Multiple Access (MC-CDMA) or other hybrid techniques is incorrect, as these are not the primary spread-spectrum technique described for parallel subchannel encoding in the 802.11 standard."
+    ]
+  },
+  "question 660": {
+    "question": "Which 3GPP specification provides details for the protocols between BM-SC and MBMS-GW? [3GPP Release 14]",
+    "option 1": "3GPP TS 29.259",
+    "option 2": "36.466",
+    "answer": {
+      "option 1": 0,
+      "option 2": 0
+    },
+    "rubrics": [
+      "The answer must be specific to the MBMS architecture and the control/user plane protocols for this interface, not a general transport or core network specification.",
+      "An answer is incorrect if it cites a specification for a different interface (e.g., M1 for MBMS-GW to eNodeB, M3 for MBMS-GW to MME, or Gm for UE to BM-SC).",
+      "An answer is incorrect if it confuses the BM-SC interface with the MBMS-GW's other interfaces or cites a non-3GPP standard or a generic IP transport document."
+    ]
+  },
+  "question 304": {
+    "question": "What is the mapping process for non-interleaved VRB-to-PRB mapping? [3GPP Release 17]",
+    "option 1": "VRB to PRB mapping uses a fixed pattern based on subcarrier spacing.",
+    "option 2": "Non-interleaved VRB-to-PRB mapping assigns VRBs to PRBs in a consecutive manner.",
+    "answer": {
+      "option 1": 0,
+      "option 2": 1
+    },
+    "rubrics": [
+      "Must state that non-interleaved VRB-to-PRB mapping is a direct, one-to-one mapping where VRB index n equals PRB index n.",
+      "Must specify that this mapping applies to localized virtual resource blocks (Localized VRBs) as defined in 3GPP TS 38.211.",
+      "A wrong answer incorrectly describes interleaving, frequency hopping, or a non-direct mapping relationship between VRB and PRB indices.",
+      "Must be consistent with 3GPP NR specifications (Release 17 context), distinguishing it from the interleaved VRB mapping defined in the same standard."
+    ]
+  },
+  "question 1660": {
+    "question": "Which interface is used to carry packet data transmission and mobility management between the SGSN and BSS? [3GPP Release 17]",
+    "option 1": "Gn/Gp interface",
+    "option 2": "Gb interface",
+    "answer": {
+      "option 1": 0,
+      "option 2": 1
+    },
+    "rubrics": [
+      "The correct answer must identify the Gb interface as the specific interface between the SGSN and the BSS for packet data and mobility management.",
+      "The answer must be consistent with the 3GPP GSM/UMTS architecture; the interface is not part of the LTE/5GC architecture (e.g., not S1-MME, not N2).",
+      "A wrong answer incorrectly names an interface for a different network element pair (e.g., Iu-ps for SGSN-RNC, A for MSC-BSS, or Gn for SGSN-GGSN).",
+      "The answer must specify that the interface carries both packet-switched data transmission and the associated mobility management signaling for GPRS/EDGE.",
+      "The answer must be technically accurate for the specified context (3GPP Release 17), acknowledging that while Gb is a legacy interface, its definition remains valid and unchanged in the specifications."
+    ]
+  },
+  "question 1361": {
+    "question": "What type of information can the Service & Computation Orchestrator obtain from the underlying resource layer?",
+    "option 1": "Resource availability and status data.",
+    "option 2": "Resource status, configuration, and performance metrics.",
+    "answer": {
+      "option 1": 1,
+      "option 2": 1
+    },
+    "rubrics": [
+      "A correct answer must state that the SCO obtains real-time or near-real-time data on the status, health, and performance of physical and virtual resources (e.g., compute, storage, network).",
+      "A correct answer must include that the SCO obtains information about resource availability, capacity, and topology to enable service placement and lifecycle management.",
+      "An answer is incorrect if it suggests the SCO directly controls or manages the physical infrastructure, as it orchestrates based on abstracted information provided by the resource layer.",
+      "A correct answer should mention that the information includes metrics (e.g., CPU load, memory usage, bandwidth) and events (e.g., failures, scaling triggers) from the resource layer.",
+      "An answer is incorrect if it confuses the SCO's role with the NFVO's specific VNF management functions or limits the obtained information to only network resources, excluding compute and storage."
+    ]
+  },
+  "question 519": {
+    "question": "What are the effects of IRS (Intelligent reflecting surface) phase noise on the achievable rate in IRS-aided communication systems?",
+    "option 1": "Reduces achievable rate due to phase distortion.",
+    "option 2": "IRS phase noise reduces the achievable rate by degrading channel estimation and",
+    "answer": {
+      "option 1": 1,
+      "option 2": 1
+    },
+    "rubrics": [
+      "A correct answer must state that phase noise introduces random phase errors in the IRS reflection coefficients, degrading the coherent signal combining at the receiver.",
+      "A correct answer must explain that this degradation manifests as a reduction in the effective signal-to-noise ratio (SNR) and thus a decrease in the achievable rate.",
+      "An answer is incorrect if it claims phase noise improves performance or has no effect, or if it conflates IRS phase noise with oscillator phase noise at the transmitter/receiver.",
+      "A correct answer should mention that the impact is often analyzed via statistical models (e.g., considering a phase error distribution like Von Mises or uniform) to derive the expected rate or an SNR penalty.",
+      "A correct answer may note that the severity of the rate loss depends on factors like the IRS size, the phase noise variance, and the system's reliance on precise beamforming."
+    ]
+  },
+  "question 1461": {
+    "question": "What does the DCCF do when a requested data is already being collected from a Data Source? [3GPP Release 18]",
+    "option 1": "It cancels the existing data collection request.",
+    "option 2": "The DCCF skips data collection if it is already in progress.",
+    "answer": {
+      "option 1": 0,
+      "option 2": 1
+    },
+    "rubrics": [
+      "A correct answer must state that the DCCF (Data Collection Coordination Function) checks for and identifies an existing data collection job for the same data from the same Data Source.",
+      "A correct answer must indicate that the DCCF does not create a duplicate collection job but instead coordinates with the existing one.",
+      "A correct answer should mention that the DCCF may subscribe to the output of the existing collection job or ensure the new consumer's requirements are met by the ongoing job.",
+      "An answer is incorrect if it states the DCCF initiates a new, parallel data collection, as this contradicts its coordination purpose.",
+      "An answer is incorrect if it confuses the DCCF's role with simply forwarding the request or performing the data collection itself, as it is a coordinator, not a collector."
+    ]
+  },
+  "question 428": {
+    "question": "Which Technical Specification Group (TSG) is responsible for the definition of functions, requirements, and interfaces of the access network in the physical layer, layer 2, and layer 3?",
+    "option 1": "TSG SA",
+    "option 2": "TSG SA is responsible for access network functions, requirements",
+    "answer": {
+      "option 1": 0,
+      "option 2": 0
+    },
+    "rubrics": [
+      "The correct answer must identify the TSG responsible for the Radio Access Network (RAN) within 3GPP.",
+      "The answer must be factually accurate regarding the TSG's scope, which is the definition of functions, requirements, and interfaces for the physical layer (Layer 1), data link layer (Layer 2), and network layer (Layer 3) of the access network.",
+      "An answer is incorrect if it names a TSG responsible for core network (CN), services/systems (SA), or terminals (CT) specifications, as these are distinct groups.",
+      "The answer must correctly specify the TSG acronym, which is RAN (Radio Access Network).",
+      "An answer is incorrect if it misattributes the responsibility to a different standards body (e.g., ITU, IEEE) or a non-existent 3GPP group."
+    ]
+  },
+  "question 1218": {
+    "question": "What is the purpose of the Service Enabler Architecture Layer (SEAL) for Verticals? [3GPP Release 16]",
+    "option 1": "Enables vertical-specific services and capabilities.",
+    "option 2": "Enables vertical-specific services and functionalities.",
+    "answer": {
+      "option 1": 1,
+      "option 2": 1
+    },
+    "rubrics": [
+      "A correct answer must state that SEAL's primary purpose is to provide a standardized set of common service enablers (e.g., location, group management, device triggering) for vertical industries (e.g., manufacturing, logistics) to consume via APIs.",
+      "A correct answer must identify that SEAL is defined in 3GPP Release 16 to facilitate verticals' access to 3GPP network capabilities without requiring deep knowledge of the underlying network architecture.",
+      "An answer is incorrect if it confuses SEAL with the Service-Based Architecture (SBA) core or presents it as a network function rather than an architectural layer for service exposure and enablement.",
+      "A correct answer should reference that SEAL aims to reduce integration complexity and time-to-market for vertical applications by offering a unified, consistent interface.",
+      "An answer is incorrect if it misattributes SEAL's scope to consumer services (e.g., VoLTE) or core network signaling, rather than its defined role for enterprise and industrial verticals."
+    ]
+  },
+  "question 1703": {
+    "question": "What specific mechanism is used to obtain start and ending times for each available white space channel? [IEEE 802.11]",
+    "option 1": "Dynamic Frequency Selection (DFS) protocol.",
+    "option 2": "Dynamic frequency selection with white space database queries.",
+    "answer": {
+      "option 1": 0,
+      "option 2": 0
+    },
+    "rubrics": []
+  },
+  "question 9": {
+    "question": "What are some of the key requirements for eVTOL (Electric vertical takeoff and landing) technology in achieving a ubiquitous and commercially viable UAM (urban air mobility) market?",
+    "option 1": "Regulatory frameworks, safety standards, and infrastructure development.",
+    "option 2": "High safety, efficient energy use, regulatory compliance",
+    "answer": {
+      "option 1": 1,
+      "option 2": 1
+    },
+    "rubrics": []
+  },
+  "question 923": {
+    "question": "What does BA configuration in the UE mean? [3GPP Release 18]",
+    "option 1": "Basic Access configuration in the UE.",
+    "option 2": "Baseband configuration in the UE for 3GPP Release 18.",
+    "answer": {
+      "option 1": 0,
+      "option 2": 0
+    },
+    "rubrics": []
+  },
+  "question 754": {
+    "question": "What is the purpose of the super PAN coordinator (SPC) in a TMCTP? [IEEE 802.15.4]",
+    "option 1": "Coordinates and manages the PANs in a multi-PAN network.",
+    "option 2": "The SPC coordinates multiple PANs in a TMCTP network.",
+    "answer": {
+      "option 1": 1,
+      "option 2": 1
+    },
+    "rubrics": [
+      "A correct answer must state that the SPC's primary purpose is to manage the formation and operation of the multi-PAN topology, acting as the central controller.",
+      "The answer must correctly associate the SPC with the TMCTP (Tree-based Multi-Channel Topology Protocol) within the IEEE 802.15.4 context, not a general PAN coordinator.",
+      "An answer is incorrect if it confuses the SPC with a standard PAN coordinator (PC) or implies it only manages a single PAN; the SPC manages multiple child PANs.",
+      "The answer should mention key SPC functions like channel/time slot assignment for child PANs and synchronization to enable efficient, interference-free multi-channel operation.",
+      "An answer is fundamentally wrong if it misattributes the SPC to a different protocol (e.g., Zigbee, 6LoWPAN) or standard, rather than the IEEE 802.15.4e TMCTP amendment."
+    ]
+  },
+  "question 1269": {
+    "question": "What is the purpose of the IMS Multimedia Telephony service? [3GPP Release 17]",
+    "option 1": "Enable IP-based multimedia communication across networks.",
+    "option 2": "Enable IP-based voice and video calls over LTE and 5G networks.",
+    "answer": {
+      "option 1": 1,
+      "option 2": 1
+    },
+    "rubrics": [
+      "A correct answer must state that MTSI's purpose is to provide a standardized, IMS-based service for conversational voice, video, and text communication, ensuring interoperability and quality.",
+      "The answer must correctly identify MTSI as the evolution of circuit-switched telephony to an all-IP, IMS-controlled multimedia service, as defined in 3GPP specifications (e.g., TS 22.173).",
+      "An answer is incorrect if it confuses MTSI with general IMS, VoLTE, or non-conversational services (like streaming), or fails to specify its core function as a standardized conversational multimedia service.",
+      "The answer should reference key technical enablers like SIP for session control, QoS mechanisms, and codec interoperability, without requiring exhaustive detail."
+    ]
+  },
+  "question 168": {
+    "question": "What message does the gNB-CU send to establish the UE context in the gNB-DU? [3GPP Release 17]",
+    "option 1": "UE Context Setup Request",
+    "option 2": "UE Context Setup Request message.",
+    "answer": {
+      "option 1": 1,
+      "option 2": 1
+    },
+    "rubrics": [
+      "The correct answer must identify the message as the UE CONTEXT SETUP REQUEST, as defined in the F1AP protocol for this specific procedure.",
+      "The answer must correctly state that this message is sent from the gNB-CU to the gNB-DU, establishing the directionality of the procedure.",
+      "An answer is incorrect if it names a different F1AP message (e.g., UE CONTEXT MODIFICATION REQUEST, INITIAL UL RRC MESSAGE TRANSFER) for this specific establishment procedure.",
+      "An answer is incorrect if it confuses this procedure with NGAP or XnAP signaling, or misattributes it to a different network node (e.g., AMF, another gNB).",
+      "The answer must be consistent with the 3GPP F1 interface specification, and while the specific Release (17) is given, the core message name for this procedure has remained stable across recent releases."
+    ]
+  },
+  "question 1224": {
+    "question": "What is the general URLLC (ultra-reliable low latency communication) requirement in terms of reliability and latency?",
+    "option 1": "Reliability 99.999%, latency under 1 ms.",
+    "option 2": "Reliability above 99.999% and latency below 1 millisecond.",
+    "answer": {
+      "option 1": 1,
+      "option 2": 1
+    },
+    "rubrics": [
+      "A correct answer must state that URLLC's reliability requirement is typically 99.999% (1 - 10^-5) or higher for successful packet delivery within a specified latency.",
+      "An answer is incorrect if it confuses URLLC requirements with those of other 5G service types (eMBB or mMTC), such as stating latencies of 10ms+ or reliabilities below 99.9%.",
+      "An answer is incorrect if it omits either the reliability or the latency requirement, as both are core, defining parameters for URLLC.",
+      "An answer is correct if it accurately conveys the dual requirement (e.g., '1ms latency with 99.999% reliability'), even if phrased differently or uses equivalent values (e.g., 10^-5 error rate)."
+    ]
+  },
+  "question 58": {
+    "question": "What is the function of the Next TWT Info/Suspend Duration field in the BAT frame format? [IEEE 802.11]",
+    "option 1": "Indicates the next TWT duration for the terminal.",
+    "option 2": "Specifies the duration for which the terminal will suspend operation after the",
+    "answer": {
+      "option 1": 0,
+      "option 2": 1
+    },
+    "rubrics": [
+      "A correct answer must state that the field is used to signal the duration for which a Target Wake Time (TWT) agreement is suspended, allowing the station to skip one or more TWT Service Periods.",
+      "The answer must correctly identify the context: this field is part of the Broadcast TWT (B-TWT) mechanism within the BAT (Broadcast TWT Agreement) frame.",
+      "An answer is incorrect if it misstates the field's purpose as initiating a new TWT agreement, modifying parameters of an active agreement, or terminating an agreement.",
+      "An answer is incorrect if it confuses this field with the 'Next TWT' field, which indicates the time of the *next* scheduled Service Period, not a suspension."
+    ]
+  },
+  "question 1213": {
+    "question": "Which layer of the OSI model ensures the conversion of character codes, e.g. from ASCII to EBCDIC? [IEEE 802.3]",
+    "option 1": "Presentation Layer",
+    "option 2": "Application layer",
+    "answer": {
+      "option 1": 1,
+      "option 2": 0
+    },
+    "rubrics": [
+      "The correct answer must identify the Presentation layer (Layer 6) of the OSI model as the layer responsible for data format translation, including character code conversion.",
+      "An answer is incorrect if it names any other OSI layer (e.g., Application, Session, Transport, Data Link) as the primary layer for this function.",
+      "An answer is incorrect if it confuses the OSI model with the TCP/IP model or incorrectly attributes this function to a TCP/IP layer.",
+      "The answer must correctly associate the function (character code conversion) with the general service of 'data representation' or 'syntax translation' provided by the Presentation layer.",
+      "The mention of 'IEEE 802.3' in the question is a distractor related to Ethernet (Data Link layer); a correct answer must not be misled by this and must focus on the OSI model's layer definitions."
+    ]
+  },
+  "question 279": {
+    "question": "What information does the consumer of NF load analytics need to indicate in the request? [3GPP Release 18]",
+    "option 1": "NF type and load metric requested",
+    "option 2": "Requested data type and time interval.",
+    "answer": {
+      "option 1": 1,
+      "option 2": 0
+    },
+    "rubrics": []
+  },
+  "question 692": {
+    "question": "What is the term for the combination of exposure time with elevated temperature that results in tissue injuries? [IEEE C95.1]",
+    "option 1": "Thermal dose exposure",
+    "option 2": "Thermal stress exposure",
+    "answer": {
+      "option 1": 1,
+      "option 2": 0
+    },
+    "rubrics": [
+      "The answer must correctly link the phenomenon to the combination of exposure time and temperature elevation, as specified by IEEE C95.1 standards.",
+      "An answer that incorrectly separates the effects or lists them as independent thresholds is wrong; the correct concept is their synergistic combination.",
+      "A correct answer is specific to the biological context of tissue injuries from electromagnetic field exposure, not general heating effects from any source.",
+      "A wrong answer would conflate it with peak power, specific absorption rate (SAR) alone, or other primary radiofrequency safety metrics not directly expressing the time-temperature integral."
+    ]
+  },
+  "question 741": {
+    "question": "What is the channel generation process in the map-based hybrid model based on? [3GPP Release 17]",
+    "option 1": "User plane traffic patterns and mobility behavior.",
+    "option 2": "The channel generation process is based on spatial correlation and propagation",
+    "answer": {
+      "option 1": 0,
+      "option 2": 1
+    },
+    "rubrics": [
+      "A correct answer must state that the process is based on deterministic geometric information (e.g., street layouts, building positions) extracted from real-world maps or databases.",
+      "A correct answer must reference that statistical parameters derived from extensive measurements are integrated with the deterministic geometric information to generate the channel.",
+      "An answer is incorrect if it claims the process is based purely on random distributions (like a stochastic channel model) without deterministic map geometry.",
+      "A correct answer should imply the method is defined by 3GPP TR 38.901 (or equivalent technical report/specification) for the study or evaluation phase.",
+      "An answer is incorrect if it states the primary basis is theoretical formulas without real-world geometry or omits the dual-component (map + statistical) hybrid nature."
+    ]
+  },
+  "question 1060": {
+    "question": "What is the main advantage of NOMA (Non-orthogonal multiple access) HetNet (Heterogeneous Network) compared to OFDM (Orthogonal Frequency Division Multiplex) HetNet?",
+    "option 1": "Higher spectral efficiency and better user fairness.",
+    "option 2": "Higher spectral efficiency and improved user fairness.",
+    "answer": {
+      "option 1": 1,
+      "option 2": 1
+    },
+    "rubrics": [
+      "A correct answer must state that NOMA HetNet's main advantage is superior spectral efficiency and higher network capacity by allowing multiple users to share the same time-frequency resource via power-domain multiplexing, unlike OFDM's strict orthogonality.",
+      "A correct answer must identify that NOMA enables massive connectivity (massive machine-type communications) and supports more users per cell, which is a key advantage for HetNet's dense small cell deployment.",
+      "An answer is incorrect if it claims the main advantage is simply 'higher data rates for individual users' without linking it to the fundamental multiplexing principle and overall network capacity gain.",
+      "An answer is incorrect if it misattributes the advantage to better interference management between macro and small cells (inter-tier interference), which is a separate HetNet challenge not uniquely solved by NOMA over OFDM.",
+      "A correct answer should imply that NOMA's successive interference cancellation (SIC) at the receiver is the enabling mechanism for this advantage, allowing non-orthogonal resource sharing."
+    ]
+  },
+  "question 438": {
+    "question": "How does the achievable rate of NOMA-SM (non orthogonal multiple access-spatial modulation) compare to that of OMA (orthogonal multiple access)?",
+    "option 1": "NOMA-SM typically offers higher achievable rate than OMA.",
+    "option 2": "NOMA-SM achieves higher rates than OMA due to spatial modulation and",
+    "answer": {
+      "option 1": 1,
+      "option 2": 1
+    },
+    "rubrics": [
+      "An answer is incorrect if it claims OMA has a higher spectral efficiency or rate than NOMA-SM under typical fair comparisons, as this contradicts the fundamental premise of NOMA.",
+      "An answer is flawed if it confuses the comparison by equating NOMA-SM's rate with that of basic NOMA or basic SM alone, failing to acknowledge their synergistic combination."
+    ]
+  },
+  "question 1594": {
+    "question": "When does authentication (charging/billing network) occur in order to get access to services? [3GPP Release 18]",
+    "option 1": "During service request or PDU session establishment.",
+    "option 2": "During service request or dedicated bearer establishment.",
+    "answer": {
+      "option 1": 0,
+      "option 2": 0
+    },
+    "rubrics": []
+  },
+  "question 401": {
+    "question": "Which of the following techniques is used to provide superior spectral efficiency by multiplexing information signals at different power levels in UAV (Unmanned aerial vehicle) systems?",
+    "option 1": "Power Division Multiple Access (PDMA)",
+    "option 2": "Adaptive power control",
+    "answer": {
+      "option 1": 1,
+      "option 2": 0
+    },
+    "rubrics": [
+      "The correct answer must identify a multiplexing technique specifically designed to transmit multiple signals at different power levels to improve spectral efficiency.",
+      "An answer is incorrect if it names a technique that multiplexes signals in orthogonal domains (like time, frequency, or code) without utilizing power domain differentiation.",
+      "The core technical fact is that the technique leverages superposition coding at the transmitter and successive interference cancellation (SIC) at the receiver.",
+      "An answer is wrong if it confuses this with techniques like OFDMA, TDMA, or CDMA, which do not primarily use power-level differences for multiplexing."
+    ]
+  },
+  "question 737": {
+    "question": "How many consecutive sub-carriers during one slot correspond to one downlink resource block? [3GPP Release 17]",
+    "option 1": "12 sub-carriers",
+    "option 2": "12 consecutive sub-carriers correspond to one downlink resource block.",
+    "answer": {
+      "option 1": 1,
+      "option 2": 1
+    },
+    "rubrics": [
+      "A correct answer must state or be directly equivalent to the fact that one Physical Resource Block (PRB) in the downlink corresponds to 12 consecutive sub-carriers in the frequency domain.",
+      "The answer must reflect that the definition of 12 sub-carriers per RB is a fundamental constant for all subcarrier spacings (SCS) in both FR1 and FR2 for 3GPP NR, including Release 17.",
+      "The specification of a 'slot' in the question's context is irrelevant to the core definition of an RB's frequency-domain size; an answer is incorrect if it introduces a slot-specific dependency (e.g., '12 per slot') that confuses frequency and time domains.",
+      "An answer is incorrect if it provides a different number (e.g., 24, 6, 18) or ties the number of sub-carriers to a specific numerology, channel type, or bandwidth part configuration, as the 12-subcarrier definition is universal for an NR downlink PRB.",
+      "Any answer that conflates this fundamental resource block definition with other parameters (like symbols per slot, resource elements, or resource block groups) has introduced a factual error."
+    ]
+  },
+  "question 1044": {
+    "question": "Which state exists when the network has received an answer but the network has not yet awarded the call? [3GPP Release 18]",
+    "option 1": "RRC Connected state",
+    "option 2": "RRC Connected state.",
+    "answer": {
+      "option 1": 0,
+      "option 2": 0
+    },
+    "rubrics": []
+  },
+  "question 1622": {
+    "question": "When can target UEs be positioned for lawful interception services? [3GPP Release 17]",
+    "option 1": "During service request or periodicity-based positioning.",
+    "option 2": "When the UE is in idle mode and the network initiates a positioning request.",
+    "answer": {
+      "option 1": 1,
+      "option 2": 1
+    },
+    "rubrics": [
+      "A correct answer must state that positioning for LI is triggered by a lawful request from a Law Enforcement Agency (LEA) and is not a continuous service.",
+      "The answer must correctly identify the UE states where positioning is possible, primarily IDLE and CONNECTED, as defined in 3GPP TS 33.127.",
+      "An answer is incorrect if it suggests positioning is performed for all UEs, for commercial purposes, or without a specific lawful mandate.",
+      "The answer should reference the correct technical standard (3GPP TS 33.127) as the specification for Lawful Interception (LI) architecture and requirements.",
+      "A correct answer must imply or state that the network's capability (e.g., via LMF, gNB) to determine location is invoked specifically for the target UE upon the authorized request."
+    ]
+  },
+  "question 687": {
+    "question": "Which measurements are agreed to be introduced for SL Positioning using SL PRS measurements? [3GPP Release 18]",
+    "option 1": "SL Positioning using SL PRS measurements introduces TA and RTT measurements.",
+    "option 2": "SL Positioning uses SL PRS measurements for accuracy and integrity.",
+    "answer": {
+      "option 1": 0,
+      "option 2": 0
+    },
+    "rubrics": [
+      "The answer must correctly identify that these measurements are defined for Sidelink Positioning Reference Signals (SL-PRS) as specified in 3GPP Release 18.",
+      "An answer is incorrect if it lists measurements from other positioning methods (e.g., UL-TDOA, DL-TDOA, RTT) or from cellular (Uu) PRS, as these are not the SL-specific measurements introduced for this feature.",
+      "The answer must correctly associate these measurements with the context of device-to-device (sidelink) positioning, not network-based or downlink/uplink positioning."
+    ]
+  },
+  "question 593": {
+    "question": "What is the purpose of interworking between the IMS domain and the CS domain? [3GPP Release 17]",
+    "option 1": "Enable seamless communication between IMS and CS networks.",
+    "option 2": "Enable seamless communication between IMS and traditional circuit-switched",
+    "answer": {
+      "option 1": 1,
+      "option 2": 1
+    },
+    "rubrics": [
+      "A correct answer must state that the primary purpose is to enable voice and SMS service continuity and interoperability between legacy Circuit-Switched (CS) networks (e.g., 2G/3G) and the modern IP Multimedia Subsystem (IMS) packet-switched network.",
+      "An answer is incorrect if it claims the purpose is to replace the CS domain, as interworking's goal is coexistence and seamless service, not immediate replacement.",
+      "The answer should reference key functional entities that enable this interworking, such as the Media Gateway Control Function (MGCF) and IMS Media Gateway (IM-MGW) for voice, or the IP-SM-GW for SMS."
+    ]
+  },
+  "question 14": {
+    "question": "What is the architecture called when the 5G AN is connected to the 4G Core Network? [3GPP Release 15]",
+    "option 1": "5G NG RAN connected to 4G EPC",
+    "option 2": "5G to 4G Core Interworking Architecture",
+    "answer": {
+      "option 1": 0,
+      "option 2": 0
+    },
+    "rubrics": [
+      "The correct answer must identify the architecture as 'Non-Standalone (NSA)' or 'EN-DC (E-UTRA-NR Dual Connectivity)'.",
+      "An answer is incorrect if it states the architecture is 'Standalone (SA)' or involves a 5G Core Network (5GC).",
+      "The answer must be consistent with the 3GPP Release 15 specification, which defined this NSA mode.",
+      "An answer is incorrect if it confuses this with other dual-connectivity variants (e.g., NE-DC, NGEN-DC) which involve a 5G Core."
+    ]
+  },
+  "question 1154": {
+    "question": "What is the threshold for the detection of RF fields at frequencies of 2.45 GHz and above by human observers? [IEEE C95.1]",
+    "option 1": "10 V/m for 2.45 GHz and above.",
+    "option 2": "The threshold for RF field detection at 2",
+    "answer": {
+      "option 1": 0,
+      "option 2": 0
+    },
+    "rubrics": []
+  },
+  "question 723": {
+    "question": "What is the difference between bounded consecutive message dropout and unbounded consecutive message dropout?",
+    "option 1": "Bounded allows recovery, unbounded does not.",
+    "option 2": "Bounded allows recovery, unbounded causes system failure.",
+    "answer": {
+      "option 1": 1,
+      "option 2": 0
+    },
+    "rubrics": [
+      "A correct answer must state that bounded consecutive dropout has a defined, finite maximum limit on the number of consecutive messages that can be lost, while unbounded has no such predefined upper limit.",
+      "The answer must correctly associate bounded dropout with predictable worst-case scenarios for system design and analysis, and unbounded dropout with the potential for indefinite communication failure.",
+      "An answer is incorrect if it confuses 'bounded' and 'unbounded' or misattributes their characteristics, such as claiming bounded dropout can be infinite.",
+      "The answer should correctly link the concept to reliability analysis in protocols, where bounded loss is a key assumption for guaranteeing liveness or safety within a finite time.",
+      "A correct answer must imply or state that bounded dropout is a stricter, more manageable condition for system guarantees, whereas unbounded presents a fundamental reliability challenge."
+    ]
+  },
+  "question 617": {
+    "question": "When does the UE monitor PDCCH skipping duration? [3GPP Release 17]",
+    "option 1": "During the PDCCH skipping duration, the UE monitors PDCCH on the first occasion.",
+    "option 2": "The UE monitors PDCCH during the skip duration as per the configured search",
+    "answer": {
+      "option 1": 0,
+      "option 2": 0
+    },
+    "rubrics": [
+      "A correct answer must state that the UE monitors PDCCH skipping duration when it is in an active state (e.g., RRC_CONNECTED) and has been configured with PDCCH skipping by the network.",
+      "A correct answer must specify that the UE monitors the duration to know when to resume normal PDCCH monitoring after the skipping period ends, as defined by the parameter 'PDCCH-skippingDuration'.",
+      "An answer is incorrect if it suggests the UE monitors PDCCH skipping during DRX sleep periods or when it is in an idle/inactive state (RRC_IDLE/RRC_INACTIVE).",
+      "An answer is incorrect if it confuses PDCCH skipping with other power-saving mechanisms like SCell dormancy or cross-slot scheduling without linking it to the specific skipping duration monitoring behavior.",
+      "A correct answer should be consistent with 3GPP Release 17 specifications, where PDCCH skipping is a power-saving feature for connected-mode UEs to skip PDCCH monitoring in certain occasions."
+    ]
+  },
+  "question 1280": {
+    "question": "What is the difference between the passive attack and the active attack in terms of the ability to control pilot contamination?",
+    "option 1": "Passive attacks cannot control pilot contamination, while active attacks can.",
+    "option 2": "Passive attacks cannot control pilot contamination, while active attacks can.",
+    "answer": {
+      "option 1": 1,
+      "option 2": 1
+    },
+    "rubrics": [
+      "A correct answer must state that passive attacks have NO ability to control pilot contamination, as they only eavesdrop on legitimate pilot signals without injecting any signals.",
+      "A correct answer must state that active attacks have the ABILITY to control pilot contamination by transmitting malicious pilot signals that interfere with legitimate channel estimation.",
+      "An answer is incorrect if it suggests passive attacks can influence or control pilot contamination in any way, as this confuses the fundamental nature of passive vs. active attacks.",
+      "The answer must correctly link pilot contamination to the channel estimation process in massive MIMO or similar systems, where pilots are used to estimate channel state information.",
+      "An answer is incorrect if it fails to distinguish that the key difference lies in signal transmission: active attacks transmit signals to create contamination, while passive attacks do not transmit."
+    ]
+  },
+  "question 240": {
+    "question": "What is the definition of an Authenticator in IEEE Std 802.11-2020?",
+    "option 1": "A device that verifies the identity of a user or entity.",
+    "option 2": "An Authenticator is a device that verifies the identity of a station in a",
+    "answer": {
+      "option 1": 1,
+      "option 2": 1
+    },
+    "rubrics": [
+      "The answer must correctly identify the Authenticator as the entity that enforces authentication before allowing access to network services, as defined in the standard's security architecture.",
+      "The answer is incorrect if it confuses the Authenticator with the Authentication Server (AS) or the Supplicant, which are the other two key roles in the 802.1X framework.",
+      "The answer is incorrect if it defines the Authenticator in a generic security context without tying it specifically to the IEEE 802.11-2020 standard and its 802.1X-based authentication framework."
+    ]
+  },
+  "question 1377": {
+    "question": "What is the main advantage of using Uplink-Downlink Asymmetric MSI (model state information) Exchange in edge ML?",
+    "option 1": "Improved model adaptation at the edge.",
+    "option 2": "Improves model efficiency and reduces latency in edge ML operations.",
+    "answer": {
+      "option 1": 1,
+      "option 2": 1
+    },
+    "rubrics": [
+      "A correct answer must state that the main advantage is a significant reduction in communication overhead and latency for model updates, as only the most relevant or compressed model state information is transmitted in the uplink.",
+      "The answer must correctly link the asymmetry to the different roles and constraints of the edge (uplink) and server (downlink), where the edge has limited power/bandwidth and the server has more computational resources for processing.",
+      "An answer is incorrect if it confuses MSI with raw data transmission or channel state information (CSI), or if it claims the main advantage is simply 'faster training' without specifying the mechanism of reduced communication cost.",
+      "The answer should recognize that this approach is designed for efficient federated or distributed learning at the edge, where frequent full model exchanges are prohibitively expensive.",
+      "An answer is wrong if it inverts the asymmetry (e.g., suggesting heavy uplink and light downlink) or misattributes the primary benefit to something like improved model accuracy alone, without addressing the core communication efficiency gain."
+    ]
+  },
+  "question 125": {
+    "question": "What inputs are required for the Nmfaf_3daDataManagement_Configure service operation? [3GPP Release 18]",
+    "option 1": "nfafDataManagementConfiguration, nfafDataManagementSubscription",
+    "option 2": "Service instance ID, data management operation, and data management context.",
+    "answer": {
+      "option 1": 0,
+      "option 2": 0
+    },
+    "rubrics": []
+  },
+  "question 801": {
+    "question": "Which MEC (mobile edge computing) concept assumes that the cloud services running at distributed data centers follow the UEs (user equipments) as they roam throughout the network?",
+    "option 1": "Follow Me Cloud",
+    "option 2": "Mobility Cloud Computing",
+    "answer": {
+      "option 1": 1,
+      "option 2": 0
+    },
+    "rubrics": [
+      "The correct answer must identify the concept as 'Follow-Me Cloud' (FMC) or 'Follow Me Edge' (FME), which is the specific MEC concept where cloud services migrate with the user.",
+      "The answer must correctly describe the core mechanism: the service instance or application state is dynamically migrated between distributed edge data centers to maintain proximity to the roaming UE.",
+      "An answer is incorrect if it confuses this with static edge computing placement, network slicing, or content delivery networks (CDN), which do not involve dynamic service migration following the user.",
+      "The answer must link the concept's purpose to maintaining low latency and service continuity for the mobile user as they change location, which is the primary technical driver for this approach.",
+      "An answer is incorrect if it misattributes the concept to core network functions like 'Mobile Core' or general 'Cloud RAN', which are not inherently designed for this type of stateful service migration."
+    ]
+  },
+  "question 1239": {
+    "question": "What is the purpose of the mode 2-based PR (passive reflection) in RIS-aided V2X (vehicle-to-everything)?",
+    "option 1": "Enhance signal reflection for improved V2X communication.",
+    "option 2": "To enhance signal reflection for improved communication in V2X scenarios.",
+    "answer": {
+      "option 1": 1,
+      "option 2": 1
+    },
+    "rubrics": []
+  },
+  "question 787": {
+    "question": "Which protocol provides the full security triangle (origin authentication, data integrity, and confidentiality) in IP (Internet Protocol) networks?",
+    "option 1": "IPsec with AH and ESP",
+    "option 2": "IPsec provides full security triangle in IP networks.",
+    "answer": {
+      "option 1": 1,
+      "option 2": 1
+    },
+    "rubrics": [
+      "The correct answer must identify IPsec (Internet Protocol Security) as the protocol that provides the full security triangle for IP networks.",
+      "The answer must correctly associate the 'full security triangle' with the three properties of origin authentication, data integrity, and confidentiality.",
+      "An answer is incorrect if it names a protocol that provides only a subset (e.g., AH for auth/integrity only, or ESP without authentication) or a non-IP-layer protocol (e.g., TLS/SSL, SSH, WPA2).",
+      "The answer must correctly place the protocol's function at the network layer (Layer 3) of the OSI model, securing IP packets themselves.",
+      "An answer is incorrect if it confuses IPsec with specific implementations (e.g., IKE for key management) or generic concepts (e.g., 'encryption' alone)."
+    ]
+  },
+  "question 6": {
+    "question": "What does STA B do on receiving the sounding PPDU from STA A? [IEEE 802.11]",
+    "option 1": "Measures channel conditions and provides feedback to STA A.",
+    "option 2": "STA B measures the signal strength and reports back to STA A.",
+    "answer": {
+      "option 1": 1,
+      "option 2": 1
+    },
+    "rubrics": []
+  },
+  "question 118": {
+    "question": "What is the purpose of the radio resource partition in LTE-Advanced cellular networks with M2M (Machine-to-machine) communications?",
+    "option 1": "To optimize resource allocation for M2M devices in LTE-Advanced networks.",
+    "option 2": "To optimize resource allocation for efficient M2M communication in LTE-Advanced",
+    "answer": {
+      "option 1": 1,
+      "option 2": 1
+    },
+    "rubrics": []
+  },
+  "question 702": {
+    "question": "What is the dosimetric estimate of the tissue maximum for modeling purposes? [IEEE C95.1]",
+    "option 1": "Tissue Equivalent Phantom",
+    "option 2": "Tissue maximum dose is 0.55 J/kg for modeling purposes.",
+    "answer": {
+      "option 1": 0,
+      "option 2": 0
+    },
+    "rubrics": []
+  },
+  "question 738": {
+    "question": "What are the two benefits of exploiting MIMO in SWIPT (Simultaneous wireless information and power transfer) networks?",
+    "option 1": "Improved spectral efficiency and enhanced energy harvesting.",
+    "option 2": "Improved spectral efficiency and enhanced energy harvesting.",
+    "answer": {
+      "option 1": 1,
+      "option 2": 1
+    },
+    "rubrics": [
+      "A correct answer must identify that MIMO enables spatial multiplexing, which increases the data rate for information transfer in the SWIPT network.",
+      "A correct answer must identify that MIMO enables energy beamforming, which focuses the RF energy signal to improve power transfer efficiency to energy-harvesting devices.",
+      "An answer is incorrect if it confuses SWIPT benefits with general MIMO benefits not tied to the dual purpose of information and power transfer (e.g., only citing diversity gain).",
+      "An answer is incorrect if it misattributes the core physical-layer mechanism, such as claiming the primary benefit is extended range instead of focused efficiency or multiplexed capacity.",
+      "A minimally correct answer must cover both core domains: enhanced information transfer (rate) and enhanced power transfer (efficiency/beamforming)."
+    ]
+  },
+  "question 779": {
+    "question": "What is the main difference between 5G and 6G in terms of capacity measurement?",
+    "option 1": "6G will use terabits per second capacity measurement.",
+    "option 2": "6G offers significantly higher data rates and lower latency than 5G.",
+    "answer": {
+      "option 1": 1,
+      "option 2": 1
+    },
+    "rubrics": [
+      "An answer is incorrect if it confuses capacity with other metrics like latency or connectivity density, or if it presents 6G capacity as a minor incremental improvement rather than a paradigm shift."
+    ]
+  },
+  "question 990": {
+    "question": "What are the basic UE measurement quantities for measurements within E-UTRAN? [3GPP Release 17]",
+    "option 1": "RSRP, RSRQ, and SS-RSRP, SS-RSRQ",
+    "option 2": "RSRP, RSRQ, SINR, TA, and RSSI.",
+    "answer": {
+      "option 1": 0,
+      "option 2": 0
+    },
+    "rubrics": [
+      "An answer is incorrect if it confuses E-UTRAN measurements with those for NR (e.g., SS-RSRP, SS-RSRQ) or includes outdated/irrelevant quantities like Ec/No or CPICH RSCP from UTRAN.",
+      "The answer must reflect that these are UE-side measurements (downlink measurements) on the LTE reference signals, not network-side measurements or measurements on other signals like PSS/SSS alone."
+    ]
+  },
+  "question 547": {
+    "question": "What are the two main groups of logical channels in the MAC sublayer? [3GPP Release 17]",
+    "option 1": "Control and traffic channels.",
+    "option 2": "Control channels and traffic channels.",
+    "answer": {
+      "option 1": 1,
+      "option 2": 1
+    },
+    "rubrics": [
+      "The answer must correctly identify the two main groups as 'Control Channels' and 'Traffic Channels'.",
+      "The answer must specify that these are logical channel groups within the MAC sublayer, not physical or transport channels.",
+      "An answer is incorrect if it confuses logical channels with transport channels (e.g., listing BCH, PCH, RACH) or physical channels.",
+      "An answer is incorrect if it lists subgroups (e.g., BCCH, CCCH, DTCH) instead of the two main overarching groups.",
+      "The answer's correctness is based on the 3GPP standard's classification for the MAC sublayer, regardless of specific release (e.g., Rel-17) nuances for this fundamental concept."
+    ]
+  },
+  "question 65": {
+    "question": "What is the main challenge in designing a MAC (medium access control) protocol for RF-EHNs (radio frequency energy harvesting networks)?",
+    "option 1": "Energy harvesting node variability and unreliable power supply.",
+    "option 2": "Balancing energy harvesting with reliable communication in dynamic RF",
+    "answer": {
+      "option 1": 1,
+      "option 2": 1
+    },
+    "rubrics": [
+      "A correct answer must identify that the main challenge is managing the fundamental trade-off between energy harvesting time and data transmission time, as nodes cannot harvest and transmit simultaneously.",
+      "An answer is incorrect if it confuses RF-EHN challenges with general wireless network issues (like interference or fading) without specifically linking them to the energy harvesting constraint.",
+      "The answer should correctly state that the protocol must coordinate access to prevent collisions while ensuring nodes harvest enough energy to perform sensing, computation, and communication duties."
+    ]
+  },
+  "question 1421": {
+    "question": "What is Small Data Transmission (SDT)? [3GPP Release 18]",
+    "option 1": "A data transmission method for small data packets in 5G networks.",
+    "option 2": "SDT enables efficient small data transfer in NR networks.",
+    "answer": {
+      "option 1": 1,
+      "option 2": 1
+    },
+    "rubrics": [
+      "A correct answer must identify SDT as a mechanism for transmitting infrequent, small data packets for IoT devices without transitioning the device to a Connected state.",
+      "A significant error would be defining SDT as a feature for high-throughput data or for use primarily in the RRC Connected state.",
+      "The answer should reference or imply the key technical goal of achieving ultra-low power consumption and network efficiency by minimizing signaling overhead.",
+      "An incorrect answer may misattribute SDT to a different 3GPP release (e.g., Rel-15, Rel-16) or confuse it with a standalone access technology instead of an enhancement to existing ones."
+    ]
+  },
+  "question 203": {
+    "question": "What is the function of the near-RT RIC (RAN Intelligent Controller) in the O-RAN architecture?",
+    "option 1": "Coordinates and optimizes RAN resources in near-real-time.",
+    "option 2": "Coordinates and optimizes RAN functions in real-time.",
+    "answer": {
+      "option 1": 1,
+      "option 2": 1
+    },
+    "rubrics": [
+      "A correct answer must identify that the near-RT RIC hosts xApps (applications) that implement control and optimization functions for the RAN.",
+      "An answer is incorrect if it confuses the near-RT RIC with the non-RT RIC, particularly by assigning it policy-driven, long-term optimization (minutes/hours) or A1 interface management.",
+      "An answer is incorrect if it fails to mention that the near-RT RIC's primary function is real-time radio resource management, optimization, and control of RAN elements."
+    ]
+  },
+  "question 1400": {
+    "question": "In the NWDAF providing PDU Session traffic analytics, who requests or subscribes to the NWDAF? [3GPP Release 18]",
+    "option 1": "The NEF (Network Exposure Function) subscribes to the NWDAF.",
+    "option 2": "The NE requesting analytics subscribes to the NWDAF.",
+    "answer": {
+      "option 1": 0,
+      "option 2": 0
+    },
+    "rubrics": [
+      "An answer is incorrect if it states that an external Application Function (AF) directly requests or subscribes to the NWDAF for PDU Session traffic analytics; this is a common misconception as AFs request other analytics types (e.g., UE mobility).",
+      "An answer is incorrect if it misidentifies the analytics producer, such as stating the SMF or UPF requests the analytics, when they are data sources (producers) for the NWDAF."
+    ]
+  },
+  "question 1597": {
+    "question": "What are the components of a practical PHY (physical) layer architecture for RSMA (Rate-splitting multiple access)?",
+    "option 1": "Rate-splitting, MIMO, precoding, channel coding, modulation",
+    "option 2": "Encoder, mapper, modulator, channel, demodulator, demapper, decoder.",
+    "answer": {
+      "option 1": 1,
+      "option 2": 1
+    },
+    "rubrics": []
+  },
+  "question 1415": {
+    "question": "What is the purpose of scrambling in the physical uplink shared channel? [3GPP Release 17]",
+    "option 1": "To prevent interference and ensure data integrity.",
+    "option 2": "To prevent interference and ensure signal integrity.",
+    "answer": {
+      "option 1": 0,
+      "option 2": 1
+    },
+    "rubrics": [
+      "The answer must state that the primary purpose is to randomize the transmitted bit stream for spectral shaping and to ensure a power-efficient RF signal by removing long sequences of identical bits.",
+      "The answer must correctly associate scrambling with the PUSCH's physical layer processing, distinguishing it from higher-layer encryption or channel coding.",
+      "A wrong answer incorrectly states that scrambling's main purpose is for encryption/security or to correct bit errors (which is the role of channel coding).",
+      "The answer must correctly identify that the scrambling sequence is generated from a seed based on the UE's identity (e.g., C-RNTI) and other cell-specific parameters to differentiate UEs and cells.",
+      "A correct answer includes that this randomization helps achieve interference randomization and supports multi-user connectivity by ensuring orthogonal-like transmissions."
+    ]
+  },
+  "question 827": {
+    "question": "What is the key difference between propagation RME (radio map estimation) and signal strength RME?",
+    "option 1": "Propagation RME models path loss, while signal strength RME uses measured data.",
+    "option 2": "Propagation RME uses environmental models",
+    "answer": {
+      "option 1": 1,
+      "option 2": 1
+    },
+    "rubrics": []
+  },
+  "question 494": {
+    "question": "What is the purpose of the third address in frames to the AP? [IEEE 802.11]",
+    "option 1": "MAC address of the destination station.",
+    "option 2": "Identify the source device in the frame.",
+    "answer": {
+      "option 1": 1,
+      "option 2": 0
+    },
+    "rubrics": [
+      "The answer must correctly relate the three addresses to their specific roles in an Infrastructure BSS: Address 1 = Receiver (RA, the AP's MAC), Address 2 = Transmitter (TA, the sending STA's MAC), Address 3 = Destination Address (DA, the final target on the DS).",
+      "An answer is incorrect if it confuses the address roles, such as stating the third address is the Basic Service Set ID (BSSID), the AP's MAC, or the immediate receiver.",
+      "The answer must correctly state that the purpose of Address 3 is to allow the AP (as the frame's receiver) to know the *ultimate destination* of the frame on the Distribution System (DS) after it is received over the wireless medium.",
+      "An answer referencing the four-address format for WDS is incorrect for this specific question, which concerns the standard three-address format for frames from a STA *to* its AP."
+    ]
+  },
+  "question 873": {
+    "question": "What type of control information can be provided by a PSFCH transmission? [3GPP Release 17]",
+    "option 1": "Physical layer signaling and control information for PUCCH format 2.",
+    "option 2": "Power control commands and scheduling requests.",
+    "answer": {
+      "option 1": 0,
+      "option 2": 0
+    },
+    "rubrics": [
+      "A correct answer must state that a PSFCH (Physical Sidelink Feedback Channel) transmission provides HARQ-ACK (Hybrid Automatic Repeat reQuest - Acknowledgment) feedback for sidelink transmissions.",
+      "The answer must correctly identify that the PSFCH is used in NR (New Radio) Sidelink (SL) communication, as standardized in 3GPP Release 16 and enhanced in Release 17.",
+      "An answer is incorrect if it states the PSFCH provides control information for uplink/downlink (Uu interface) or for scheduling requests (SR) or channel state information (CSI), as these are functions of other PUCCH/PUSCH channels.",
+      "The answer should reflect that the feedback indicates successful (ACK) or unsuccessful (NACK) reception of one or more Transport Blocks (TBs) from a PSSCH (Physical Sidelink Shared Channel) transmission.",
+      "An answer mentioning only 'feedback' or 'acknowledgment' without specifying HARQ-ACK for Sidelink is incomplete and lacks the necessary technical precision for 3GPP terminology."
+    ]
+  },
+  "question 1187": {
+    "question": "Which protocol is used in the back-end authentication server in the 802.1x architecture? [IEEE 802.11]",
+    "option 1": "RADIUS protocol is used in the back-end authentication server in the 802",
+    "option 2": "RADIUS protocol is used for back-end authentication in 802.1x architecture.",
+    "answer": {
+      "option 1": 1,
+      "option 2": 1
+    },
+    "rubrics": [
+      "The correct answer must identify the RADIUS (Remote Authentication Dial-In User Service) protocol as the primary standard for the back-end authentication server in 802.1X.",
+      "An answer is incorrect if it names a protocol that is not a standard back-end authentication server protocol for 802.1X, such as TACACS+, LDAP (as a direct protocol), Kerberos, or the 802.1X/EAPOL protocol itself.",
+      "The answer must correctly place the protocol as operating between the Authenticator (e.g., network switch/WAP) and the Authentication Server, not between the Supplicant and the Authenticator.",
+      "While RADIUS is the standard, an answer specifying a RADIUS-compatible protocol or system (e.g., a AAA server using RADIUS) is factually correct, as the core function is RADIUS-based authentication.",
+      "An answer is incorrect if it confuses the back-end server protocol with the front-end port access protocol (802.1X/EAPOL) or the EAP method used between the Supplicant and the Authentication Server."
+    ]
+  }
+}

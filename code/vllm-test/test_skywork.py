@@ -5,7 +5,7 @@
 与 test_rm-r1 同结构：同一数据集格式、检查点、输出文件。
 Skywork-Reward 为打分模型：对 Option 1 / Option 2 各打一次分，取分高者为预测选项。
 
-数据集格式: { "question id": { "question", "option 1", "option 2", "answer": { "Option 1": 0/1, "Option 2": 0/1 } } }
+数据集格式: { "question id": { "question", "option 1", "option 2", "answer": { "option 1": 0/1, "option 2": 0/1 } } }
 """
 import json
 import os
@@ -18,11 +18,11 @@ from transformers import AutoModelForSequenceClassification, AutoTokenizer
 
 # ================= 1. 配置 =================
 # DATASET_PATH = "/seu_share/home/220256455/dataset/TeleQnA/20251227_newest/TeleQnA_test_two_options.json"
-DATASET_PATH = "/seu_share/home/220256455/dataset/Medical/Medical_test_two_options.json"
+DATASET_PATH = "/seu_share/home/220256455/GREMA/dataset/TeleQnA/TeleQnA_test_llama3p1-8b.json"
 MODEL_PATH = "/seu_share/home/220256455/model/Skywork"  # 或本地路径
 
-CHECKPOINT_FILE = "/seu_share/home/220256455/verl/huawei/experiments/result/Skywork-Reward_Medical.json"
-OUTPUT_FILENAME = "/seu_share/home/220256455/verl/huawei/experiments/result/scores_Skywork-Reward_Medical.json"
+CHECKPOINT_FILE = "/seu_share/home/220256455/GREMA/result/Skywork-TeleQnA_test_llama3p1-8b.json"
+OUTPUT_FILENAME = "/seu_share/home/220256455/GREMA/result/scores_Skywork-TeleQnA_test_llama3p1-8b.json"
 
 RETRY_ATTEMPTS = 1
 
@@ -85,11 +85,11 @@ def evaluate_single_question(
             if score1 is None and score2 is None:
                 chosen_option = None
             elif score1 is None:
-                chosen_option = "Option 2"
+                chosen_option = "option 2"
             elif score2 is None:
-                chosen_option = "Option 1"
+                chosen_option = "option 1"
             else:
-                chosen_option = "Option 1" if score1 > score2 else "Option 2"
+                chosen_option = "option 1" if score1 > score2 else "option 2"
             is_correct = chosen_option == gt_option if chosen_option else False
             return {
                 "question_id": question_id,
@@ -229,3 +229,4 @@ def main():
 
 if __name__ == "__main__":
     main()
+
